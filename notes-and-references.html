@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Notes and References – Area Before Radius</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 1em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./27-what-remains-worth-caring-for.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./notes-and-references.html">Notes and References</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Area Before Radius</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Area Before Radius</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-foreword.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Foreword: An Unfinished Understanding</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-note-on-how-this-book-was-written.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Note on How This Book Was Written</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologue-the-revelation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prologue: The Revelation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — The World That Sustains Us</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-area-before-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Area Before Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-what-returns-and-what-changes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Returns and What Changes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-the-wheel-within-the-wheel.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Wheel Within the Wheel</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-the-whole-and-its-possibilities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Whole and Its Possibilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-possibilities-before-events.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Possibilities Before Events</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-what-happens-to-the-parts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Happens to the Parts?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-the-why-is-outside.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Why Is Outside</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — The World We Experience</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-what-is-experience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Experience?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-consciousness-without-sentience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Consciousness Without Sentience</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-the-stories-that-become-our-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Stories That Become Our World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-the-child-and-the-bunny.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Child and the Bunny</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-why-things-do-not-simply-run-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Things Do Not Simply Run Backward</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-when-our-stories-become-paradoxes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">When Our Stories Become Paradoxes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-what-we-can-and-cannot-see.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What We Can and Cannot See</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-the-molecular-machine-that-doesnt-run-the-muscle.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Molecular Machine That Doesn’t Run the Muscle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-what-is-heat.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Heat?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-why-life-exists.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Life Exists</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-who-selects-what-lives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Who Selects What Lives?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-the-forest-is-more-than-its-trees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Forest Is More Than Its Trees</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-the-protagonists-of-our-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Protagonists of Our Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-quantum-mechanics-without-tiny-objects.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-gravity-area-mass-and-the-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-light-and-mass-two-readings-of-one-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Light and Mass: Two Readings of One World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-the-universe-did-not-begin-with-an-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Universe Did Not Begin with an Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-are-we-done-realizing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Are We Done Realizing?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26-education-beyond-the-cave.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Education Beyond the Cave</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27-what-remains-worth-caring-for.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Remains Worth Caring For?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes-and-references.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Notes and References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#chapter-one-notes" id="toc-chapter-one-notes" class="nav-link active" data-scroll-target="#chapter-one-notes">Chapter 1 — Area Before Radius</a></li>
+  <li><a href="#chapter-two-notes" id="toc-chapter-two-notes" class="nav-link" data-scroll-target="#chapter-two-notes">Chapter 2 — What Returns and What Changes</a></li>
+  <li><a href="#chapter-three-notes" id="toc-chapter-three-notes" class="nav-link" data-scroll-target="#chapter-three-notes">Chapter 3 — The Wheel Within the Wheel</a></li>
+  <li><a href="#chapter-four-notes" id="toc-chapter-four-notes" class="nav-link" data-scroll-target="#chapter-four-notes">Chapter 4 — The Whole and Its Possibilities</a></li>
+  <li><a href="#chapter-five-notes" id="toc-chapter-five-notes" class="nav-link" data-scroll-target="#chapter-five-notes">Chapter 5 — Possibilities Before Events</a></li>
+  <li><a href="#chapter-six-notes" id="toc-chapter-six-notes" class="nav-link" data-scroll-target="#chapter-six-notes">Chapter 6 — What Happens to the Parts?</a></li>
+  <li><a href="#chapter-seven-notes" id="toc-chapter-seven-notes" class="nav-link" data-scroll-target="#chapter-seven-notes">Chapter 7 — The Why Is Outside</a></li>
+  <li><a href="#chapter-eight-notes" id="toc-chapter-eight-notes" class="nav-link" data-scroll-target="#chapter-eight-notes">Chapter 8 — What Is Experience?</a></li>
+  <li><a href="#chapter-nine-notes" id="toc-chapter-nine-notes" class="nav-link" data-scroll-target="#chapter-nine-notes">Chapter 9 — Consciousness Without Sentience</a></li>
+  <li><a href="#chapter-ten-notes" id="toc-chapter-ten-notes" class="nav-link" data-scroll-target="#chapter-ten-notes">Chapter 10 — The Stories That Become Our World</a></li>
+  <li><a href="#chapter-eleven-notes" id="toc-chapter-eleven-notes" class="nav-link" data-scroll-target="#chapter-eleven-notes">Chapter 11 — The Child and the Bunny</a></li>
+  <li><a href="#chapter-twelve-notes" id="toc-chapter-twelve-notes" class="nav-link" data-scroll-target="#chapter-twelve-notes">Chapter 12 — Why Things Do Not Simply Run Backward</a></li>
+  <li><a href="#chapter-thirteen-notes" id="toc-chapter-thirteen-notes" class="nav-link" data-scroll-target="#chapter-thirteen-notes">Chapter 13 — When Our Stories Become Paradoxes</a></li>
+  <li><a href="#chapter-fourteen-notes" id="toc-chapter-fourteen-notes" class="nav-link" data-scroll-target="#chapter-fourteen-notes">Chapter 14 — What We Can and Cannot See</a></li>
+  <li><a href="#chapter-fifteen-notes" id="toc-chapter-fifteen-notes" class="nav-link" data-scroll-target="#chapter-fifteen-notes">Chapter 15 — The Molecular Machine That Doesn’t Run the Muscle</a></li>
+  <li><a href="#chapter-sixteen-notes" id="toc-chapter-sixteen-notes" class="nav-link" data-scroll-target="#chapter-sixteen-notes">Chapter 16 — What Is Heat?</a></li>
+  <li><a href="#chapter-seventeen-notes" id="toc-chapter-seventeen-notes" class="nav-link" data-scroll-target="#chapter-seventeen-notes">Chapter 17 — Why Life Exists</a></li>
+  <li><a href="#chapter-eighteen-notes" id="toc-chapter-eighteen-notes" class="nav-link" data-scroll-target="#chapter-eighteen-notes">Chapter 18 — Who Selects What Lives?</a></li>
+  <li><a href="#chapter-nineteen-notes" id="toc-chapter-nineteen-notes" class="nav-link" data-scroll-target="#chapter-nineteen-notes">Chapter 19 — The Forest Is More Than Its Trees</a></li>
+  <li><a href="#chapter-twenty-notes" id="toc-chapter-twenty-notes" class="nav-link" data-scroll-target="#chapter-twenty-notes">Chapter 20 — The Protagonists of Our Equations</a></li>
+  <li><a href="#chapter-twenty-one-notes" id="toc-chapter-twenty-one-notes" class="nav-link" data-scroll-target="#chapter-twenty-one-notes">Chapter 21 — Quantum Mechanics Without Tiny Objects</a></li>
+  <li><a href="#chapter-twenty-two-notes" id="toc-chapter-twenty-two-notes" class="nav-link" data-scroll-target="#chapter-twenty-two-notes">Chapter 22 — Gravity: Area, Mass, and the Horizon</a></li>
+  <li><a href="#chapter-twenty-three-notes" id="toc-chapter-twenty-three-notes" class="nav-link" data-scroll-target="#chapter-twenty-three-notes">Chapter 23 — Light and Mass: Two Readings of One World</a></li>
+  <li><a href="#chapter-twenty-four-notes" id="toc-chapter-twenty-four-notes" class="nav-link" data-scroll-target="#chapter-twenty-four-notes">Chapter 24 — The Universe Did Not Begin with an Equation</a></li>
+  <li><a href="#chapter-twenty-five-notes" id="toc-chapter-twenty-five-notes" class="nav-link" data-scroll-target="#chapter-twenty-five-notes">Chapter 25 — Are We Done Realizing?</a></li>
+  <li><a href="#chapter-twenty-six-notes" id="toc-chapter-twenty-six-notes" class="nav-link" data-scroll-target="#chapter-twenty-six-notes">Chapter 26 — Education Beyond the Cave</a></li>
+  <li><a href="#chapter-twenty-seven-notes" id="toc-chapter-twenty-seven-notes" class="nav-link" data-scroll-target="#chapter-twenty-seven-notes">Chapter 27 — What Remains Worth Caring For?</a></li>
+  <li><a href="#bibliography" id="toc-bibliography" class="nav-link" data-scroll-target="#bibliography">Bibliography</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Notes and References</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="chapter-one-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-one-notes">Chapter 1 — Area Before Radius</h2>
+<div id="abr1-euclid">
+<p><strong>1.</strong> Euclid, <em>Elements</em>, Book I, <a href="https://mathcs.clarku.edu/~djoyce/elements/bookI/defI15.html">Definition 15</a> and <a href="https://mathcs.clarku.edu/~djoyce/elements/bookI/post3.html">Postulate 3</a>. The definition describes the bounded plane figure and the equal distances from its center to its boundary. The postulate permits a geometer to draw a circle given a center and a distance.<span class="citation" data-cites="euclid-elements"><sup><a href="notes-and-references.html#ref-euclid-elements" role="doc-biblioref">1</a></sup></span></p>
+</div>
+<div id="abr1-poetics">
+<p><strong>2.</strong> Aristotle, <em>Poetics</em>, chapters 6 and 8. A single life contains enough incidents for many stories. What gives a tragedy its unity, Aristotle argues, is how its incidents belong to one action.<span class="citation" data-cites="aristotle-poetics"><sup><a href="notes-and-references.html#ref-aristotle-poetics" role="doc-biblioref">2</a></sup></span></p>
+</div>
+<div id="abr1-anderson">
+<p><strong>3.</strong> P. W. Anderson, “More Is Different.” Anderson asks how far knowledge of the laws obeyed by the parts takes us toward reconstructing the behavior of the whole. R²D asks what defines the whole whose behavior we are trying to reconstruct.<span class="citation" data-cites="anderson1972"><sup><a href="notes-and-references.html#ref-anderson1972" role="doc-biblioref">3</a></sup></span></p>
+</div>
+<div id="abr1-baker">
+<p><strong>4.</strong> Baker and colleagues, “Mechanochemical Coupling in Spin-Labeled, Active, Isometric Muscle.” We measured the distribution of myosin biochemical states by electron paramagnetic resonance while measuring force in the same active, isometric muscle fibers. Across the phosphate conditions studied, force varied while the measured state fractions remained the same.<span class="citation" data-cites="baker1999"><sup><a href="notes-and-references.html#ref-baker1999" role="doc-biblioref">4</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-two-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-two-notes">Chapter 2 — What Returns and What Changes</h2>
+<div id="abr2-turnovers">
+<p><strong>5.</strong> Brian P. English and colleagues followed successive catalytic turnovers of individual enzyme molecules. At high substrate concentrations they observed bursts of activity separated by quieter intervals. Each turnover counted as one, even as the waiting times varied.<span class="citation" data-cites="english2006"><sup><a href="notes-and-references.html#ref-english2006" role="doc-biblioref">5</a></sup></span></p>
+</div>
+<div id="abr2-stroke-work">
+<p><strong>6.</strong> Marcelo B. Bastos and colleagues illustrate how to read a ventricular pressure–volume loop. A single pressure and volume reading locates a point on the diagram. The area inside the loop measures the external work the ventricle performs in one beat.<span class="citation" data-cites="bastos2020"><sup><a href="notes-and-references.html#ref-bastos2020" role="doc-biblioref">6</a></sup></span></p>
+</div>
+<div id="abr2-circulation">
+<p><strong>7.</strong> In chapter IX of <em>De Motu Cordis</em> (1628), William Harvey estimated how much blood the heart expels in a beat and asked how much would pass through it over half an hour. The quantity was too great to be continually supplied anew from food. By following the arithmetic of repeated beats, Harvey made an argument for the circulation of the blood.<span class="citation" data-cites="harvey1628"><sup><a href="notes-and-references.html#ref-harvey1628" role="doc-biblioref">7</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-three-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-three-notes">Chapter 3 — The Wheel Within the Wheel</h2>
+<div id="abr3-ezekiel">
+<p><strong>8.</strong> In Ezekiel’s vision (1:15–22), each wheel appears to have another wheel inside it. When the living creatures rise, the wheels rise with them. Only then does Ezekiel lift our eyes to the firmament stretched above their heads, bright as crystal.<span class="citation" data-cites="ezekiel-wheels"><sup><a href="notes-and-references.html#ref-ezekiel-wheels" role="doc-biblioref">8</a></sup></span></p>
+</div>
+<div id="abr3-water">
+<p><strong>9.</strong> In simulations by Damien Laage and James T. Hynes, a water molecule reorients as it exchanges one hydrogen-bond partner for another. Their work gives “changing neighbors” a precise molecular meaning. The glass poses a further question. Which changes among those neighbors would register as a change in the state of the liquid?<span class="citation" data-cites="laage-hynes2006"><sup><a href="notes-and-references.html#ref-laage-hynes2006" role="doc-biblioref">9</a></sup></span></p>
+</div>
+<div id="abr3-ant-fugue">
+<p><strong>10.</strong> In “Ant Fugue,” a dialogue in Douglas Hofstadter’s <em>Gödel, Escher, Bach</em>, the Anteater draws a trail in the ground and waits for an ant colony called Aunt Hillary to answer. He reads her reply when the ants have formed a new trail. How many ants crossed the ground? How many replies did Aunt Hillary give? The same encounter allows both questions, and each calls for its own count.<span class="citation" data-cites="hofstadter1979"><sup><a href="notes-and-references.html#ref-hofstadter1979" role="doc-biblioref">10</a></sup></span></p>
+</div>
+<div id="abr3-yinyang">
+<p><strong>11.</strong> In <em>Yinyang</em>, Robin R. Wang describes how the two sides of a relationship depend on one another and how tension between them makes change possible. The still figure gives us the shared curve. Wang invites us to consider what happens between the two sides over time.<span class="citation" data-cites="wang2012"><sup><a href="notes-and-references.html#ref-wang2012" role="doc-biblioref">11</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-four-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-four-notes">Chapter 4 — The Whole and Its Possibilities</h2>
+<div id="abr4-pascal">
+<p><strong>12.</strong> In the section on combinations in his <em>Treatise on the Arithmetical Triangle</em>, Blaise Pascal begins by specifying what counts as a choice. Selecting A and B picks out the same pair as selecting B and A. On our table, we can name the three tail-bearing coins in six different orders. Each list points to the same arrangement.<span class="citation" data-cites="pascal1665"><sup><a href="notes-and-references.html#ref-pascal1665" role="doc-biblioref">12</a></sup></span></p>
+</div>
+<div id="abr4-galileo">
+<p><strong>13.</strong> In his essay on dice, Galileo asks why totals of nine and ten behave differently when each can be written as six unordered triples. Three threes can appear only one way. A one, a two, and a six can trade places six ways. Distinguishing which die shows which face gives 25 arrangements for nine and 27 for ten. The initial count of six answers a question about the triples. The counts of 25 and 27 answer a question about the dice.<span class="citation" data-cites="galileo-dice"><sup><a href="notes-and-references.html#ref-galileo-dice" role="doc-biblioref">13</a></sup></span></p>
+</div>
+<div id="abr4-leibniz">
+<p><strong>14.</strong> In the <em>Monadology</em>, §§53–55, Gottfried Wilhelm Leibniz distinguishes the possible universes conceived by God from the one made actual. The coins pose a more modest question. To say that this table admits 252 arrangements is to give a count. How many tables are occupied is a separate observation.<span class="citation" data-cites="leibniz1714"><sup><a href="notes-and-references.html#ref-leibniz1714" role="doc-biblioref">14</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-five-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-five-notes">Chapter 5 — Possibilities Before Events</h2>
+<div id="abr5-boltzmann">
+<p><strong>15.</strong> In §I of his 1877 paper, Ludwig Boltzmann lists the ways seven molecules can share seven units of energy. Kim Sharp and Franz Matschinsky’s English translation includes the enumeration. For the difference between this argument and Boltzmann’s 1872 account of how a gas approaches equilibrium through collisions, see Jos Uffink’s “Boltzmann’s Work in Statistical Physics.”<span class="citation" data-cites="sharp-matschinsky2015 uffink2024"><sup><a href="notes-and-references.html#ref-sharp-matschinsky2015" role="doc-biblioref">15</a>,<a href="notes-and-references.html#ref-uffink2024" role="doc-biblioref">16</a></sup></span></p>
+</div>
+<div id="abr5-atomists">
+<p><strong>16.</strong> Aristotle recounts the atomism of Leucippus and Democritus in <em>On Generation and Corruption</em>, I.8. Indivisible bodies move in the void, coming together and separating to produce the changes we see. The question R²D brings to this picture is what defines which arrangements count as realizations of a particular whole.<span class="citation" data-cites="aristotle-generation"><sup><a href="notes-and-references.html#ref-aristotle-generation" role="doc-biblioref">17</a></sup></span></p>
+</div>
+<div id="abr5-sea-battle">
+<p><strong>17.</strong> Aristotle, <em>On Interpretation</em>, chapter 9. Either a sea battle will take place tomorrow or it will not. Does it follow that the battle is already necessary, or that its absence is? Aristotle’s question separates what we can say about the pair of alternatives from what we can say about either outcome in advance.<span class="citation" data-cites="aristotle-interpretation"><sup><a href="notes-and-references.html#ref-aristotle-interpretation" role="doc-biblioref">18</a></sup></span></p>
+</div>
+<div id="abr5-gibbs">
+<p><strong>18.</strong> In the preface to <em>Elementary Principles in Statistical Mechanics</em> (1902), J. Willard Gibbs distinguishes following one system through its succession of configurations from asking how an ensemble of systems is distributed over possible configurations and velocities. His chapters IV and X give canonical and microcanonical examples.<span class="citation" data-cites="gibbs1902"><sup><a href="notes-and-references.html#ref-gibbs1902" role="doc-biblioref">19</a></sup></span></p>
+</div>
+<div id="abr5-cylinder">
+<p><strong>19.</strong> Cicero, <em>On Fate</em>, §§41–43. Chrysippus illustrates his account of fate and human assent with a cylinder. A hand supplies the push that sets the cylinder moving. Its shape accounts for its capacity to roll. Even when we know what supplied the push, we can still ask what made that particular response possible.<span class="citation" data-cites="cicero-fate"><sup><a href="notes-and-references.html#ref-cicero-fate" role="doc-biblioref">20</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-six-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-six-notes">Chapter 6 — What Happens to the Parts?</h2>
+<div id="abr6-flux">
+<p><strong>20.</strong> Henrik Kacser and James Burns ask how much the flow through an entire metabolic pathway changes when the activity of one enzyme changes. The answer measures that enzyme’s control over a particular flow under the conditions of the experiment.<span class="citation" data-cites="kacser-burns1973"><sup><a href="notes-and-references.html#ref-kacser-burns1973" role="doc-biblioref">21</a></sup></span></p>
+</div>
+<div id="abr6-single-myosin">
+<p><strong>21.</strong> J. T. Finer, R. M. Simmons, and J. A. Spudich used an optical trap to measure force and displacement as a single myosin molecule interacted with an actin filament. Their experiment showed what one motor could do under the mechanical conditions of the assay.<span class="citation" data-cites="finer1994"><sup><a href="notes-and-references.html#ref-finer1994" role="doc-biblioref">22</a></sup></span></p>
+</div>
+<div id="abr6-light-chain">
+<p><strong>22.</strong> In our 1998 study, spin labels allowed us to distinguish two orientations of the myosin light-chain domain in scallop muscle fibers. We could follow a change in their relative populations when the muscle contracted.<span class="citation" data-cites="baker1998"><sup><a href="notes-and-references.html#ref-baker1998" role="doc-biblioref">23</a></sup></span></p>
+</div>
+<div id="abr6-paired-readings">
+<p><strong>23.</strong> Figure 1 and Table 1 of our 1999 paper give the paired measurements. In the scallop fibers, the reported mean change in the strongly bound fraction was 0.003, or 0.3 percentage points, while mean force fell by 14 percent. The fraction here is reported as a change between conditions. The equal halves in this chapter’s schematic illustrate the canon’s two-state account of stall.<span class="citation" data-cites="baker1999"><sup><a href="notes-and-references.html#ref-baker1999" role="doc-biblioref">4</a></sup></span></p>
+</div>
+<div id="abr6-one-and-many">
+<p><strong>24.</strong> In our 2002 study we measured the lifetimes of interactions between one myosin molecule and actin in a laser trap. We then asked how those kinetics related to the movement of actin driven by an ensemble of motors.<span class="citation" data-cites="baker2002"><sup><a href="notes-and-references.html#ref-baker2002" role="doc-biblioref">24</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-seven-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-seven-notes">Chapter 7 — The Why Is Outside</h2>
+<div id="abr7-calcium">
+<p><strong>25.</strong> Gordon, Homsher, and Regnier describe how calcium acts through troponin and tropomyosin on the thin filament in vertebrate striated muscle. Szent-Györgyi describes a different site of regulation in scallop muscle, where myosin itself binds calcium. Which protein responds to calcium depends on the muscle under study.<span class="citation" data-cites="gordon2000 szentgyorgyi1999"><sup><a href="notes-and-references.html#ref-gordon2000" role="doc-biblioref">25</a>,<a href="notes-and-references.html#ref-szentgyorgyi1999" role="doc-biblioref">26</a></sup></span></p>
+</div>
+<div id="abr7-chemical-potential">
+<p><strong>26.</strong> J. Willard Gibbs sets out the conditions for chemical equilibrium in <em>On the Equilibrium of Heterogeneous Substances</em>. Veech and colleagues bring the question into living tissues in “Cytosolic Phosphorylation Potential.” Their measurements in rat muscle use the creatine kinase reaction to investigate the chemical relation among ATP, ADP, and inorganic phosphate.<span class="citation" data-cites="gibbs1878 veech1979"><sup><a href="notes-and-references.html#ref-gibbs1878" role="doc-biblioref">27</a>,<a href="notes-and-references.html#ref-veech1979" role="doc-biblioref">28</a></sup></span></p>
+</div>
+<div id="abr7-mitchell">
+<p><strong>27.</strong> In 1961 Peter Mitchell proposed that electron transfer and phosphorylation can be coupled through a difference in proton electrochemical potential across a membrane. In mitochondria, respiration helps maintain that difference. The spinach chloroplast experiment later in this chapter asks what happens when the experimenters impose the difference themselves.<span class="citation" data-cites="mitchell1961"><sup><a href="notes-and-references.html#ref-mitchell1961" role="doc-biblioref">29</a></sup></span></p>
+</div>
+<div id="abr7-vent">
+<p><strong>28.</strong> At deep-sea hydrothermal vents, Cavanaugh and colleagues found bacteria in the tubeworm <em>Riftia pachyptila</em>. Felbeck found enzymes associated with sulfur metabolism and carbon fixation in the animal’s trophosome, the tissue that houses the bacteria. Together the findings suggested how a worm living in darkness could be sustained by carbon fixed locally.<span class="citation" data-cites="cavanaugh1981 felbeck1981"><sup><a href="notes-and-references.html#ref-cavanaugh1981" role="doc-biblioref">30</a>,<a href="notes-and-references.html#ref-felbeck1981" role="doc-biblioref">31</a></sup></span></p>
+</div>
+<div id="abr7-solar">
+<p><strong>29.</strong> The Borexino Collaboration reported detecting solar neutrinos from the reaction in which two protons fuse to form deuterium. Sunlight reaches the leaf. Neutrinos reaching a detector on Earth give us an independent way to investigate the reaction deep inside the star.<span class="citation" data-cites="borexino2014"><sup><a href="notes-and-references.html#ref-borexino2014" role="doc-biblioref">32</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-eight-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-eight-notes">Chapter 8 — What Is Experience?</h2>
+<div id="abr8-tree-rings">
+<p><strong>30.</strong> Harold C. Fritts describes how researchers match patterns of wide and narrow rings across trees to date their growth. Age, competition, and other local conditions also leave their marks. A shared pattern across dated records helps researchers identify the climatic signal.<span class="citation" data-cites="fritts1976"><sup><a href="notes-and-references.html#ref-fritts1976" role="doc-biblioref">33</a></sup></span></p>
+</div>
+<div id="abr8-mirror-drawing">
+<p><strong>31.</strong> Brenda Milner asked H.M. to trace a star while watching his hand in a mirror. Across three days his tracing grew more accurate, although he could not recall practicing the task. Larry Squire recounts the experiment in “The Legacy of Patient H.M. for Neuroscience.”<span class="citation" data-cites="squire2009"><sup><a href="notes-and-references.html#ref-squire2009" role="doc-biblioref">34</a></sup></span></p>
+</div>
+<div id="abr8-ecological-memory">
+<p><strong>32.</strong> Jill Johnstone and colleagues describe the seeds, nutrients, and surviving organisms that a disturbance leaves behind as material legacies. After a fire, the seeds still present help determine which trees can grow there next.<span class="citation" data-cites="johnstone2016"><sup><a href="notes-and-references.html#ref-johnstone2016" role="doc-biblioref">35</a></sup></span></p>
+</div>
+<div id="abr8-footprint">
+<p><strong>33.</strong> In Daniel Defoe’s <em>Robinson Crusoe</em>, Crusoe wonders whether he might have made the footprint himself. He returns to the shore and measures his foot against it. The print is larger. This settles one question about the walker while leaving Crusoe’s fears about the stranger very much alive.<span class="citation" data-cites="defoe1719"><sup><a href="notes-and-references.html#ref-defoe1719" role="doc-biblioref">36</a></sup></span></p>
+</div>
+<div id="abr8-writing">
+<p><strong>34.</strong> In Plato’s <em>Phaedrus</em> (274c–275b), Theuth offers writing to King Thamus as a gift to memory. Thamus replies that writing serves as a reminder. An inherited scientific record adds a further possibility. A reader can learn from a measurement made before the reader was born.<span class="citation" data-cites="plato-phaedrus"><sup><a href="notes-and-references.html#ref-plato-phaedrus" role="doc-biblioref">37</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-nine-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-nine-notes">Chapter 9 — Consciousness Without Sentience</h2>
+<div id="abr9-state-estimation">
+<p><strong>35.</strong> In R. E. Kalman’s treatment of filtering, the system carries an estimate forward and updates it with a new measurement. At the crossing, an earlier observation can contribute to the estimate of a pedestrian’s motion even when the current image looks the same.<span class="citation" data-cites="kalman1960"><sup><a href="notes-and-references.html#ref-kalman1960" role="doc-biblioref">38</a></sup></span></p>
+</div>
+<div id="abr9-object-permanence">
+<p><strong>36.</strong> Renée Baillargeon, Elizabeth Spelke, and Stanley Wasserman showed five-month-old infants a screen rotating toward a box it had just hidden. The infants looked longer when the screen appeared to pass through the box. The researchers took that difference in looking time as evidence that the infants expected the hidden box to block the screen.<span class="citation" data-cites="baillargeon1985"><sup><a href="notes-and-references.html#ref-baillargeon1985" role="doc-biblioref">39</a></sup></span></p>
+</div>
+<div id="abr9-umwelt">
+<p><strong>37.</strong> In his 1934 account of an animal’s <em>Umwelt</em>, Jakob von Uexküll describes a tick waiting on a branch. The odor of butyric acid from a passing mammal cues the tick to let go. A feature of the surroundings matters to the tick through the action it makes possible.<span class="citation" data-cites="uexkull-foray"><sup><a href="notes-and-references.html#ref-uexkull-foray" role="doc-biblioref">40</a></sup></span></p>
+</div>
+<div id="abr9-requisite-variety">
+<p><strong>38.</strong> In chapter 11 of <em>An Introduction to Cybernetics</em>, W. Ross Ashby asks how the range of responses available to a regulator limits what it can keep under control. At the crossing, R²D asks whether any one action can meet the goal across all the situations the vehicle currently reads as the same.<span class="citation" data-cites="ashby1956"><sup><a href="notes-and-references.html#ref-ashby1956" role="doc-biblioref">41</a></sup></span></p>
+</div>
+<div id="abr9-sentience">
+<p><strong>39.</strong> Ned Block distinguishes the felt character of an experience from the availability of information for reasoning and guiding action. R²D asks what use a particular record has in a decision. Hold the present input fixed and vary an earlier observation. Does the forecast change? Does the vehicle act differently?<span class="citation" data-cites="block1995"><sup><a href="notes-and-references.html#ref-block1995" role="doc-biblioref">42</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-ten-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-ten-notes">Chapter 10 — The Stories That Become Our World</h2>
+<div id="abr10-promise">
+<p><strong>40.</strong> J. L. Austin opens <em>How to Do Things with Words</em> by asking what we do in speaking. Making a promise is itself an action. The person who hears it can now make plans that depend on what the speaker has undertaken to do.<span class="citation" data-cites="austin1962"><sup><a href="notes-and-references.html#ref-austin1962" role="doc-biblioref">43</a></sup></span></p>
+</div>
+<div id="abr10-inherited-knowledge">
+<p><strong>41.</strong> In <em>Cognition in the Wild</em>, Edwin Hutchins describes how a navigation team fixes a ship’s position. One sailor takes a bearing on a landmark. Others record it and plot it on a chart. The people on watch can work together because they have inherited instruments, charts, and procedures developed by people who never set foot on that bridge.<span class="citation" data-cites="hutchins1995"><sup><a href="notes-and-references.html#ref-hutchins1995" role="doc-biblioref">44</a></sup></span></p>
+</div>
+<div id="abr10-galileo">
+<p><strong>42.</strong> In <em>The Assayer</em> (1623), Galileo pictures the universe as an open book whose characters include triangles and circles. Here the equations belong to the account the scientist writes. We can ask which relations that account preserves when another instrument, or another observer, reads the world.<span class="citation" data-cites="galileo-assayer"><sup><a href="notes-and-references.html#ref-galileo-assayer" role="doc-biblioref">45</a></sup></span></p>
+</div>
+<div id="abr10-criticism">
+<p><strong>43.</strong> In <em>Science as Social Knowledge</em>, Helen Longino asks what makes criticism consequential in science. Researchers need a place to raise an objection, shared standards by which to examine it, and a community willing to revise a judgment when the objection holds.<span class="citation" data-cites="longino1990"><sup><a href="notes-and-references.html#ref-longino1990" role="doc-biblioref">46</a></sup></span></p>
+</div>
+<div id="abr10-model-building">
+<p><strong>44.</strong> Richard Levins compares models of the same biological problem that share an assumption but make different simplifications. A result that survives those changes gives the investigator a reason to examine what the models have in common. In the comparison here, that means asking which feature of the count survives the change of physical system.<span class="citation" data-cites="levins1966"><sup><a href="notes-and-references.html#ref-levins1966" role="doc-biblioref">47</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-eleven-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-eleven-notes">Chapter 11 — The Child and the Bunny</h2>
+<div id="abr11-groundwater">
+<p><strong>45.</strong> In her 2009 Nobel lecture, Elinor Ostrom describes public and private water producers in coastal California drawing from a common groundwater basin. As pumping lowered the water level, saltwater intrusion threatened their shared supply. The water below ground connected decisions made in separate jurisdictions above it.<span class="citation" data-cites="ostrom2009"><sup><a href="notes-and-references.html#ref-ostrom2009" role="doc-biblioref">48</a></sup></span></p>
+</div>
+<div id="abr11-care">
+<p><strong>46.</strong> In <em>Moral Boundaries</em>, Joan Tronto draws on work with Berenice Fisher to distinguish noticing a need, assuming responsibility, doing the work, and attending to the response of whoever receives the care. The child stays long enough to see whether the bunny is eating.<span class="citation" data-cites="tronto1993"><sup><a href="notes-and-references.html#ref-tronto1993" role="doc-biblioref">49</a></sup></span></p>
+</div>
+<div id="abr11-infrastructure">
+<p><strong>47.</strong> Susan Leigh Star and Karen Ruhleder describe how a breakdown can make infrastructure visible to someone who ordinarily takes it for granted. The engineer repairing a pump and the child turning on a dry tap discover different things about the same failure.<span class="citation" data-cites="star-ruhleder1996"><sup><a href="notes-and-references.html#ref-star-ruhleder1996" role="doc-biblioref">50</a></sup></span></p>
+</div>
+<div id="abr11-local-knowledge">
+<p><strong>48.</strong> In “The Use of Knowledge in Society,” F. A. Hayek gives the example of knowing that a particular machine has capacity to spare. An inventory can tell you how many machines a company owns. Someone on the floor may know which one can take a job this afternoon.<span class="citation" data-cites="hayek1945"><sup><a href="notes-and-references.html#ref-hayek1945" role="doc-biblioref">51</a></sup></span></p>
+</div>
+<div id="abr11-self-made">
+<p><strong>49.</strong> Frederick Douglass opens his lecture <em>Self-Made Men</em> by questioning its own title. He honors a person’s exertions while asking what anyone could have accomplished independently of their contemporaries or the generations before them.<span class="citation" data-cites="douglass-self-made"><sup><a href="notes-and-references.html#ref-douglass-self-made" role="doc-biblioref">52</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twelve-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twelve-notes">Chapter 12 — Why Things Do Not Simply Run Backward</h2>
+<div id="abr12-mesons">
+<p><strong>50.</strong> The BABAR Collaboration compared transitions in neutral B mesons with their time-reversed counterparts and measured different rates. This is an experimental instance of time-reversal violation in the underlying dynamics. The question about the falling glass concerns the thermodynamic direction observable even when the microscopic equations admit a reversed motion.<span class="citation" data-cites="babar2012"><sup><a href="notes-and-references.html#ref-babar2012" role="doc-biblioref">53</a></sup></span></p>
+</div>
+<div id="abr12-incoming">
+<p><strong>51.</strong> Jos Uffink explains where the distinction between incoming and outgoing partners enters Boltzmann’s collision calculation. The molecular-chaos assumption treats the velocities of incoming partners as uncorrelated. Reverse the velocities after a collision and the former outgoing partners become the incoming ones, carrying correlations acquired in the encounter.<span class="citation" data-cites="uffink2024"><sup><a href="notes-and-references.html#ref-uffink2024" role="doc-biblioref">16</a></sup></span></p>
+</div>
+<div id="abr12-joule">
+<p><strong>52.</strong> In 1845 James Prescott Joule described connecting a vessel of compressed air to an evacuated vessel. Both were immersed in the same water bath. When the air expanded, he detected no change in the temperature of that bath. The thermometer gave him a reading for the two vessels together.<span class="citation" data-cites="joule1845"><sup><a href="notes-and-references.html#ref-joule1845" role="doc-biblioref">54</a></sup></span></p>
+</div>
+<div id="abr12-recurrence">
+<p><strong>53.</strong> For a measure-preserving system with an accessible phase space of finite measure, Poincaré’s recurrence theorem implies that almost every initial state returns arbitrarily close to itself. The theorem does not require the system to retrace the intervening states in reverse order. Reading the numbered slip backward imposes that extra condition on the coins.<span class="citation" data-cites="frigg-werndl2023"><sup><a href="notes-and-references.html#ref-frigg-werndl2023" role="doc-biblioref">55</a></sup></span></p>
+</div>
+<div id="abr12-entropy-balance">
+<p><strong>54.</strong> John H. Lienhard IV and John H. Lienhard V describe heat conduction across a wall held at different temperatures on its two sides. Once the temperature profile is steady, heat continues to flow and entropy is produced within the wall. Its entropy can stay constant because entropy also leaves through the boundary.<span class="citation" data-cites="lienhard2024"><sup><a href="notes-and-references.html#ref-lienhard2024" role="doc-biblioref">56</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-thirteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-thirteen-notes">Chapter 13 — When Our Stories Become Paradoxes</h2>
+<div id="abr13-birthdays">
+<p><strong>55.</strong> W. V. Quine opens “The Ways of Paradox” with Frederic from <em>The Pirates of Penzance</em>. He has lived twenty-one years and celebrated only five birthdays. He was born on February 29. Counting elapsed years and counting returns of his birth date give different answers to what sounds like one question.<span class="citation" data-cites="quine-paradox"><sup><a href="notes-and-references.html#ref-quine-paradox" role="doc-biblioref">57</a></sup></span></p>
+</div>
+<div id="abr13-mixing">
+<p><strong>56.</strong> Olivier Darrigol distinguishes the thermodynamic question from the statistical one. For two distinct ideal gases in fixed amounts, the calculated entropy of mixing stays finite however similar the gases are. For identical samples under the same conditions it vanishes. The statistical question asks which permutations of the molecules count as distinct states. Adding labels for the side each molecule came from can change the bookkeeping while leaving every thermodynamic reading the same.<span class="citation" data-cites="darrigol2018"><sup><a href="notes-and-references.html#ref-darrigol2018" role="doc-biblioref">58</a></sup></span></p>
+</div>
+<div id="abr13-relative-state">
+<p><strong>57.</strong> In his 1957 relative-state formulation, Hugh Everett III includes the observer and apparatus in the quantum description. The state assigned to the measured system is relative to a particular observer record. R²D asks what would establish that each represented alternative is separately occupied.<span class="citation" data-cites="everett1957"><sup><a href="notes-and-references.html#ref-everett1957" role="doc-biblioref">59</a></sup></span></p>
+</div>
+<div id="abr13-horizon-area">
+<p><strong>58.</strong> Jacob Bekenstein proposed that a black hole has an entropy proportional to its horizon area. Stephen Hawking’s calculation of particle creation supplied a temperature for the radiation and fixed the proportionality coefficient in the entropy–area relation.<span class="citation" data-cites="bekenstein1973 hawking1975"><sup><a href="notes-and-references.html#ref-bekenstein1973" role="doc-biblioref">60</a>,<a href="notes-and-references.html#ref-hawking1975" role="doc-biblioref">61</a></sup></span></p>
+</div>
+<div id="abr13-radiation">
+<p><strong>59.</strong> Hawking argued that black-hole evaporation could turn a pure quantum state into a mixed state, entailing a fundamental loss of predictability. Don Page examined how information about the initial state might reside in correlations spread across the radiation. What can be read from the whole record can differ from what any one part reveals.<span class="citation" data-cites="hawking1976 page1993"><sup><a href="notes-and-references.html#ref-hawking1976" role="doc-biblioref">62</a>,<a href="notes-and-references.html#ref-page1993" role="doc-biblioref">63</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-fourteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-fourteen-notes">Chapter 14 — What We Can and Cannot See</h2>
+<div id="abr14-chair">
+<p><strong>60.</strong> In volume III of his <em>Treatise on Physiological Optics</em>, Hermann von Helmholtz asks how stimulation of the visual system comes to be experienced as an object with a position and shape. The chair illustrates what he calls unconscious inference. I see where to sit without experiencing the work by which I see it.<span class="citation" data-cites="helmholtz1925"><sup><a href="notes-and-references.html#ref-helmholtz1925" role="doc-biblioref">64</a></sup></span></p>
+</div>
+<div id="abr14-firmament">
+<p><strong>61.</strong> The original caption tells of a medieval missionary reaching the place where earth and sky meet. The enclosing sky of Chapter 3 appears again here. This time the traveler puts his head through it. The engraving gives him a vantage point this chapter asks whether any observer could occupy.<span class="citation" data-cites="flammarion1888"><sup><a href="notes-and-references.html#ref-flammarion1888" role="doc-biblioref">65</a></sup></span></p>
+</div>
+<div id="abr14-ship">
+<p><strong>62.</strong> In “Protocol Sentences,” Otto Neurath pictures sailors repairing their ship at sea. To replace one plank, they must stand on others that they may later have to replace in turn. An observer can correct a reading while still depending on other readings to make the correction.<span class="citation" data-cites="neurath1932"><sup><a href="notes-and-references.html#ref-neurath1932" role="doc-biblioref">66</a></sup></span></p>
+</div>
+<div id="abr14-microscope">
+<p><strong>63.</strong> Ernst Abbe’s work on microscope image formation gives the focus knob a specific limit. For a fine grating to appear as separate lines, the objective must collect the diffracted light that carries their spacing. Magnifying the image afterward cannot recover spacing the optics failed to transmit. Learning what a resolved structure does in living muscle requires a further measurement.<span class="citation" data-cites="abbe1873"><sup><a href="notes-and-references.html#ref-abbe1873" role="doc-biblioref">67</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-fifteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-fifteen-notes">Chapter 15 — The Molecular Machine That Doesn’t Run the Muscle</h2>
+<div id="abr15-cross-bridges">
+<p><strong>64.</strong> A. F. Huxley and R. M. Simmons imposed a sudden change in the length of an active muscle fiber and recorded how its tension recovered. From the timing of that recovery they proposed a movement of cross-bridges already attached to the thin filament.<span class="citation" data-cites="huxley-simmons1971"><sup><a href="notes-and-references.html#ref-huxley-simmons1971" role="doc-biblioref">68</a></sup></span></p>
+</div>
+<div id="abr15-thermodynamics">
+<p><strong>65.</strong> In “The Problem with Inventing Molecular Mechanisms to Fit Thermodynamic Equations of Muscle,” I ask what would let an experiment distinguish a molecular explanation of muscle force from a thermodynamic one when both reproduce the same force measurement.<span class="citation" data-cites="baker2023-muscle"><sup><a href="notes-and-references.html#ref-baker2023-muscle" role="doc-biblioref">69</a></sup></span></p>
+</div>
+<div id="abr15-occupancy">
+<p><strong>66.</strong> Kittel and Kroemer give the quantum occupancy formula in chapter 6 of <em>Thermal Physics</em>. The comparison here concerns the mathematical form of the occupied fraction. In muscle, the two alternatives are resolved myosin states, and their relative occupancy is read under specified chemical and mechanical conditions.<span class="citation" data-cites="kittel-kroemer1980"><sup><a href="notes-and-references.html#ref-kittel-kroemer1980" role="doc-biblioref">70</a></sup></span></p>
+</div>
+<div id="abr15-catalytic-cycle">
+<p><strong>67.</strong> R. W. Lymn and E. W. Taylor used rapid kinetic measurements to work out the sequence by which ATP binding, detachment from actin, and ATP hydrolysis enter the actomyosin cycle. The enzyme can return to an equivalent catalytic state after a molecule of ATP has been consumed.<span class="citation" data-cites="lymn-taylor1971"><sup><a href="notes-and-references.html#ref-lymn-taylor1971" role="doc-biblioref">71</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-sixteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-sixteen-notes">Chapter 16 — What Is Heat?</h2>
+<div id="abr16-heat">
+<p><strong>68.</strong> The IUPAC <em>Gold Book</em> defines heat by the transfer of energy between bodies at different temperatures. For the cup on the table, the definition tells us what crossed the boundary. To describe the condition of the coffee at either end of the exchange, we need a state variable such as internal energy.<span class="citation" data-cites="iupac-heat"><sup><a href="notes-and-references.html#ref-iupac-heat" role="doc-biblioref">72</a></sup></span></p>
+</div>
+<div id="abr16-warmth">
+<p><strong>69.</strong> Hans U. Fuchs, Michele D’Anna, and Federico Corni also begin with the experience of warmth. In “Entropy and the Experience of Heat,” they ask how that experience shapes our picture of a thermal quantity that can accumulate in a body. Their argument leads them to entropy.<span class="citation" data-cites="fuchs2022-heat"><sup><a href="notes-and-references.html#ref-fuchs2022-heat" role="doc-biblioref">73</a></sup></span></p>
+</div>
+<div id="abr16-clausius">
+<p><strong>70.</strong> In his 1850 paper on the motive power of heat, Rudolf Clausius kept Carnot’s insight that the temperatures of the two reservoirs matter. He changed the energy account. Over a complete engine cycle, the heat received from the hot reservoir exceeds the heat delivered to the cold one by the amount of work the engine supplies.<span class="citation" data-cites="clausius1851"><sup><a href="notes-and-references.html#ref-clausius1851" role="doc-biblioref">74</a></sup></span></p>
+</div>
+<div id="abr16-ratchet">
+<p><strong>71.</strong> In “Ratchet and Pawl,” Richard Feynman imagines gas molecules knocking against little vanes on a shaft. A catch on a toothed wheel is supposed to hold each forward gain, but the catch itself jiggles and can slip. With both sides at one temperature, the device cannot steadily lift a weight. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-ii.md#1121-the-feynman-ratchet-shares-the-same-stall-condition">Part II, §11.21 of the R²D canon</a> returns to the ratchet in its discussion of stall.<span class="citation" data-cites="feynman-ratchet"><sup><a href="notes-and-references.html#ref-feynman-ratchet" role="doc-biblioref">75</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-seventeen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-seventeen-notes">Chapter 17 — Why Life Exists</h2>
+<div id="abr17-homeostasis">
+<p><strong>72.</strong> Walter B. Cannon asked how coordinated physiological responses keep conditions inside an organism within bounds through disturbances. A steady reading can itself be evidence that several organs are at work.<span class="citation" data-cites="cannon1929"><sup><a href="notes-and-references.html#ref-cannon1929" role="doc-biblioref">76</a></sup></span></p>
+</div>
+<div id="abr17-schrodinger">
+<p><strong>73.</strong> In chapter 6 of <em>What Is Life?</em>, Erwin Schrödinger describes an organism as feeding on “negative entropy.” In his note to the chapter he explains why he would have used free energy for an audience of physicists. His question concerns what the organism draws from its surroundings. The well in this essay describes how many realizations belong to each class at a specified boundary.<span class="citation" data-cites="schrodinger1944"><sup><a href="notes-and-references.html#ref-schrodinger1944" role="doc-biblioref">77</a></sup></span></p>
+</div>
+<div id="abr17-autopoiesis">
+<p><strong>74.</strong> Francisco Varela, Humberto Maturana, and Ricardo Uribe used <em>autopoiesis</em> to describe an organization in which a network produces components that renew the network and constitute its boundary. The question here is what the enclosing world must continue to supply for that renewal to remain possible.<span class="citation" data-cites="varela1974"><sup><a href="notes-and-references.html#ref-varela1974" role="doc-biblioref">78</a></sup></span></p>
+</div>
+<div id="abr17-symbiosis">
+<p><strong>75.</strong> Colleen Cavanaugh and colleagues found bacterial cells inside the hydrothermal-vent tube worm <em>Riftia pachyptila</em>. Their evidence suggested that sulfur-oxidizing partners helped nourish the animal. Where should we draw the boundary when asking how this worm feeds?<span class="citation" data-cites="cavanaugh1981"><sup><a href="notes-and-references.html#ref-cavanaugh1981" role="doc-biblioref">30</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-eighteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-eighteen-notes">Chapter 18 — Who Selects What Lives?</h2>
+<div id="abr18-darwin">
+<p><strong>76.</strong> In chapter III of <em>On the Origin of Species</em>, Darwin includes dependence in what he calls the struggle for existence. Mistletoe needs a host tree and birds to disperse its seeds. In chapter V he explains what he means when he attributes a particular variation to chance: its cause is unknown to him.<span class="citation" data-cites="darwin1859"><sup><a href="notes-and-references.html#ref-darwin1859" role="doc-biblioref">79</a></sup></span></p>
+</div>
+<div id="abr18-landscape">
+<p><strong>77.</strong> Figure 4 in Sewall Wright’s 1932 paper shows a population occupying part of a larger field of gene combinations. Height in Wright’s landscape represents selective value. Depth in the ten-coin well records how many arrangements belong to a class.<span class="citation" data-cites="wright1932"><sup><a href="notes-and-references.html#ref-wright1932" role="doc-biblioref">80</a></sup></span></p>
+</div>
+<div id="abr18-transitions">
+<p><strong>78.</strong> Eörs Szathmáry and John Maynard Smith identify transitions in which entities once capable of independent replication come to reproduce only as parts of a larger unit. After such a transition, what is it that leaves descendants?<span class="citation" data-cites="szathmary1995"><sup><a href="notes-and-references.html#ref-szathmary1995" role="doc-biblioref">81</a></sup></span></p>
+</div>
+<div id="abr18-distribution">
+<p><strong>79.</strong> In <em>Full House</em>, Stephen Jay Gould asks readers to consider the distribution of forms across the history of life. Its most complex members can become more elaborate while bacteria continue to flourish. Following only the extreme end of that distribution gives a different impression of where life has been going.<span class="citation" data-cites="gould1996"><sup><a href="notes-and-references.html#ref-gould1996" role="doc-biblioref">82</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-nineteen-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-nineteen-notes">Chapter 19 — The Forest Is More Than Its Trees</h2>
+<div id="abr19-ecosystem">
+<p><strong>80.</strong> When A. G. Tansley introduced the term <em>ecosystem</em>, he included both organisms and the physical conditions with which they interact. He also questioned the practice of calling a plant community a complex organism.<span class="citation" data-cites="tansley1935"><sup><a href="notes-and-references.html#ref-tansley1935" role="doc-biblioref">83</a></sup></span></p>
+</div>
+<div id="abr19-resilience">
+<p><strong>81.</strong> C. S. Holling distinguished the speed with which a system returns toward equilibrium from the amount of disturbance its relationships can absorb and still persist. A count of seedlings one year after a fire can begin to answer the first question. The second requires specifying which forest relationships endure.<span class="citation" data-cites="holling1973"><sup><a href="notes-and-references.html#ref-holling1973" role="doc-biblioref">84</a></sup></span></p>
+</div>
+<div id="abr19-firetree">
+<p><strong>82.</strong> Peter Vitousek and Lawrence Walker studied the introduced firetree on young volcanic soils in Hawaiʻi. The tree and its nitrogen-fixing partners increased the supply of a scarce nutrient. Other organisms then encountered different growing conditions.<span class="citation" data-cites="vitousek-walker1989"><sup><a href="notes-and-references.html#ref-vitousek-walker1989" role="doc-biblioref">85</a></sup></span></p>
+</div>
+<div id="abr19-engineers">
+<p><strong>83.</strong> Clive Jones, John Lawton, and Moshe Shachak called organisms such as beavers <em>ecosystem engineers</em>. By rearranging wood and changing the flow of water, a beaver changes which resources and habitats are available to other species.<span class="citation" data-cites="jones1994"><sup><a href="notes-and-references.html#ref-jones1994" role="doc-biblioref">86</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-notes">Chapter 20 — The Protagonists of Our Equations</h2>
+<div id="abr20-crossbridge">
+<p><strong>84.</strong> In his 1957 model, A. F. Huxley assigned rates of attachment and detachment that depended on the displacement of a cross-bridge. With those assumptions, he could relate the behavior of the bridges to the force and speed of a shortening muscle.<span class="citation" data-cites="huxley1957"><sup><a href="notes-and-references.html#ref-huxley1957" role="doc-biblioref">87</a></sup></span></p>
+</div>
+<div id="abr20-identifiability">
+<p><strong>85.</strong> Richard Bellman and Karl Johan Åström ask what can be recovered about a system’s interior from measurements of its inputs and outputs. If two parameter choices give exactly the same response throughout the specified experiment, measuring that response to another decimal place cannot decide between them.<span class="citation" data-cites="bellman-astrom1970"><sup><a href="notes-and-references.html#ref-bellman-astrom1970" role="doc-biblioref">88</a></sup></span></p>
+</div>
+<div id="abr20-equation-search">
+<p><strong>86.</strong> Michael Schmidt and Hod Lipson used a computer to search motion records, including those of a double pendulum, for mathematical relationships. The experimenters supplied the measurements. The program searched for expressions that captured regularities in how the measured quantities changed together.<span class="citation" data-cites="schmidt-lipson2009"><sup><a href="notes-and-references.html#ref-schmidt-lipson2009" role="doc-biblioref">89</a></sup></span></p>
+</div>
+<div id="abr20-lensing">
+<p><strong>87.</strong> Emilio Falco, Marc Gorenstein, and Irwin Shapiro showed how a change in the projected mass distribution, together with a rescaling of the inferred source position, can preserve the positions and relative magnifications of gravitationally lensed images. Even precisely located images can leave freedom in the reconstruction.<span class="citation" data-cites="falco1985"><sup><a href="notes-and-references.html#ref-falco1985" role="doc-biblioref">90</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-one-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-one-notes">Chapter 21 — Quantum Mechanics Without Tiny Objects</h2>
+<div id="abr21-tracks">
+<p><strong>88.</strong> In a cloud chamber, droplets can mark a nearly straight track. Nevill Mott asked how an outgoing spherical alpha wave could give rise to such a record. In his model the joint excitation of two atoms is appreciable when they lie nearly along the same ray from the source. A line of records tells us more than one endpoint. The calculation explains why the records line up.<span class="citation" data-cites="mott1929"><sup><a href="notes-and-references.html#ref-mott1929" role="doc-biblioref">91</a></sup></span></p>
+</div>
+<div id="abr21-occupancy">
+<p><strong>89.</strong> S. N. Bose counted how many phase-space cells are empty, how many have occupancy one, how many have occupancy two, and so on. The entry “two” contributes to the count without requiring names for the individual quanta.<span class="citation" data-cites="bose1924"><sup><a href="notes-and-references.html#ref-bose1924" role="doc-biblioref">92</a></sup></span></p>
+</div>
+<div id="abr21-energy-flux">
+<p><strong>90.</strong> John Henry Poynting related the flow of electromagnetic energy to the electric and magnetic fields. In a sinusoidal traveling plane wave the fields both reverse after half a cycle. Their cross product still points forward. Each field can average to zero over the cycle while energy continues to cross a surface.<span class="citation" data-cites="poynting1884"><sup><a href="notes-and-references.html#ref-poynting1884" role="doc-biblioref">93</a></sup></span></p>
+</div>
+<div id="abr21-spectral-lines">
+<p><strong>91.</strong> Werner Heisenberg’s 1925 paper reorganized the calculation around transitions between atomic states. The frequencies and intensities of spectral lines were accessible to observation. They provided a starting point for a mechanics that could dispense with a pictured electron orbit.<span class="citation" data-cites="heisenberg1925"><sup><a href="notes-and-references.html#ref-heisenberg1925" role="doc-biblioref">94</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-two-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-two-notes">Chapter 22 — Gravity: Area, Mass, and the Horizon</h2>
+<div id="abr22-barometer">
+<p><strong>92.</strong> In his letter to Pascal of September 22, 1648, Florin Périer describes a further check on the way down. Partway down the mountain he measured a column higher than at the summit and lower than in the garden. The instrument left with Father Chastin let him compare each reading with a place where the altitude had stayed the same.<span class="citation" data-cites="perier1648"><sup><a href="notes-and-references.html#ref-perier1648" role="doc-biblioref">95</a></sup></span></p>
+</div>
+<div id="abr22-rest-energy">
+<p><strong>93.</strong> Einstein compared the same emission of light as seen by two observers in uniform motion relative to one another. In the body’s own frame the two flashes balance and it stays at rest. Comparing the energy accounts led him to conclude that a body loses mass when it gives off energy.<span class="citation" data-cites="einstein1905-inertia"><sup><a href="notes-and-references.html#ref-einstein1905-inertia" role="doc-biblioref">96</a></sup></span></p>
+</div>
+<div id="abr22-hologram">
+<p><strong>94.</strong> Gerard ’t Hooft asked how many independent distinctions it takes to describe a region when gravity matters. Leonard Susskind developed the image of a hologram to explore how information about the region could be represented on a surface. Raphael Bousso’s review traces the reasoning from black-hole entropy to bounds on information.<span class="citation" data-cites="thooft1993 susskind1995 bousso2002"><sup><a href="notes-and-references.html#ref-thooft1993" role="doc-biblioref">97</a>,<a href="notes-and-references.html#ref-susskind1995" role="doc-biblioref">98</a>,<a href="notes-and-references.html#ref-bousso2002" role="doc-biblioref">99</a></sup></span></p>
+</div>
+<div id="abr22-reconstruction">
+<p><strong>95.</strong> Juan Maldacena proposed a correspondence in which a theory with gravity and a theory on its boundary describe the same physics in a particular kind of spacetime. In that setting, Shinsei Ryu and Tadashi Takayanagi related a measure of quantum entanglement for a boundary region to the area of a surface extending into the interior. Raphael Bousso and Geoff Penington later asked what can be reconstructed when the region one starts from itself has gravity.<span class="citation" data-cites="maldacena1998 ryu-takayanagi2006 bousso-penington2023"><sup><a href="notes-and-references.html#ref-maldacena1998" role="doc-biblioref">100</a>,<a href="notes-and-references.html#ref-ryu-takayanagi2006" role="doc-biblioref">101</a>,<a href="notes-and-references.html#ref-bousso-penington2023" role="doc-biblioref">102</a></sup></span></p>
+</div>
+<div id="abr22-bullet-cluster">
+<p><strong>96.</strong> Clowe and colleagues compared the lensing reconstruction of the Bullet Cluster with the galaxies and the X-ray-emitting gas. The separation let them test where the gravitating mass lay relative to the ordinary matter. <a href="#abr20-lensing">Note 87</a> describes the freedom that can remain in a mass reconstruction even when the positions of the images are known accurately.<span class="citation" data-cites="clowe2006"><sup><a href="notes-and-references.html#ref-clowe2006" role="doc-biblioref">103</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-three-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-three-notes">Chapter 23 — Light and Mass: Two Readings of One World</h2>
+<div id="abr23-moving-hydrogen">
+<p><strong>97.</strong> Ives and Stilwell were looking for a much smaller effect than the red and blue shifts separately. On the wavelength scale of the plate, the midpoint between the two shifted lines lay slightly toward the red of the line from hydrogen at rest. That displacement gave them a way to test how motion changes the rate of an atomic clock.<span class="citation" data-cites="ives-stilwell1938"><sup><a href="notes-and-references.html#ref-ives-stilwell1938" role="doc-biblioref">104</a></sup></span></p>
+</div>
+<div id="abr23-binding-energy">
+<p><strong>98.</strong> Rainville and colleagues compared masses by measuring how fast charged atoms circled in an electromagnetic trap. For the light measurement, crystals with a known spacing between their layers served as rulers. The angle through which the crystals deflected the gamma rays gave their wavelengths. The energy account also included the small recoil of the nucleus as it emitted the radiation.<span class="citation" data-cites="rainville2005"><sup><a href="notes-and-references.html#ref-rainville2005" role="doc-biblioref">105</a></sup></span></p>
+</div>
+<div id="abr23-enclosing-count">
+<p><strong>99.</strong> In the seven-position example, a local coupling can also distinguish the two switch states while giving the same magnitude when its orientation is reversed. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.md">Addendum 150</a> sets out the conditions for that third reading. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-151-retained-constraint-as-enclosing-compatibility.md">Addendum 151</a> includes an environment with specified ways to fit the smaller system. The enlarged count then has 125 possible arrangements. A restriction already included in that count would be counted twice if we imposed it again. Each physical application still needs its own calibration.</p>
+</div>
+</section>
+<section id="chapter-twenty-four-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-four-notes">Chapter 24 — The Universe Did Not Begin with an Equation</h2>
+<div id="abr24-horn">
+<p><strong>100.</strong> Penzias and Wilson reported the excess at one microwave frequency. Dicke, Peebles, Roll, and Wilkinson discussed its possible cosmological origin in the companion paper. The possibility had a history of its own. In 1948 Ralph Alpher and Robert Herman had estimated that an expanding universe with a hot early phase would retain a radiation background only a few degrees above absolute zero.<span class="citation" data-cites="penzias-wilson1965 dicke1965 alpher-herman1948"><sup><a href="notes-and-references.html#ref-penzias-wilson1965" role="doc-biblioref">106</a>,<a href="notes-and-references.html#ref-dicke1965" role="doc-biblioref">107</a>,<a href="notes-and-references.html#ref-alpher-herman1948" role="doc-biblioref">108</a></sup></span></p>
+</div>
+<div id="abr24-spectrum">
+<p><strong>101.</strong> Mather and colleagues reported COBE’s first spectrum in 1990. A thermal source at a single temperature has a characteristic brightness at each wavelength. A single measurement can match one point on that curve. COBE could ask whether the same temperature accounted for the shape across the measured range.<span class="citation" data-cites="mather1990"><sup><a href="notes-and-references.html#ref-mather1990" role="doc-biblioref">109</a></sup></span></p>
+</div>
+<div id="abr24-stellar-clock">
+<p><strong>102.</strong> Jimenez and Loeb proposed comparing the ages of old stellar populations at neighboring redshifts. The quantity they needed was the elapsed time between the two stages. Choosing populations with comparable formation histories matters because a burst of newly formed stars can also change the spectrum of a galaxy.<span class="citation" data-cites="jimenez-loeb2002"><sup><a href="notes-and-references.html#ref-jimenez-loeb2002" role="doc-biblioref">110</a></sup></span></p>
+</div>
+<div id="abr24-singularity">
+<p><strong>103.</strong> In 1931 Georges Lemaître imagined tracing the universe back to a few quanta, perhaps even a single one. Decades later Hawking and Penrose proved a conditional result about the extent of paths in spacetime. The theorem establishes what physicists call <em>geodesic incompleteness</em>. It leaves open what, if anything, a more complete physical account would assign to that limit.<span class="citation" data-cites="lemaitre1931 hawking-penrose1970"><sup><a href="notes-and-references.html#ref-lemaitre1931" role="doc-biblioref">111</a>,<a href="notes-and-references.html#ref-hawking-penrose1970" role="doc-biblioref">112</a></sup></span></p>
+</div>
+<div id="abr24-supernovae">
+<p><strong>104.</strong> Adam Riess and the High-Z Supernova Search Team reported their evidence in 1998. Saul Perlmutter and the Supernova Cosmology Project published results from 42 distant supernovae in 1999. Both groups compared nearby and distant explosions and examined how uncertainties in their brightness affected the expansion histories favored by the data.<span class="citation" data-cites="riess1998 perlmutter1999"><sup><a href="notes-and-references.html#ref-riess1998" role="doc-biblioref">113</a>,<a href="notes-and-references.html#ref-perlmutter1999" role="doc-biblioref">114</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-five-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-five-notes">Chapter 25 — Are We Done Realizing?</h2>
+<div id="abr25-machine-originality">
+<p><strong>105.</strong> In her 1843 notes on the Analytical Engine, Ada Lovelace imagined it composing music if the relations among sounds could be expressed in a form the machine could use. She also asked what such an engine could originate. Alan Turing returned to that question in 1950 and remarked on how often machines surprised him. For a scientist, surprise opens a further question. What could we measure to learn whether the unexpected result tells us something about nature?<span class="citation" data-cites="lovelace1843 turing1950"><sup><a href="notes-and-references.html#ref-lovelace1843" role="doc-biblioref">115</a>,<a href="notes-and-references.html#ref-turing1950" role="doc-biblioref">116</a></sup></span></p>
+</div>
+<div id="abr25-research-assessment">
+<p><strong>106.</strong> The San Francisco Declaration on Research Assessment asks evaluators to read a contribution on its own merits. A journal’s impact factor summarizes citations across a collection of papers. The scientist under consideration did a particular piece of work. To learn what that work established, the evaluator has to change the scale of the inquiry.<span class="citation" data-cites="dora2013"><sup><a href="notes-and-references.html#ref-dora2013" role="doc-biblioref">117</a></sup></span></p>
+</div>
+<div id="abr25-strong-inference">
+<p><strong>107.</strong> John Platt asked investigators to set out competing hypotheses and choose an experiment for which they predict different outcomes. In the muscle example, the question is which reading could separate two accounts of the motor. If both predict the same force curve, measuring that curve more precisely still leaves both in play.<span class="citation" data-cites="platt1964"><sup><a href="notes-and-references.html#ref-platt1964" role="doc-biblioref">118</a></sup></span></p>
+</div>
+<div id="abr25-robot-scientist">
+<p><strong>108.</strong> King’s team supplied a model of yeast metabolism and an automated laboratory. Adam used the model to propose gene functions and choose comparisons between yeast strains under different conditions. A growth curve then gave the investigators an experimental check on a prediction. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.md">Addendum 88</a> asks what a system can learn by surveying a record and what has to take place in the enclosing world for a new experience to be recorded.<span class="citation" data-cites="king2009"><sup><a href="notes-and-references.html#ref-king2009" role="doc-biblioref">119</a></sup></span></p>
+</div>
+<div id="abr25-blue-sky">
+<p><strong>109.</strong> Tyndall studied the light scattered sideways by a fine cloud in his tube and the light transmitted along it. In 1899 Lord Rayleigh took up the question the clear sky poses. The molecules of the air themselves scatter light, so suspended particles are unnecessary for a clear sky to appear blue.<span class="citation" data-cites="tyndall1869 rayleigh1899"><sup><a href="notes-and-references.html#ref-tyndall1869" role="doc-biblioref">120</a>,<a href="notes-and-references.html#ref-rayleigh1899" role="doc-biblioref">121</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-six-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-six-notes">Chapter 26 — Education Beyond the Cave</h2>
+<div id="abr26-physics-problems">
+<p><strong>110.</strong> Michelene Chi, Paul Feltovich, and Robert Glaser asked participants to sort physics problems. Beginners often grouped problems by something visible in the setup, such as a block on an inclined plane. Experts more often grouped them by the physical principle they would use to solve them. The second examination in this essay asks a further question. What observation would tell the student whether that principle applies here?<span class="citation" data-cites="chi-feltovich-glaser1981"><sup><a href="notes-and-references.html#ref-chi-feltovich-glaser1981" role="doc-biblioref">122</a></sup></span></p>
+</div>
+<div id="abr26-dewey-cotton">
+<p><strong>111.</strong> In the first chapter of <em>The School and Society</em>, Dewey describes children handling raw cotton and wool. After working with the fibers, they faced another practical question. How could they straighten the tangles in wool so it could be spun? They worked out a carding tool of their own, using boards fitted with pins.<span class="citation" data-cites="dewey-school-society"><sup><a href="notes-and-references.html#ref-dewey-school-society" role="doc-biblioref">123</a></sup></span></p>
+</div>
+<div id="abr26-historical-evidence">
+<p><strong>112.</strong> Samuel Wineburg asked historians and high-school students to examine written and pictorial accounts of the Battle of Lexington. A student comparing the accounts can ask who made each record, when it was made, and what its maker could have known. Those questions change what a detail in a picture or a sentence in a testimony can establish.<span class="citation" data-cites="wineburg1991"><sup><a href="notes-and-references.html#ref-wineburg1991" role="doc-biblioref">124</a></sup></span></p>
+</div>
+<div id="abr26-plato-return">
+<p><strong>113.</strong> In book VII of Plato’s <em>Republic</em>, Socrates compares educating a person to turning the whole body so that the eyes can face the light (518b–d). Later he argues that the city can require those it has educated to return to the cave and share responsibility for governing it (519c–520d). The professor’s question in this essay extends that image to what a teacher might learn on returning.<span class="citation" data-cites="plato-republic-vii"><sup><a href="notes-and-references.html#ref-plato-republic-vii" role="doc-biblioref">125</a></sup></span></p>
+</div>
+</section>
+<section id="chapter-twenty-seven-notes" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="chapter-twenty-seven-notes">Chapter 27 — What Remains Worth Caring For?</h2>
+<div id="abr27-grain">
+<p><strong>114.</strong> In the transition away from wartime requisitions, Lenin argued for a tax in kind and a limited reopening of local exchange. Farmers could know in advance what the state would claim and make their planting decisions accordingly. His argument for changing the policy draws out the difference between obtaining grain for immediate needs and sustaining the production on which later deliveries depend.<span class="citation" data-cites="lenin1921-tax"><sup><a href="notes-and-references.html#ref-lenin1921-tax" role="doc-biblioref">126</a></sup></span></p>
+</div>
+<div id="abr27-bargaining">
+<p><strong>115.</strong> G. Lowell Field traced how Fascist Italy organized labor relations through officially recognized syndicates. The system gave these bodies a monopoly over collective representation, made their agreements binding across the category they represented, and outlawed strikes and lockouts. An agreement could govern a worker’s livelihood even when that worker had no independent choice of bargaining agent.<span class="citation" data-cites="field1938"><sup><a href="notes-and-references.html#ref-field1938" role="doc-biblioref">127</a></sup></span></p>
+</div>
+<div id="abr27-forgiveness">
+<p><strong>116.</strong> In §33 of <em>The Human Condition</em>, Hannah Arendt asks how people can retain their capacity to act together when a deed, once performed, is irreversible. Forgiveness leaves room for another beginning. The distinction between the parent’s memory of the missed water and what the child may yet do develops that question in the language of this book.<span class="citation" data-cites="arendt1958-condition"><sup><a href="notes-and-references.html#ref-arendt1958-condition" role="doc-biblioref">128</a></sup></span></p>
+</div>
+<div id="abr27-error">
+<p><strong>117.</strong> James Reason asks what conditions make similar errors recur when different people occupy the same role. His account of error management directs attention to the design of the work and to the safeguards that might catch a mistake before it does harm.<span class="citation" data-cites="reason2000"><sup><a href="notes-and-references.html#ref-reason2000" role="doc-biblioref">129</a></sup></span></p>
+</div>
+</section>
+<section id="bibliography" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="bibliography">Bibliography</h2>
+<div id="refs" class="references csl-bib-body" data-entry-spacing="1" role="list">
+<div id="ref-euclid-elements" class="csl-entry" role="listitem">
+1. Euclid. <em>Elements</em>. <a href="https://mathcs.clarku.edu/~djoyce/elements/bookI/defI15.html">https://mathcs.clarku.edu/~djoyce/elements/bookI/defI15.html</a>
+</div>
+<div id="ref-aristotle-poetics" class="csl-entry" role="listitem">
+2. Aristotle. <em>Poetics</em>. <a href="https://classics.mit.edu/Aristotle/poetics.1.1.html">https://classics.mit.edu/Aristotle/poetics.1.1.html</a>
+</div>
+<div id="ref-anderson1972" class="csl-entry" role="listitem">
+3. P. W. Anderson. More is different. <em>Science</em> 177(4047) (1972)
+pp. 393–396. https://doi.org/<a href="https://doi.org/10.1126/science.177.4047.393">10.1126/science.177.4047.393</a>
+</div>
+<div id="ref-baker1999" class="csl-entry" role="listitem">
+4. Josh E. Baker, Leslie E. W. LaConte, Ingrid Brust-Mascher, and David
+D. Thomas. Mechanochemical coupling in spin-labeled, active, isometric
+muscle. <em>Biophysical Journal</em> 77(5) (1999) pp. 2657–2664.
+https://doi.org/<a href="https://doi.org/10.1016/S0006-3495(99)77100-6">10.1016/S0006-3495(99)77100-6</a>
+</div>
+<div id="ref-aristotle-metaphysics" class="csl-entry" role="listitem">
+5. Aristotle. <em>Metaphysics</em>. <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/">https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/</a>
+</div>
+<div id="ref-ehrenfels1890" class="csl-entry" role="listitem">
+6. Christian von Ehrenfels. Über gestaltqualitäten.
+<em>Vierteljahrsschrift für wissenschaftliche Philosophie</em> 14 (1890)
+pp. 249–292. <a href="https://philpapers.org/archive/EHROQ.pdf">https://philpapers.org/archive/EHROQ.pdf</a>
+</div>
+<div id="ref-aristotle-physics-iv" class="csl-entry" role="listitem">
+7. Aristotle. <em>Physics, book <span>IV</span>, chapter 14</em>. <a href="https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf">https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf</a>
+</div>
+<div id="ref-augustine-city-xii" class="csl-entry" role="listitem">
+8. Augustine of Hippo. <em>The city of god, book <span>XII</span>,
+chapter 13</em>. <a href="https://katholikon.org/augustine/city-of-god/b12c13">https://katholikon.org/augustine/city-of-god/b12c13</a>
+</div>
+<div id="ref-english2006" class="csl-entry" role="listitem">
+9. Brian P. English, Wei Min, Antoine M. van Oijen, Kang Taek Lee,
+Guobin Luo, Hongye Sun, Binny J. Cherayil, S. C. Kou, and X. Sunney Xie.
+Ever-fluctuating single enzyme molecules: <span>Michaelis–Menten</span>
+equation revisited. <em>Nature Chemical Biology</em> 2(2) (2006) pp.
+87–94. https://doi.org/<a href="https://doi.org/10.1038/nchembio759">10.1038/nchembio759</a>
+</div>
+<div id="ref-bastos2020" class="csl-entry" role="listitem">
+10. Marcelo B. Bastos, Daniel Burkhoff, Jiri Maly, Joost Daemen,
+Corstiaan A. den Uil, Koen Ameloot, Mattie Lenzen, Felix Mahfoud, Felix
+Zijlstra, Jan J. Schreuder, and Nicolas M. Van Mieghem. Invasive left
+ventricle pressure–volume analysis: Overview and practical clinical
+implications. <em>European Heart Journal</em> 41(12) (2020) pp.
+1286–1297. https://doi.org/<a href="https://doi.org/10.1093/eurheartj/ehz552">10.1093/eurheartj/ehz552</a>
+</div>
+<div id="ref-harvey1628" class="csl-entry" role="listitem">
+11. William Harvey. <em>De motu cordis, chapter <span>IX</span></em>.
+(1628). <a href="https://bertie.ccsu.edu/naturesci/evolution/unit10background/HarveyNine.html">https://bertie.ccsu.edu/naturesci/evolution/unit10background/HarveyNine.html</a>
+</div>
+<div id="ref-heraclitus-b12" class="csl-entry" role="listitem">
+12. Heraclitus. River fragment (<span>DK</span> 22 <span>B12</span>). <a href="https://plato.stanford.edu/entries/heraclitus/#Flu">https://plato.stanford.edu/entries/heraclitus/#Flu</a>
+</div>
+<div id="ref-escher1938" class="csl-entry" role="listitem">
+13. M. C. Escher. Sky and water <span>I</span>. (1938). <a href="https://www.nga.gov/artworks/54215-sky-and-water-i">https://www.nga.gov/artworks/54215-sky-and-water-i</a>
+</div>
+<div id="ref-ezekiel-wheels" class="csl-entry" role="listitem">
+14. <em>Ezekiel 1:15–22</em>. (2011). <a href="https://bible.usccb.org/bible/ezekiel/1">https://bible.usccb.org/bible/ezekiel/1</a>
+</div>
+<div id="ref-laage-hynes2006" class="csl-entry" role="listitem">
+15. Damien Laage and James T. Hynes. A molecular jump mechanism of water
+reorientation. <em>Science</em> 311(5762) (2006) pp. 832–835.
+https://doi.org/<a href="https://doi.org/10.1126/science.1122154">10.1126/science.1122154</a>
+</div>
+<div id="ref-hofstadter1979" class="csl-entry" role="listitem">
+16. Douglas R. Hofstadter. <em>Gödel, escher, bach: An eternal golden
+braid</em>. (1979). <a href="https://bert.stuy.edu/pbrooks/fall2014/materials/HumanReasoning/Hofstadter-PreludeAntFugue.pdf">https://bert.stuy.edu/pbrooks/fall2014/materials/HumanReasoning/Hofstadter-PreludeAntFugue.pdf</a>
+</div>
+<div id="ref-wang2012" class="csl-entry" role="listitem">
+17. Robin R. Wang. <em>Yinyang: The way of heaven and earth in chinese
+thought and culture</em>. (2012). <a href="https://assets.cambridge.org/97811070/00155/excerpt/9781107000155_excerpt.pdf">https://assets.cambridge.org/97811070/00155/excerpt/9781107000155_excerpt.pdf</a>
+</div>
+<div id="ref-plofker2009" class="csl-entry" role="listitem">
+18. Kim Plofker. <em>Mathematics in <span>India</span></em>. (2009). <a href="https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf">https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf</a>
+</div>
+<div id="ref-kulkarni-prosody" class="csl-entry" role="listitem">
+19. Amba Kulkarni. Recursion and combinatorial mathematics in
+<span>Chandashaastra</span>. (2008). <a href="https://arxiv.org/abs/math/0703658">https://arxiv.org/abs/math/0703658</a>
+</div>
+<div id="ref-fisher1937" class="csl-entry" role="listitem">
+20. R. A. Fisher. <em>The design of experiments</em>. (1937). <a href="https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf">https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf</a>
+</div>
+<div id="ref-pascal1665" class="csl-entry" role="listitem">
+21. Blaise Pascal. <em>Traité du triangle arithmétique</em>. (1665). <a href="https://gallica.bnf.fr/ark:/12148/btv1b86262012">https://gallica.bnf.fr/ark:/12148/btv1b86262012</a>
+</div>
+<div id="ref-galileo-dice" class="csl-entry" role="listitem">
+22. Galileo Galilei. Sopra le scoperte dei dadi. <em>Le opere di galileo
+galilei</em> 8 (1898) pp. 591–594. <a href="https://web.universiteitleiden.nl/fsw/verduin/stathist/galileo.htm">https://web.universiteitleiden.nl/fsw/verduin/stathist/galileo.htm</a>
+</div>
+<div id="ref-leibniz1714" class="csl-entry" role="listitem">
+23. Gottfried Wilhelm Leibniz. <em>Monadology</em>. (1714). <a href="https://hume.ucdavis.edu/kant/MONADOLO.HTM">https://hume.ucdavis.edu/kant/MONADOLO.HTM</a>
+</div>
+<div id="ref-sharp-matschinsky2015" class="csl-entry" role="listitem">
+24. Kim Sharp and Franz Matschinsky. Translation of <span>Ludwig
+Boltzmann</span>’s paper <span>“on the relationship between the second
+fundamental theorem of the mechanical theory of heat and probability
+calculations regarding the conditions for thermal equilibrium.”</span>
+<em>Entropy</em> 17(4) (2015) pp. 1971–2009. https://doi.org/<a href="https://doi.org/10.3390/e17041971">10.3390/e17041971</a>
+</div>
+<div id="ref-uffink2024" class="csl-entry" role="listitem">
+25. Jos Uffink. Boltzmann’s work in statistical physics. (2024). <a href="https://plato.stanford.edu/entries/statphys-boltzmann/">https://plato.stanford.edu/entries/statphys-boltzmann/</a>
+</div>
+<div id="ref-aristotle-generation" class="csl-entry" role="listitem">
+26. Aristotle. <em>On generation and corruption, book <span>I</span>,
+chapter 8</em>. <a href="https://classics.mit.edu/Aristotle/gener_corr.1.i.html">https://classics.mit.edu/Aristotle/gener_corr.1.i.html</a>
+</div>
+<div id="ref-aristotle-interpretation" class="csl-entry" role="listitem">
+27. Aristotle. <em>On interpretation, chapter 9</em>. <a href="https://classics.mit.edu/Aristotle/interpretation.1.1.html">https://classics.mit.edu/Aristotle/interpretation.1.1.html</a>
+</div>
+<div id="ref-gibbs1902" class="csl-entry" role="listitem">
+28. J. Willard Gibbs. <em>Elementary principles in statistical
+mechanics</em>. (1902). <a href="https://gilles.montambaux.com/files/histoire-physique/Gibbs-1902-ElementaryPrinciplesInStatisticalMechanics.pdf">https://gilles.montambaux.com/files/histoire-physique/Gibbs-1902-ElementaryPrinciplesInStatisticalMechanics.pdf</a>
+</div>
+<div id="ref-cicero-fate" class="csl-entry" role="listitem">
+29. Marcus Tullius Cicero. <em>On fate, §§41–43</em>. <a href="https://en.mouseia.org/texts/cicero-fato/chapter-19">https://en.mouseia.org/texts/cicero-fato/chapter-19</a>
+</div>
+<div id="ref-cleanthes-destiny" class="csl-entry" role="listitem">
+30. Cleanthes. Verses on <span>Zeus</span> and <span>Destiny</span>,
+preserved in <span>Epictetus</span>, enchiridion 53. <a href="https://www.stoicsource.com/epictetus/enchiridion/53/">https://www.stoicsource.com/epictetus/enchiridion/53/</a>
+</div>
+<div id="ref-lucretius-swerve" class="csl-entry" role="listitem">
+31. Lucretius. <em>On the nature of things, book <span>II</span>, lines
+216–293</em>. <a href="https://classics.mit.edu/Carus/nature_things.2.ii.html">https://classics.mit.edu/Carus/nature_things.2.ii.html</a>
+</div>
+<div id="ref-bernard1865" class="csl-entry" role="listitem">
+32. Claude Bernard. <em>An introduction to the study of experimental
+medicine</em>. (1865). <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf">https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf</a>
+</div>
+<div id="ref-kacser-burns1973" class="csl-entry" role="listitem">
+33. H. Kacser and J. A. Burns. The control of flux. <em>Symposia of the
+Society for Experimental Biology</em> 27 (1973) pp. 65–104. <a href="https://pubmed.ncbi.nlm.nih.gov/4148886/">https://pubmed.ncbi.nlm.nih.gov/4148886/</a>
+</div>
+<div id="ref-finer1994" class="csl-entry" role="listitem">
+34. J. T. Finer, R. M. Simmons, and J. A. Spudich. Single myosin
+molecule mechanics: Piconewton forces and nanometre steps.
+<em>Nature</em> 368 (1994) pp. 113–119. https://doi.org/<a href="https://doi.org/10.1038/368113a0">10.1038/368113a0</a>
+</div>
+<div id="ref-baker1998" class="csl-entry" role="listitem">
+35. J. E. Baker, I. Brust-Mascher, S. Ramachandran, L. E. W. LaConte,
+and D. D. Thomas. A large and distinct rotation of the myosin light
+chain domain occurs upon muscle contraction. <em>Proceedings of the
+National Academy of Sciences of the United States of America</em> 95(6)
+(1998) pp. 2944–2949. https://doi.org/<a href="https://doi.org/10.1073/pnas.95.6.2944">10.1073/pnas.95.6.2944</a>
+</div>
+<div id="ref-baker2002" class="csl-entry" role="listitem">
+36. Josh E. Baker, Christine Brosseau, Peteranne B. Joel, and David M.
+Warshaw. The biochemical kinetics underlying actin movement generated by
+one and many skeletal muscle myosin molecules. <em>Biophysical
+Journal</em> 82(4) (2002) pp. 2134–2147. https://doi.org/<a href="https://doi.org/10.1016/S0006-3495(02)75560-4">10.1016/S0006-3495(02)75560-4</a>
+</div>
+<div id="ref-jagendorf1966" class="csl-entry" role="listitem">
+37. A. T. Jagendorf and E. Uribe. <span>ATP</span> formation caused by
+acid-base transition of spinach chloroplasts. <em>Proceedings of the
+National Academy of Sciences of the United States of America</em> 55
+(1966) pp. 170–177. https://doi.org/<a href="https://doi.org/10.1073/pnas.55.1.170">10.1073/pnas.55.1.170</a>
+</div>
+<div id="ref-spinoza1674" class="csl-entry" role="listitem">
+38. Baruch Spinoza. Letter 58 to <span>G. H. Schuller</span>. (1674). <a href="https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf">https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf</a>
+</div>
+<div id="ref-gordon2000" class="csl-entry" role="listitem">
+39. A. M. Gordon, E. Homsher, and M. Regnier. Regulation of contraction
+in striated muscle. <em>Physiological Reviews</em> 80 (2000) pp.
+853–924. https://doi.org/<a href="https://doi.org/10.1152/physrev.2000.80.2.853">10.1152/physrev.2000.80.2.853</a>
+</div>
+<div id="ref-szentgyorgyi1999" class="csl-entry" role="listitem">
+40. A. G. Szent-Györgyi. Regulation by molluscan myosins. <em>Molecular
+and Cellular Biochemistry</em> 190 (1999) pp. 55–62. https://doi.org/<a href="https://doi.org/10.1023/A:1006975705724">10.1023/A:1006975705724</a>
+</div>
+<div id="ref-gibbs1878" class="csl-entry" role="listitem">
+41. J. Willard Gibbs. On the equilibrium of heterogeneous substances.
+<em>American Journal of Science</em> 16(96) (1878) pp. 441–458.
+https://doi.org/<a href="https://doi.org/10.2475/ajs.s3-16.96.441">10.2475/ajs.s3-16.96.441</a>
+</div>
+<div id="ref-veech1979" class="csl-entry" role="listitem">
+42. R. L. Veech, J. W. Lawson, N. W. Cornell, and H. A. Krebs. Cytosolic
+phosphorylation potential. <em>Journal of Biological Chemistry</em> 254
+(1979) pp. 6538–6547. <a href="https://pubmed.ncbi.nlm.nih.gov/36399/">https://pubmed.ncbi.nlm.nih.gov/36399/</a>
+</div>
+<div id="ref-mitchell1961" class="csl-entry" role="listitem">
+43. Peter Mitchell. Coupling of phosphorylation to electron and hydrogen
+transfer by a chemi-osmotic type of mechanism. <em>Nature</em> 191
+(1961) pp. 144–148. https://doi.org/<a href="https://doi.org/10.1038/191144a0">10.1038/191144a0</a>
+</div>
+<div id="ref-cavanaugh1981" class="csl-entry" role="listitem">
+44. C. M. Cavanaugh, S. L. Gardiner, M. L. Jones, H. W. Jannasch, and J.
+B. Waterbury. Prokaryotic cells in the hydrothermal vent tube worm,
+<span class="nocase">Riftia pachyptila</span> <span>Jones</span>:
+Possible chemoautotrophic symbionts. <em>Science</em> 213 (1981) pp.
+340–342. https://doi.org/<a href="https://doi.org/10.1126/science.213.4505.340">10.1126/science.213.4505.340</a>
+</div>
+<div id="ref-felbeck1981" class="csl-entry" role="listitem">
+45. H. Felbeck. Chemoautotrophic potential of the hydrothermal vent tube
+worm, <span class="nocase">Riftia pachyptila</span> <span>Jones</span>
+(vestimentifera). <em>Science</em> 213 (1981) pp. 336–338.
+https://doi.org/<a href="https://doi.org/10.1126/science.213.4505.336">10.1126/science.213.4505.336</a>
+</div>
+<div id="ref-borexino2014" class="csl-entry" role="listitem">
+46. Borexino Collaboration. Neutrinos from the primary proton–proton
+fusion process in the <span>Sun</span>. <em>Nature</em> 512 (2014) pp.
+383–386. https://doi.org/<a href="https://doi.org/10.1038/nature13702">10.1038/nature13702</a>
+</div>
+<div id="ref-yamaguchi1997" class="csl-entry" role="listitem">
+47. David K. Yamaguchi, Brian F. Atwater, Daniel E. Bunker, Boyd E.
+Benson, and Marion S. Reid. Tree-ring dating the 1700
+<span>Cascadia</span> earthquake. <em>Nature</em> 389 (1997) pp.
+922–923. https://doi.org/<a href="https://doi.org/10.1038/40048">10.1038/40048</a>
+</div>
+<div id="ref-atwater2005" class="csl-entry" role="listitem">
+48. Brian F. Atwater, Satoko Musumi-Rokkaku, Kenji Satake, Yoshinobu
+Tsuji, Kazue Ueda, and David K. Yamaguchi. <em>The orphan tsunami of
+1700: Japanese clues to a parent earthquake in <span>North
+America</span></em>. (2005). https://doi.org/<a href="https://doi.org/10.3133/pp1707">10.3133/pp1707</a>
+</div>
+<div id="ref-augustine-confessions-xi" class="csl-entry" role="listitem">
+49. Augustine of Hippo. <em>Confessions, book <span>XI</span>, chapter
+28, section 38</em>. <a href="https://www.newadvent.org/fathers/110111.htm">https://www.newadvent.org/fathers/110111.htm</a>
+</div>
+<div id="ref-fritts1976" class="csl-entry" role="listitem">
+50. Harold C. Fritts. <em>Tree rings and climate</em>. (1976). <a href="https://www.frames.gov/catalog/20433">https://www.frames.gov/catalog/20433</a>
+</div>
+<div id="ref-squire2009" class="csl-entry" role="listitem">
+51. Larry R. Squire. The legacy of patient <span>H.M.</span> For
+neuroscience. <em>Neuron</em> 61 (2009) pp. 6–9. https://doi.org/<a href="https://doi.org/10.1016/j.neuron.2008.12.023">10.1016/j.neuron.2008.12.023</a>
+</div>
+<div id="ref-johnstone2016" class="csl-entry" role="listitem">
+52. <span class="nocase">Jill F. Johnstone and others</span>. Changing
+disturbance regimes, ecological memory, and forest resilience.
+<em>Frontiers in Ecology and the Environment</em> 14 (2016) pp. 369–378.
+https://doi.org/<a href="https://doi.org/10.1002/fee.1311">10.1002/fee.1311</a>
+</div>
+<div id="ref-defoe1719" class="csl-entry" role="listitem">
+53. Daniel Defoe. <em>Robinson crusoe</em>. (1719). <a href="https://www.gutenberg.org/ebooks/521">https://www.gutenberg.org/ebooks/521</a>
+</div>
+<div id="ref-plato-phaedrus" class="csl-entry" role="listitem">
+54. Plato. <em>Phaedrus, 274c–275b</em>. <a href="https://adfonteslibrary.org/work-plato-phaedrus">https://adfonteslibrary.org/work-plato-phaedrus</a>
+</div>
+<div id="ref-craik1943" class="csl-entry" role="listitem">
+55. Kenneth J. W. Craik. <em>The nature of explanation</em>. (1943). <a href="https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf">https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf</a>
+</div>
+<div id="ref-nagel1974" class="csl-entry" role="listitem">
+56. Thomas Nagel. What is it like to be a bat? <em>The Philosophical
+Review</em> 83(4) (1974) pp. 435–450. https://doi.org/<a href="https://doi.org/10.2307/2183914">10.2307/2183914</a>
+</div>
+<div id="ref-kalman1960" class="csl-entry" role="listitem">
+57. R. E. Kalman. A new approach to linear filtering and prediction
+problems. <em>Journal of Basic Engineering</em> 82 (1960) pp. 35–45.
+https://doi.org/<a href="https://doi.org/10.1115/1.3662552">10.1115/1.3662552</a>
+</div>
+<div id="ref-baillargeon1985" class="csl-entry" role="listitem">
+58. Renée Baillargeon, Elizabeth S. Spelke, and Stanley Wasserman.
+Object permanence in five-month-old infants. <em>Cognition</em> 20
+(1985) pp. 191–208. https://doi.org/<a href="https://doi.org/10.1016/0010-0277(85)90008-3">10.1016/0010-0277(85)90008-3</a>
+</div>
+<div id="ref-uexkull-foray" class="csl-entry" role="listitem">
+59. Jakob von Uexküll. <em>A foray into the worlds of animals and
+humans: With a theory of meaning</em>. (2010). <a href="https://www.upress.umn.edu/9780816659005/a-foray-into-the-worlds-of-animals-and-humans/">https://www.upress.umn.edu/9780816659005/a-foray-into-the-worlds-of-animals-and-humans/</a>
+</div>
+<div id="ref-ashby1956" class="csl-entry" role="listitem">
+60. W. Ross Ashby. <em>An introduction to cybernetics</em>. (1956). <a href="https://www.ashby.info/Ashby-Introduction-to-Cybernetics.pdf">https://www.ashby.info/Ashby-Introduction-to-Cybernetics.pdf</a>
+</div>
+<div id="ref-block1995" class="csl-entry" role="listitem">
+61. Ned Block. On a confusion about a function of consciousness.
+<em>Behavioral and Brain Sciences</em> 18(2) (1995) pp. 227–247.
+https://doi.org/<a href="https://doi.org/10.1017/S0140525X00038188">10.1017/S0140525X00038188</a>
+</div>
+<div id="ref-lewis1961" class="csl-entry" role="listitem">
+62. C. S. Lewis. <em>A grief observed</em>. (1961). <a href="https://cslewiseditions.com/grief-observed-master/">https://cslewiseditions.com/grief-observed-master/</a>
+</div>
+<div id="ref-cleomedes-astronomy" class="csl-entry" role="listitem">
+63. Cleomedes. <em>Cleomedes’ lectures on astronomy: A translation of
+the heavens</em>. (2004). <a href="https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover">https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover</a>
+</div>
+<div id="ref-austin1962" class="csl-entry" role="listitem">
+64. J. L. Austin. <em>How to do things with words</em>. (1962). <a href="https://web.english.upenn.edu/~cavitch/pdf-library/Austin_How_To_Do_Things_with_Words.pdf">https://web.english.upenn.edu/~cavitch/pdf-library/Austin_How_To_Do_Things_with_Words.pdf</a>
+</div>
+<div id="ref-hutchins1995" class="csl-entry" role="listitem">
+65. Edwin Hutchins. <em>Cognition in the wild</em>. (1995).
+https://doi.org/<a href="https://doi.org/10.7551/mitpress/1881.001.0001">10.7551/mitpress/1881.001.0001</a>
+</div>
+<div id="ref-galileo-assayer" class="csl-entry" role="listitem">
+66. Galileo Galilei. The assayer. <em>Discoveries and opinions of
+galileo</em> (1957) pp. 237–238.
+</div>
+<div id="ref-longino1990" class="csl-entry" role="listitem">
+67. Helen E. Longino. <em>Science as social knowledge: Values and
+objectivity in scientific inquiry</em>. (1990). <a href="https://press.princeton.edu/books/paperback/9780691020518/science-as-social-knowledge">https://press.princeton.edu/books/paperback/9780691020518/science-as-social-knowledge</a>
+</div>
+<div id="ref-levins1966" class="csl-entry" role="listitem">
+68. Richard Levins. The strategy of model building in population
+biology. <em>American Scientist</em> 54(4) (1966) pp. 421–431. <a href="https://www.zoology.ubc.ca/let/pdfs/Levins1966.pdf">https://www.zoology.ubc.ca/let/pdfs/Levins1966.pdf</a>
+</div>
+<div id="ref-smith1776" class="csl-entry" role="listitem">
+69. Adam Smith. <em>An inquiry into the nature and causes of the wealth
+of nations</em>. (1776). <a href="https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm">https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm</a>
+</div>
+<div id="ref-ukeles-touch" class="csl-entry" role="listitem">
+70. Mierle Laderman Ukeles. Touch sanitation performance. (1979–1980).
+<a href="https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/">https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/</a>
+</div>
+<div id="ref-ostrom2009" class="csl-entry" role="listitem">
+71. Elinor Ostrom. Beyond markets and states: Polycentric governance of
+complex economic systems. (2009). <a href="https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf">https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf</a>
+</div>
+<div id="ref-tronto1993" class="csl-entry" role="listitem">
+72. Joan C. Tronto. <em>Moral boundaries: A political argument for an
+ethic of care</em>. (1993). <a href="https://doi.org/10.4324/9781003070672-8">https://doi.org/10.4324/9781003070672-8</a>
+</div>
+<div id="ref-star-ruhleder1996" class="csl-entry" role="listitem">
+73. Susan Leigh Star and Karen Ruhleder. Steps toward an ecology of
+infrastructure: Design and access for large information spaces.
+<em>Information Systems Research</em> 7(1) (1996) pp. 111–134.
+https://doi.org/<a href="https://doi.org/10.1287/isre.7.1.111">10.1287/isre.7.1.111</a>
+</div>
+<div id="ref-hayek1945" class="csl-entry" role="listitem">
+74. F. A. Hayek. The use of knowledge in society. <em>American Economic
+Review</em> 35(4) (1945) pp. 519–530. <a href="https://www.jstor.org/stable/1809376">https://www.jstor.org/stable/1809376</a>
+</div>
+<div id="ref-douglass-self-made" class="csl-entry" role="listitem">
+75. Frederick Douglass. Self-made men. <a href="https://www.loc.gov/item/mss1187900531/">https://www.loc.gov/item/mss1187900531/</a>
+</div>
+<div id="ref-ehrenfests1907" class="csl-entry" role="listitem">
+76. Paul Ehrenfest and Tatiana Ehrenfest. Über zwei bekannte einwände
+gegen das <span>Boltzmannsche H-Theorem</span>. <em>Physikalische
+Zeitschrift</em> 8 (1907) pp. 311–314. <a href="https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf">https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf</a>
+</div>
+<div id="ref-hahn1950" class="csl-entry" role="listitem">
+77. E. L. Hahn. Spin echoes. <em>Physical Review</em> 80 (1950) pp.
+580–594. https://doi.org/<a href="https://doi.org/10.1103/PhysRev.80.580">10.1103/PhysRev.80.580</a>
+</div>
+<div id="ref-babar2012" class="csl-entry" role="listitem">
+78. BABAR Collaboration. Observation of time-reversal violation in the
+<span>B⁰</span> meson system. <em>Physical Review Letters</em> 109
+(2012) pp. 211801. https://doi.org/<a href="https://doi.org/10.1103/PhysRevLett.109.211801">10.1103/PhysRevLett.109.211801</a>
+</div>
+<div id="ref-joule1845" class="csl-entry" role="listitem">
+79. James Prescott Joule. On the changes of temperature produced by the
+rarefaction and condensation of air. <em>The London, Edinburgh, and
+Dublin Philosophical Magazine and Journal of Science</em> 26 (1845) pp.
+369–383. https://doi.org/<a href="https://doi.org/10.1080/14786444508645153">10.1080/14786444508645153</a>
+</div>
+<div id="ref-frigg-werndl2023" class="csl-entry" role="listitem">
+80. Roman Frigg and Charlotte Werndl. <em>Foundations of statistical
+mechanics</em>. (2023). https://doi.org/<a href="https://doi.org/10.1017/9781009022798">10.1017/9781009022798</a>
+</div>
+<div id="ref-lienhard2024" class="csl-entry" role="listitem">
+81. John H. Lienhard IV and John H. Lienhard V. <em>A heat transfer
+textbook</em>. (2024). <a href="https://ahtt.mit.edu/">https://ahtt.mit.edu/</a>
+</div>
+<div id="ref-rayleigh-ramsay1895" class="csl-entry" role="listitem">
+82. Lord Rayleigh and William Ramsay. Argon, a new constituent of the
+atmosphere. <em>Philosophical Transactions of the Royal Society of
+London, Series A</em> 186 (1895) pp. 187–241. https://doi.org/<a href="https://doi.org/10.1098/rsta.1895.0006">10.1098/rsta.1895.0006</a>
+</div>
+<div id="ref-tonomura1989" class="csl-entry" role="listitem">
+83. A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, and H. Ezawa.
+Demonstration of single-electron buildup of an interference pattern.
+<em>American Journal of Physics</em> 57 (1989) pp. 117–120.
+https://doi.org/<a href="https://doi.org/10.1119/1.16104">10.1119/1.16104</a>
+</div>
+<div id="ref-quine-paradox" class="csl-entry" role="listitem">
+84. W. V. Quine. The ways of paradox. <em>The ways of paradox and other
+essays</em> (1976). <a href="https://ditext.com/quine/paradox.html">https://ditext.com/quine/paradox.html</a>
+</div>
+<div id="ref-darrigol2018" class="csl-entry" role="listitem">
+85. Olivier Darrigol. The <span>Gibbs</span> paradox: Early history and
+solutions. <em>Entropy</em> 20 (2018) pp. 443. https://doi.org/<a href="https://doi.org/10.3390/e20060443">10.3390/e20060443</a>
+</div>
+<div id="ref-everett1957" class="csl-entry" role="listitem">
+86. Hugh Everett III. <span>“Relative state”</span> formulation of
+quantum mechanics. <em>Reviews of Modern Physics</em> 29 (1957) pp.
+454–462. https://doi.org/<a href="https://doi.org/10.1103/RevModPhys.29.454">10.1103/RevModPhys.29.454</a>
+</div>
+<div id="ref-bekenstein1973" class="csl-entry" role="listitem">
+87. Jacob D. Bekenstein. Black holes and entropy. <em>Physical Review
+D</em> 7 (1973) pp. 2333–2346. https://doi.org/<a href="https://doi.org/10.1103/PhysRevD.7.2333">10.1103/PhysRevD.7.2333</a>
+</div>
+<div id="ref-hawking1975" class="csl-entry" role="listitem">
+88. S. W. Hawking. Particle creation by black holes. <em>Communications
+in Mathematical Physics</em> 43 (1975) pp. 199–220. https://doi.org/<a href="https://doi.org/10.1007/BF02345020">10.1007/BF02345020</a>
+</div>
+<div id="ref-hawking1976" class="csl-entry" role="listitem">
+89. S. W. Hawking. Breakdown of predictability in gravitational
+collapse. <em>Physical Review D</em> 14 (1976) pp. 2460–2473.
+https://doi.org/<a href="https://doi.org/10.1103/PhysRevD.14.2460">10.1103/PhysRevD.14.2460</a>
+</div>
+<div id="ref-page1993" class="csl-entry" role="listitem">
+90. Don N. Page. Information in black hole radiation. <em>Physical
+Review Letters</em> 71 (1993) pp. 3743–3746. https://doi.org/<a href="https://doi.org/10.1103/PhysRevLett.71.3743">10.1103/PhysRevLett.71.3743</a>
+</div>
+<div id="ref-morse1839" class="csl-entry" role="listitem">
+91. Samuel F. B. Morse. Letter to sidney morse on daguerre’s
+photographic plates. (1839). <a href="https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/">https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/</a>
+</div>
+<div id="ref-lettvin1959" class="csl-entry" role="listitem">
+92. J. Y. Lettvin, H. R. Maturana, W. S. McCulloch, and W. H. Pitts.
+What the frog’s eye tells the frog’s brain. <em>Proceedings of the
+IRE</em> 47(11) (1959) pp. 1940–1951. https://doi.org/<a href="https://doi.org/10.1109/JRPROC.1959.287207">10.1109/JRPROC.1959.287207</a>
+</div>
+<div id="ref-helmholtz1925" class="csl-entry" role="listitem">
+93. Hermann von Helmholtz. <em>Treatise on physiological optics</em>. 3
+(1925). <a href="https://books.google.com/books?id=1EzPAAAAMAAJ">https://books.google.com/books?id=1EzPAAAAMAAJ</a>
+</div>
+<div id="ref-flammarion1888" class="csl-entry" role="listitem">
+94. Camille Flammarion. <em>L’atmosphère: Météorologie populaire</em>.
+(1888). <a href="https://catalogue.bnf.fr/ark:/12148/cb304399579">https://catalogue.bnf.fr/ark:/12148/cb304399579</a>
+</div>
+<div id="ref-neurath1932" class="csl-entry" role="listitem">
+95. Otto Neurath. Protokollsätze. <em>Erkenntnis</em> 3 (1932) pp.
+204–214. https://doi.org/<a href="https://doi.org/10.1007/BF01886420">10.1007/BF01886420</a>
+</div>
+<div id="ref-abbe1873" class="csl-entry" role="listitem">
+96. Ernst Abbe. Beiträge zur theorie des mikroskops und der
+mikroskopischen wahrnehmung. <em>Archiv für mikroskopische Anatomie</em>
+9 (1873). https://doi.org/<a href="https://doi.org/10.1007/BF02956173">10.1007/BF02956173</a>
+</div>
+<div id="ref-huxley-niedergerke1954" class="csl-entry" role="listitem">
+97. A. F. Huxley and R. Niedergerke. Structural changes in muscle during
+contraction: Interference microscopy of living muscle fibres.
+<em>Nature</em> 173 (1954) pp. 971–973. https://doi.org/<a href="https://doi.org/10.1038/173971a0">10.1038/173971a0</a>
+</div>
+<div id="ref-huxley-hanson1954" class="csl-entry" role="listitem">
+98. H. Huxley and J. Hanson. Changes in the cross-striations of muscle
+during contraction and stretch and their structural interpretation.
+<em>Nature</em> 173 (1954) pp. 973–976. https://doi.org/<a href="https://doi.org/10.1038/173973a0">10.1038/173973a0</a>
+</div>
+<div id="ref-fenn1923" class="csl-entry" role="listitem">
+99. W. O. Fenn. A quantitative comparison between the energy liberated
+and the work performed by the isolated sartorius muscle of the frog.
+<em>The Journal of Physiology</em> 58 (1923) pp. 175–203.
+https://doi.org/<a href="https://doi.org/10.1113/jphysiol.1923.sp002115">10.1113/jphysiol.1923.sp002115</a>
+</div>
+<div id="ref-hill1938" class="csl-entry" role="listitem">
+100. A. V. Hill. The heat of shortening and the dynamic constants of
+muscle. <em>Proceedings of the Royal Society of London. Series B,
+Biological Sciences</em> 126 (1938) pp. 136–195. https://doi.org/<a href="https://doi.org/10.1098/rspb.1938.0050">10.1098/rspb.1938.0050</a>
+</div>
+<div id="ref-huxley-simmons1971" class="csl-entry" role="listitem">
+101. A. F. Huxley and R. M. Simmons. Proposed mechanism of force
+generation in striated muscle. <em>Nature</em> 233 (1971) pp. 533–538.
+https://doi.org/<a href="https://doi.org/10.1038/233533a0">10.1038/233533a0</a>
+</div>
+<div id="ref-baker2023-muscle" class="csl-entry" role="listitem">
+102. Josh Baker. The problem with inventing molecular mechanisms to fit
+thermodynamic equations of muscle. <em>International Journal of
+Molecular Sciences</em> 24 (2023) pp. 15439. https://doi.org/<a href="https://doi.org/10.3390/ijms242015439">10.3390/ijms242015439</a>
+</div>
+<div id="ref-lymn-taylor1971" class="csl-entry" role="listitem">
+103. R. W. Lymn and E. W. Taylor. Mechanism of adenosine triphosphate
+hydrolysis by actomyosin. <em>Biochemistry</em> 10 (1971) pp. 4617–4624.
+https://doi.org/<a href="https://doi.org/10.1021/bi00801a004">10.1021/bi00801a004</a>
+</div>
+<div id="ref-kittel-kroemer1980" class="csl-entry" role="listitem">
+104. Charles Kittel and Herbert Kroemer. <em>Thermal physics</em>.
+(1980).
+</div>
+<div id="ref-black1803-heat" class="csl-entry" role="listitem">
+105. Joseph Black. <em>Lectures on the elements of chemistry</em>.
+(1803). <a href="https://web.lemoyne.edu/giunta/blackheat.html">https://web.lemoyne.edu/giunta/blackheat.html</a>
+</div>
+<div id="ref-carnot1824" class="csl-entry" role="listitem">
+106. Sadi Carnot. <em>Réflexions sur la puissance motrice du feu et sur
+les machines propres à développer cette puissance</em>. (1824). <a href="https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf">https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf</a>
+</div>
+<div id="ref-iupac-heat" class="csl-entry" role="listitem">
+107. International Union of Pure and Applied Chemistry. Heat. (2025).
+https://doi.org/<a href="https://doi.org/10.1351/goldbook.H02752">10.1351/goldbook.H02752</a>
+</div>
+<div id="ref-fuchs2022-heat" class="csl-entry" role="listitem">
+108. Hans U. Fuchs, Michele D’Anna, and Federico Corni. Entropy and the
+experience of heat. <em>Entropy</em> 24(5) (2022) pp. 646.
+https://doi.org/<a href="https://doi.org/10.3390/e24050646">10.3390/e24050646</a>
+</div>
+<div id="ref-clausius1851" class="csl-entry" role="listitem">
+109. Rudolf Clausius. On the moving force of heat, and the laws
+regarding the nature of heat itself which are deducible therefrom.
+<em>The London, Edinburgh, and Dublin Philosophical Magazine and Journal
+of Science</em> (1851). <a href="https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Clausius%20Moving%20Force%20heat%201851.pdf">https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Clausius%20Moving%20Force%20heat%201851.pdf</a>
+</div>
+<div id="ref-feynman-ratchet" class="csl-entry" role="listitem">
+110. Richard P. Feynman, Robert B. Leighton, and Matthew Sands. The
+feynman lectures on physics. 1 (1963). <a href="https://www.feynmanlectures.caltech.edu/I_46.html">https://www.feynmanlectures.caltech.edu/I_46.html</a>
+</div>
+<div id="ref-buchner1897" class="csl-entry" role="listitem">
+111. Eduard Buchner. Alkoholische gährung ohne hefezellen. <em>Berichte
+der deutschen chemischen Gesellschaft</em> 30 (1897) pp. 117–124.
+https://doi.org/<a href="https://doi.org/10.1002/cber.18970300121">10.1002/cber.18970300121</a>
+</div>
+<div id="ref-beal-msu" class="csl-entry" role="listitem">
+112. W. J. Beal Botanical Garden, Michigan State University. Beal seed
+experiment. <a href="https://bealbotanicalgarden.msu.edu/science/seed-experiment">https://bealbotanicalgarden.msu.edu/science/seed-experiment</a>
+</div>
+<div id="ref-fleming2023" class="csl-entry" role="listitem">
+113. Margaret B. Fleming, Lauren Stanley, Robyn Zallen, Matthew T.
+Chansler, Lars A. Brudvig, David B. Lowry, Marjorie Weber, and Frank W.
+Telewski. The 141-year period for dr. Beal’s seed viability experiment:
+A hybrid surprise. <em>American Journal of Botany</em> 110(11) (2023)
+pp. e16250. https://doi.org/<a href="https://doi.org/10.1002/ajb2.16250">10.1002/ajb2.16250</a>
+</div>
+<div id="ref-cannon1929" class="csl-entry" role="listitem">
+114. Walter B. Cannon. Organization for physiological homeostasis.
+<em>Physiological Reviews</em> 9 (1929) pp. 399–431. https://doi.org/<a href="https://doi.org/10.1152/physrev.1929.9.3.399">10.1152/physrev.1929.9.3.399</a>
+</div>
+<div id="ref-schrodinger1944" class="csl-entry" role="listitem">
+115. Erwin Schrödinger. <em>What is life? The physical aspect of the
+living cell</em>. (1944).
+</div>
+<div id="ref-varela1974" class="csl-entry" role="listitem">
+116. F. G. Varela, H. R. Maturana, and R. Uribe. Autopoiesis: The
+organization of living systems, its characterization and a model.
+<em>BioSystems</em> 5 (1974) pp. 187–196. https://doi.org/<a href="https://doi.org/10.1016/0303-2647(74)90031-8">10.1016/0303-2647(74)90031-8</a>
+</div>
+<div id="ref-boag-grant1981" class="csl-entry" role="listitem">
+117. P. T. Boag and P. R. Grant. Intense natural selection in a
+population of darwin’s finches (geospizinae) in the galápagos.
+<em>Science</em> 214 (1981) pp. 82–85. https://doi.org/<a href="https://doi.org/10.1126/science.214.4516.82">10.1126/science.214.4516.82</a>
+</div>
+<div id="ref-grant-grant2006" class="csl-entry" role="listitem">
+118. Peter R. Grant and B. Rosemary Grant. Evolution of character
+displacement in darwin’s finches. <em>Science</em> 313 (2006) pp.
+224–226. https://doi.org/<a href="https://doi.org/10.1126/science.1128374">10.1126/science.1128374</a>
+</div>
+<div id="ref-darwin-hooker1862" class="csl-entry" role="listitem">
+119. Charles Darwin. Letter to j. D. Hooker, 30 january 1862. (1862). <a href="https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421">https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421</a>
+</div>
+<div id="ref-wasserthal1997" class="csl-entry" role="listitem">
+120. Lutz Thilo Wasserthal. The pollinators of the malagasy star orchids
+angraecum sesquipedale, a. Sororium and a. Compactum and the evolution
+of extremely long spurs by pollinator shift. <em>Botanica Acta</em> 110
+(1997) pp. 343–359. https://doi.org/<a href="https://doi.org/10.1111/j.1438-8677.1997.tb00650.x">10.1111/j.1438-8677.1997.tb00650.x</a>
+</div>
+<div id="ref-darwin1859" class="csl-entry" role="listitem">
+121. Charles Darwin. <em>On the origin of species by means of natural
+selection</em>. (1859). <a href="https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html">https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html</a>
+</div>
+<div id="ref-wright1932" class="csl-entry" role="listitem">
+122. Sewall Wright. The roles of mutation, inbreeding, crossbreeding,
+and selection in evolution. <em>Proceedings of the sixth international
+congress of genetics</em> 1 (1932) pp. 356–366. <a href="https://www.pe.ska.life.tsukuba.ac.jp/~toque/POPGEN/pdfs/Wright1932.pdf">https://www.pe.ska.life.tsukuba.ac.jp/~toque/POPGEN/pdfs/Wright1932.pdf</a>
+</div>
+<div id="ref-szathmary1995" class="csl-entry" role="listitem">
+123. Eörs Szathmáry and John Maynard Smith. The major evolutionary
+transitions. <em>Nature</em> 374 (1995) pp. 227–232. https://doi.org/<a href="https://doi.org/10.1038/374227a0">10.1038/374227a0</a>
+</div>
+<div id="ref-gould1996" class="csl-entry" role="listitem">
+124. Stephen Jay Gould. <em>Full house: The spread of excellence from
+plato to darwin</em>. (1996).
+</div>
+<div id="ref-likens1970" class="csl-entry" role="listitem">
+125. Gene E. Likens, F. Herbert Bormann, Noye M. Johnson, D. W. Fisher,
+and R. S. Pierce. Effects of forest cutting and herbicide treatment on
+nutrient budgets in the hubbard brook watershed-ecosystem.
+<em>Ecological Monographs</em> 40 (1970) pp. 23–47. https://doi.org/<a href="https://doi.org/10.2307/1942440">10.2307/1942440</a>
+</div>
+<div id="ref-turner2019" class="csl-entry" role="listitem">
+126. Monica G. Turner, Kristin H. Braziunas, Winslow D. Hansen, and
+Brian J. Harvey. Short-interval severe fire erodes the resilience of
+subalpine lodgepole pine forests. <em>Proceedings of the National
+Academy of Sciences</em> 116 (2019) pp. 11319–11328. https://doi.org/<a href="https://doi.org/10.1073/pnas.1902841116">10.1073/pnas.1902841116</a>
+</div>
+<div id="ref-tansley1935" class="csl-entry" role="listitem">
+127. A. G. Tansley. The use and abuse of vegetational concepts and
+terms. <em>Ecology</em> 16 (1935) pp. 284–307. https://doi.org/<a href="https://doi.org/10.2307/1930070">10.2307/1930070</a>
+</div>
+<div id="ref-holling1973" class="csl-entry" role="listitem">
+128. C. S. Holling. Resilience and stability of ecological systems.
+<em>Annual Review of Ecology and Systematics</em> 4 (1973) pp. 1–23.
+https://doi.org/<a href="https://doi.org/10.1146/annurev.es.04.110173.000245">10.1146/annurev.es.04.110173.000245</a>
+</div>
+<div id="ref-vitousek-walker1989" class="csl-entry" role="listitem">
+129. Peter M. Vitousek and Lawrence R. Walker. Biological invasion by
+<span class="nocase">Myrica faya</span> in Hawaiʻi: Plant demography,
+nitrogen fixation, ecosystem effects. <em>Ecological Monographs</em> 59
+(1989) pp. 247–265. https://doi.org/<a href="https://doi.org/10.2307/1942601">10.2307/1942601</a>
+</div>
+<div id="ref-jones1994" class="csl-entry" role="listitem">
+130. Clive G. Jones, John H. Lawton, and Moshe Shachak. Organisms as
+ecosystem engineers. <em>Oikos</em> 69 (1994) pp. 373–386.
+https://doi.org/<a href="https://doi.org/10.2307/3545850">10.2307/3545850</a>
+</div>
+<div id="ref-maxwell1861" class="csl-entry" role="listitem">
+131. James Clerk Maxwell. LI. On physical lines of force. <em>The
+London, Edinburgh, and Dublin Philosophical Magazine and Journal of
+Science</em> 21 (1861) pp. 338–348. https://doi.org/<a href="https://doi.org/10.1080/14786446108643067">10.1080/14786446108643067</a>
+</div>
+<div id="ref-uri2021-neptune" class="csl-entry" role="listitem">
+132. John Uri. 175 years ago: Astronomers discover neptune, the eighth
+planet. (2021). <a href="https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/">https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/</a>
+</div>
+<div id="ref-sheehan-baum2002" class="csl-entry" role="listitem">
+133. William Sheehan and Richard Baum. Neptune’s discovery.
+<em>Astronomy</em> (2002). <a href="https://www.astronomy.com/science/neptunes-discovery/">https://www.astronomy.com/science/neptunes-discovery/</a>
+</div>
+<div id="ref-huxley1957" class="csl-entry" role="listitem">
+134. A. F. Huxley. Muscle structure and theories of contraction.
+<em>Progress in Biophysics and Biophysical Chemistry</em> 7 (1957) pp.
+255–318. <a href="https://pubmed.ncbi.nlm.nih.gov/13485191/">https://pubmed.ncbi.nlm.nih.gov/13485191/</a>
+</div>
+<div id="ref-bellman-astrom1970" class="csl-entry" role="listitem">
+135. Richard Bellman and Karl Johan Åström. On structural
+identifiability. <em>Mathematical Biosciences</em> 7 (1970) pp. 329–339.
+https://doi.org/<a href="https://doi.org/10.1016/0025-5564(70)90132-X">10.1016/0025-5564(70)90132-X</a>
+</div>
+<div id="ref-schmidt-lipson2009" class="csl-entry" role="listitem">
+136. Michael Schmidt and Hod Lipson. Distilling free-form natural laws
+from experimental data. <em>Science</em> 324 (2009) pp. 81–85.
+https://doi.org/<a href="https://doi.org/10.1126/science.1165893">10.1126/science.1165893</a>
+</div>
+<div id="ref-falco1985" class="csl-entry" role="listitem">
+137. E. E. Falco, M. V. Gorenstein, and I. I. Shapiro. On
+model-dependent bounds on <span><span class="math inline"><em>H</em><sub>0</sub></span></span> from
+gravitational images: Application to <span>Q0957+561A,B</span>. <em>The
+Astrophysical Journal</em> 289 (1985) pp. L1–L4. <a href="https://articles.adsabs.harvard.edu/pdf/1985ApJ...289L...1F">https://articles.adsabs.harvard.edu/pdf/1985ApJ...289L...1F</a>
+</div>
+<div id="ref-mott1929" class="csl-entry" role="listitem">
+138. N. F. Mott. The wave mechanics of <span><span class="math inline"><em>α</em></span></span>-ray tracks. <em>Proceedings
+of the Royal Society of London A</em> 126 (1929) pp. 79–84.
+https://doi.org/<a href="https://doi.org/10.1098/rspa.1929.0205">10.1098/rspa.1929.0205</a>
+</div>
+<div id="ref-bose1924" class="csl-entry" role="listitem">
+139. S. N. Bose. Plancks gesetz und lichtquantenhypothese.
+<em>Zeitschrift für Physik</em> 26 (1924) pp. 178–181.
+https://doi.org/<a href="https://doi.org/10.1007/BF01327326">10.1007/BF01327326</a>
+</div>
+<div id="ref-poynting1884" class="csl-entry" role="listitem">
+140. John Henry Poynting. On the transfer of energy in the
+electromagnetic field. <em>Philosophical Transactions of the Royal
+Society of London</em> 175 (1884) pp. 343–361. https://doi.org/<a href="https://doi.org/10.1098/rstl.1884.0016">10.1098/rstl.1884.0016</a>
+</div>
+<div id="ref-heisenberg1925" class="csl-entry" role="listitem">
+141. Werner Heisenberg. Über quantentheoretische umdeutung kinematischer
+und mechanischer beziehungen. <em>Zeitschrift für Physik</em> 33 (1925)
+pp. 879–893. https://doi.org/<a href="https://doi.org/10.1007/BF01328377">10.1007/BF01328377</a>
+</div>
+<div id="ref-perier1648" class="csl-entry" role="listitem">
+142. Florin Périer. Lettre à blaise pascal du 22 septembre 1648.
+<em>Récit de la grande expérience de l’équilibre des liqueurs</em>
+(1648). <a href="https://fr.wikisource.org/wiki/Œuvres_de_Blaise_Pascal/Lettre_de_Florin_Perier_à_Blaise_Pascal">https://fr.wikisource.org/wiki/Œuvres_de_Blaise_Pascal/Lettre_de_Florin_Perier_à_Blaise_Pascal</a>
+</div>
+<div id="ref-einstein1905-inertia" class="csl-entry" role="listitem">
+143. Albert Einstein. Ist die trägheit eines körpers von seinem
+energieinhalt abhängig? <em>Annalen der Physik</em> 323 (1905) pp.
+639–641. https://doi.org/<a href="https://doi.org/10.1002/andp.19053231314">10.1002/andp.19053231314</a>
+</div>
+<div id="ref-thooft1993" class="csl-entry" role="listitem">
+144. Gerard ’t Hooft. Dimensional reduction in quantum gravity. (1993).
+<a href="https://arxiv.org/abs/gr-qc/9310026">https://arxiv.org/abs/gr-qc/9310026</a>
+</div>
+<div id="ref-susskind1995" class="csl-entry" role="listitem">
+145. Leonard Susskind. The world as a hologram. <em>Journal of
+Mathematical Physics</em> 36 (1995) pp. 6377–6396. https://doi.org/<a href="https://doi.org/10.1063/1.531249">10.1063/1.531249</a>
+</div>
+<div id="ref-bousso2002" class="csl-entry" role="listitem">
+146. Raphael Bousso. The holographic principle. <em>Reviews of Modern
+Physics</em> 74 (2002) pp. 825–874. https://doi.org/<a href="https://doi.org/10.1103/RevModPhys.74.825">10.1103/RevModPhys.74.825</a>
+</div>
+<div id="ref-maldacena1998" class="csl-entry" role="listitem">
+147. Juan Maldacena. The large <span>N</span> limit of superconformal
+field theories and supergravity. <em>Advances in Theoretical and
+Mathematical Physics</em> 2 (1998) pp. 231–252. <a href="https://arxiv.org/abs/hep-th/9711200">https://arxiv.org/abs/hep-th/9711200</a>
+</div>
+<div id="ref-ryu-takayanagi2006" class="csl-entry" role="listitem">
+148. Shinsei Ryu and Tadashi Takayanagi. Holographic derivation of
+entanglement entropy from <span>AdS/CFT</span>. <em>Physical Review
+Letters</em> 96 (2006) pp. 181602. https://doi.org/<a href="https://doi.org/10.1103/PhysRevLett.96.181602">10.1103/PhysRevLett.96.181602</a>
+</div>
+<div id="ref-bousso-penington2023" class="csl-entry" role="listitem">
+149. Raphael Bousso and Geoff Penington. Holograms in our world.
+<em>Physical Review D</em> 108 (2023) pp. 046007. https://doi.org/<a href="https://doi.org/10.1103/PhysRevD.108.046007">10.1103/PhysRevD.108.046007</a>
+</div>
+<div id="ref-clowe2006" class="csl-entry" role="listitem">
+150. Douglas Clowe, Maruša Bradač, Anthony H. Gonzalez, Maxim
+Markevitch, Scott W. Randall, Christine Jones, and Dennis Zaritsky. A
+direct empirical proof of the existence of dark matter. <em>The
+Astrophysical Journal</em> 648 (2006) pp. L109–L113. https://doi.org/<a href="https://doi.org/10.1086/508162">10.1086/508162</a>
+</div>
+<div id="ref-ives-stilwell1938" class="csl-entry" role="listitem">
+151. Herbert E. Ives and G. R. Stilwell. An experimental study of the
+rate of a moving atomic clock. <em>Journal of the Optical Society of
+America</em> 28 (1938) pp. 215–226. https://doi.org/<a href="https://doi.org/10.1364/JOSA.28.000215">10.1364/JOSA.28.000215</a>
+</div>
+<div id="ref-rainville2005" class="csl-entry" role="listitem">
+152. Simon Rainville, James K. Thompson, Edmund G. Myers, John M. Brown,
+Maynard S. Dewey, Ernest G. Kessler Jr., Richard D. Deslattes, Hans G.
+Börner, Michael Jentschel, Paolo Mutti, and David E. Pritchard. A direct
+test of <span class="nocase">E = mc²</span>. <em>Nature</em> 438 (2005)
+pp. 1096–1097. https://doi.org/<a href="https://doi.org/10.1038/4381096a">10.1038/4381096a</a>
+</div>
+<div id="ref-penzias-wilson1965" class="csl-entry" role="listitem">
+153. A. A. Penzias and R. W. Wilson. A measurement of excess antenna
+temperature at 4080 <span class="nocase">Mc/s</span>. <em>The
+Astrophysical Journal</em> 142 (1965) pp. 419–421. https://doi.org/<a href="https://doi.org/10.1086/148307">10.1086/148307</a>
+</div>
+<div id="ref-dicke1965" class="csl-entry" role="listitem">
+154. R. H. Dicke, P. J. E. Peebles, P. G. Roll, and D. T. Wilkinson.
+Cosmic black-body radiation. <em>The Astrophysical Journal</em> 142
+(1965) pp. 414–419. https://doi.org/<a href="https://doi.org/10.1086/148306">10.1086/148306</a>
+</div>
+<div id="ref-alpher-herman1948" class="csl-entry" role="listitem">
+155. Ralph A. Alpher and Robert Herman. Evolution of the universe.
+<em>Nature</em> 162 (1948) pp. 774–775. https://doi.org/<a href="https://doi.org/10.1038/162774b0">10.1038/162774b0</a>
+</div>
+<div id="ref-mather1990" class="csl-entry" role="listitem">
+156. <span class="nocase">John C. Mather and others</span>. A
+preliminary measurement of the cosmic microwave background spectrum by
+the <span>Cosmic Background Explorer (COBE)</span> satellite. <em>The
+Astrophysical Journal</em> 354 (1990) pp. L37–L40. https://doi.org/<a href="https://doi.org/10.1086/185717">10.1086/185717</a>
+</div>
+<div id="ref-jimenez-loeb2002" class="csl-entry" role="listitem">
+157. Raúl Jimenez and Abraham Loeb. Constraining cosmological parameters
+based on relative galaxy ages. <em>The Astrophysical Journal</em> 573
+(2002) pp. 37–42. https://doi.org/<a href="https://doi.org/10.1086/340549">10.1086/340549</a>
+</div>
+<div id="ref-lemaitre1931" class="csl-entry" role="listitem">
+158. Georges Lemaître. The beginning of the world from the point of view
+of quantum theory. <em>Nature</em> 127 (1931) pp. 706.
+https://doi.org/<a href="https://doi.org/10.1038/127706b0">10.1038/127706b0</a>
+</div>
+<div id="ref-hawking-penrose1970" class="csl-entry" role="listitem">
+159. S. W. Hawking and R. Penrose. The singularities of gravitational
+collapse and cosmology. <em>Proceedings of the Royal Society of London.
+A</em> 314 (1970) pp. 529–548. https://doi.org/<a href="https://doi.org/10.1098/rspa.1970.0021">10.1098/rspa.1970.0021</a>
+</div>
+<div id="ref-riess1998" class="csl-entry" role="listitem">
+160. <span class="nocase">Adam G. Riess and others</span>. Observational
+evidence from supernovae for an accelerating universe and a cosmological
+constant. <em>The Astronomical Journal</em> 116 (1998) pp. 1009–1038.
+https://doi.org/<a href="https://doi.org/10.1086/300499">10.1086/300499</a>
+</div>
+<div id="ref-perlmutter1999" class="csl-entry" role="listitem">
+161. <span class="nocase">Saul Perlmutter and others</span>.
+Measurements of <span>Ω</span> and <span>Λ</span> from 42 high-redshift
+supernovae. <em>The Astrophysical Journal</em> 517 (1999) pp. 565–586.
+https://doi.org/<a href="https://doi.org/10.1086/307221">10.1086/307221</a>
+</div>
+<div id="ref-lovelace1843" class="csl-entry" role="listitem">
+162. Ada Augusta Lovelace. Notes by the translator. <em>Sketch of the
+analytical engine invented by charles babbage, by l. F. menabrea</em>
+(1843). <a href="https://www.fourmilab.ch/babbage/sketch.html">https://www.fourmilab.ch/babbage/sketch.html</a>
+</div>
+<div id="ref-turing1950" class="csl-entry" role="listitem">
+163. A. M. Turing. Computing machinery and intelligence. <em>Mind</em>
+59 (1950) pp. 433–460. https://doi.org/<a href="https://doi.org/10.1093/mind/LIX.236.433">10.1093/mind/LIX.236.433</a>
+</div>
+<div id="ref-dora2013" class="csl-entry" role="listitem">
+164. Declaration on Research Assessment. San francisco declaration on
+research assessment. (2013). <a href="https://sfdora.org/read/">https://sfdora.org/read/</a>
+</div>
+<div id="ref-platt1964" class="csl-entry" role="listitem">
+165. John R. Platt. Strong inference. <em>Science</em> 146 (1964) pp.
+347–353. https://doi.org/<a href="https://doi.org/10.1126/science.146.3642.347">10.1126/science.146.3642.347</a>
+</div>
+<div id="ref-king2009" class="csl-entry" role="listitem">
+166. <span class="nocase">Ross D. King and others</span>. The automation
+of science. <em>Science</em> 324 (2009) pp. 85–89. https://doi.org/<a href="https://doi.org/10.1126/science.1165620">10.1126/science.1165620</a>
+</div>
+<div id="ref-tyndall1869" class="csl-entry" role="listitem">
+167. John Tyndall. On the blue colour of the sky, the polarization of
+skylight, and on the polarization of light by cloudy matter generally.
+<em>Proceedings of the Royal Society of London</em> 17 (1869) pp.
+223–233. <a href="https://www.jstor.org/stable/112380">https://www.jstor.org/stable/112380</a>
+</div>
+<div id="ref-rayleigh1899" class="csl-entry" role="listitem">
+168. Lord Rayleigh. On the transmission of light through an atmosphere
+containing small particles in suspension, and on the origin of the blue
+of the sky. <em>The London, Edinburgh, and Dublin Philosophical Magazine
+and Journal of Science</em> 47 (1899) pp. 375–384. https://doi.org/<a href="https://doi.org/10.1080/14786449908621276">10.1080/14786449908621276</a>
+</div>
+<div id="ref-chi-feltovich-glaser1981" class="csl-entry" role="listitem">
+169. Michelene T. H. Chi, Paul J. Feltovich, and Robert Glaser.
+Categorization and representation of physics problems by experts and
+novices. <em>Cognitive Science</em> 5 (1981) pp. 121–152. <a href="https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf">https://www.cmu.edu/teaching/resources/Research/cognitive/Chi1981.pdf</a>
+</div>
+<div id="ref-dewey-school-society" class="csl-entry" role="listitem">
+170. John Dewey. <em>The school and society</em>. (1907). <a href="https://brocku.ca/MeadProject/Dewey/Dewey_1907/Dewey_1907a.html">https://brocku.ca/MeadProject/Dewey/Dewey_1907/Dewey_1907a.html</a>
+</div>
+<div id="ref-wineburg1991" class="csl-entry" role="listitem">
+171. Samuel S. Wineburg. Historical problem solving: A study of the
+cognitive processes used in the evaluation of documentary and pictorial
+evidence. <em>Journal of Educational Psychology</em> 83 (1991) pp.
+73–87. https://doi.org/<a href="https://doi.org/10.1037/0022-0663.83.1.73">10.1037/0022-0663.83.1.73</a>
+</div>
+<div id="ref-plato-republic-vii" class="csl-entry" role="listitem">
+172. Plato. <em>Republic</em>. 2 (1935). <a href="https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:7.518/">https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:7.518/</a>
+</div>
+<div id="ref-lenin1921-tax" class="csl-entry" role="listitem">
+173. Vladimir Ilyich Lenin. Report on the tax in kind. (1921). <a href="https://www.marxists.org/archive/lenin/works/1921/apr/09.htm">https://www.marxists.org/archive/lenin/works/1921/apr/09.htm</a>
+</div>
+<div id="ref-field1938" class="csl-entry" role="listitem">
+174. G. Lowell Field. <em>The syndical and corporative institutions of
+italian fascism</em>. (1938). <a href="https://books.google.com/books?id=YQcOAQAAIAAJ">https://books.google.com/books?id=YQcOAQAAIAAJ</a>
+</div>
+<div id="ref-arendt1958-condition" class="csl-entry" role="listitem">
+175. Hannah Arendt. <em>The human condition</em>. (1958).
+</div>
+<div id="ref-reason2000" class="csl-entry" role="listitem">
+176. James Reason. Human error: Models and management. <em>BMJ</em> 320
+(2000) pp. 768–770. https://doi.org/<a href="https://doi.org/10.1136/bmj.320.7237.768">10.1136/bmj.320.7237.768</a>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./27-what-remains-worth-caring-for.html" class="pagination-link" aria-label="What Remains Worth Caring For?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">What Remains Worth Caring For?</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

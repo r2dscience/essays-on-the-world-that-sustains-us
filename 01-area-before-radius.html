@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Area Before Radius – Area Before Radius</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 1em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./02-what-returns-and-what-changes.html" rel="next">
+<link href="./00-prologue-the-revelation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-area-before-radius.html">Part I — The World That Sustains Us</a></li><li class="breadcrumb-item"><a href="./01-area-before-radius.html"><span class="chapter-title">Area Before Radius</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Area Before Radius</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Area Before Radius</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-foreword.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Foreword: An Unfinished Understanding</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-note-on-how-this-book-was-written.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Note on How This Book Was Written</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologue-the-revelation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prologue: The Revelation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — The World That Sustains Us</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-area-before-radius.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Area Before Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-what-returns-and-what-changes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Returns and What Changes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-the-wheel-within-the-wheel.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Wheel Within the Wheel</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-the-whole-and-its-possibilities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Whole and Its Possibilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-possibilities-before-events.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Possibilities Before Events</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-what-happens-to-the-parts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Happens to the Parts?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-the-why-is-outside.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Why Is Outside</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — The World We Experience</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-what-is-experience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Experience?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-consciousness-without-sentience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Consciousness Without Sentience</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-the-stories-that-become-our-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Stories That Become Our World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-the-child-and-the-bunny.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Child and the Bunny</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-why-things-do-not-simply-run-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Things Do Not Simply Run Backward</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-when-our-stories-become-paradoxes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">When Our Stories Become Paradoxes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-what-we-can-and-cannot-see.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What We Can and Cannot See</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-the-molecular-machine-that-doesnt-run-the-muscle.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Molecular Machine That Doesn’t Run the Muscle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-what-is-heat.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Heat?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-why-life-exists.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Life Exists</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-who-selects-what-lives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Who Selects What Lives?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-the-forest-is-more-than-its-trees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Forest Is More Than Its Trees</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-the-protagonists-of-our-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Protagonists of Our Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-quantum-mechanics-without-tiny-objects.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-gravity-area-mass-and-the-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-light-and-mass-two-readings-of-one-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Light and Mass: Two Readings of One World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-the-universe-did-not-begin-with-an-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Universe Did Not Begin with an Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-are-we-done-realizing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Are We Done Realizing?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26-education-beyond-the-cave.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Education Beyond the Cave</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27-what-remains-worth-caring-for.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Remains Worth Caring For?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes-and-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Notes and References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-boundary-we-take-for-granted" id="toc-the-boundary-we-take-for-granted" class="nav-link active" data-scroll-target="#the-boundary-we-take-for-granted">The boundary we take for granted</a></li>
+  <li><a href="#the-protagonists-we-create" id="toc-the-protagonists-we-create" class="nav-link" data-scroll-target="#the-protagonists-we-create">The protagonists we create</a></li>
+  <li><a href="#the-world-of-the-parts" id="toc-the-world-of-the-parts" class="nav-link" data-scroll-target="#the-world-of-the-parts">The world of the parts</a></li>
+  <li><a href="#a-lesson-from-muscle" id="toc-a-lesson-from-muscle" class="nav-link" data-scroll-target="#a-lesson-from-muscle">A lesson from muscle</a></li>
+  <li><a href="#a-different-kind-of-humility" id="toc-a-different-kind-of-humility" class="nav-link" data-scroll-target="#a-different-kind-of-humility">A different kind of humility</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./01-area-before-radius.html">Part I — The World That Sustains Us</a></li><li class="breadcrumb-item"><a href="./01-area-before-radius.html"><span class="chapter-title">Area Before Radius</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Area Before Radius</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Someone draws a circle on a sheet of paper, then draws a line from its center to the edge.</p>
+<p>Ask what came first, and the answer seems obvious. The circle came before the radius. But ask a geometer how to construct a circle, and the answer may be different. Choose a center. Choose a length. Sweep the radius around. Now the radius appears to generate the circle.<sup><a href="./notes-and-references.html#abr1-euclid">1</a></sup></p>
+<p>Both descriptions work. In the geometry taught at school, a circle is the set of points a fixed distance from a center. Nothing is wrong with that construction. Yet the two ways of reading the drawing illuminate a distinction that runs much deeper than geometry: the difference between the organization of a whole and the coordinates by which we describe it.</p>
+<p>Aristotle took a circle apart to ask a question about this order of explanation. Cut it in two and you have two semicircles. Now try to say what either piece is. The circle you just divided comes straight back into your answer: each piece is half a circle. In <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/">Book VII, chapter 10 of the <em>Metaphysics</em></a>, he turns from a semicircle to a finger. To say what a finger is, he argues, we have to speak of the living body to which it belongs. I came to a similar question by way of a muscle. What do we already have to know about the muscle to recognize a movement within it as part of a contraction?</p>
+<p>A radius tells us how to measure a circle. It does not tell us why that particular boundary is the one we have chosen, what is being counted inside it, or which changes would matter to the whole. Those questions depend on a relation the radius alone does not supply.</p>
+<p>I have come to think that much of science has done something similar. We observe the world, give its measurable occurrences names, and build mathematical descriptions of the relationships among them. Then we construct stories about the objects that must have produced what we measured. These stories are often astonishingly successful. But success at describing an occurrence does not necessarily establish that the objects in our story defined the organization that made the occurrence possible.</p>
+<p>The radius is real as a measurement. It does not define the boundary whose coordinates it reads.</p>
+<p><strong>A readable truth can be real without being primitive: what an observer can distinguish need not be the enclosing relation that makes that distinction possible.</strong></p>
+<div id="fig-area-before-radius" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two explanatory orders for the circle. Left: a radius is used to construct a disk. Right: an enclosing disk is given first and its radius is then measured." data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-area-before-radius-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Area-Before-Radius-Figure.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:90.0%" alt="Two explanatory orders for the circle. Left: a radius is used to construct a disk. Right: an enclosing disk is given first and its radius is then measured.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-area-before-radius-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.1: Area before radius. A radius-first construction begins with a coordinate and constructs the circle. R²D begins with the enclosing boundary, which defines the distinctions available to measurement. The radius is a read of that organization. The same mathematical relationship admits two explanatory orders, but the measurement does not establish its own organizing causal priority.
+</figcaption>
+</figure>
+</div>
+<section id="the-boundary-we-take-for-granted" class="level2">
+<h2 class="anchored" data-anchor-id="the-boundary-we-take-for-granted">The boundary we take for granted</h2>
+<p>Imagine walking into a concert hall just as the orchestra begins. You hear violins, brass, and percussion. You could follow one violinist for the entire evening, noting every motion of the bow. If the player stopped, the music would change. If the player struck a wrong note, you would hear it. The violinist matters.</p>
+<p>But the violinist does not independently define the symphony. The score, the other musicians, the room, and the history of rehearsals all belong to the relation that makes this particular motion of a bow a note in this particular performance. A movement can be described from below, in terms of muscles, hands, strings, and vibrations. Its identity as a musical event depends on a larger organization.</p>
+<p>You can hear a version of this for yourself. Hum a familiar tune. Now start a little higher and hum it again. Every pitch has changed, yet someone in the next room could recognize the tune both times. Christian von Ehrenfels made this observation central to his 1890 essay <a href="https://philpapers.org/archive/EHROQ.pdf">“On Gestalt Qualities.”</a></p>
+<p>Back in the concert hall, try the experiment the other way round. Let the violinist hold one note while the other players change the chord beneath it. A note that sounded settled a moment ago can leave you waiting for a resolution. What changed in the violinist’s part? The player held the pitch. It was the rest of the orchestra that changed what you heard in it.</p>
+<p>We sometimes call this <em>context</em>. It is an inadequate word if it makes the larger organization sound like decoration around the real event. The larger relation determines what counts as an event <em>in this performance</em>.</p>
+<p>A boundary is not necessarily a line we could photograph. The boundary of a game includes rules and distinctions that allow a movement to count as a move. The boundary of a muscle’s mechanical state is not identical to its visible surface. In science, a boundary also specifies what is being distinguished and which different underlying arrangements count as the same observed condition.</p>
+<p>Consider an ordinary measurement of gas pressure. A pressure gauge registers a value. That is a real observation. We explain it using molecular motion and interactions with the walls of a container. The molecular account has been one of the great achievements of statistical mechanics.</p>
+<p>Yet the gauge does not tell us the position and velocity of every molecule. Vast numbers of different molecular arrangements are compatible with the same reading. Pressure belongs to a measurable state of the enclosed gas, not to a single identifiable molecular trajectory. The measured state is defined even when the individual microscopic realization remains unreadable.</p>
+<p>Now imagine we improve our instruments. We observe more of the molecular activity and construct a detailed mechanical account of how the gauge responds. That account can be correct and useful. But it does not reverse the logical relation between the pressure we set out to explain and the multiplicity of molecular arrangements compatible with it. Resolving additional details changes what we are able to distinguish; it does not make the original ensemble classification a fiction.</p>
+<p>This is the distinction that R²D asks us to preserve. The boundary defines the measurable condition and the class of possibilities compatible with it. It does not have to specify which particular microscopic arrangement supplies every realization. Nor does it act as a hidden mechanical hand moving molecules around. It defines what counts as the state of the whole.</p>
+</section>
+<section id="the-protagonists-we-create" class="level2">
+<h2 class="anchored" data-anchor-id="the-protagonists-we-create">The protagonists we create</h2>
+<p>There is a familiar rhythm to scientific discovery.</p>
+<p>First, something happens. An instrument registers a response. A muscle develops force. A gas exerts pressure. A detector clicks. We give the occurrence a symbol and look for a relationship that survives repeated observations. Then we ask a further question: <em>What did that?</em></p>
+<p>We answer by introducing protagonists. Molecules collide. Motors pull. Particles arrive. Forces act. We give the protagonists properties, construct equations describing their behavior, and tell a causal story that connects them to what we observed.</p>
+<p>There is nothing inherently wrong with this. Scientific models earn their place by making discriminating predictions, surviving experimental tests, and helping us intervene in the world. A molecule is not merely a word, and a molecular mechanism need not be imaginary simply because it appears in a model.</p>
+<p>The mistake comes later, when we assume that because our protagonist explains how an occurrence is realized, it must also be the primitive source of the possibilities the occurrence expresses.</p>
+<p>Think of a theater performance. We can see the actors. We can record every word and gesture. If we know the cast well enough, we may even predict how a scene will unfold. But the identity of the play does not originate in an actor’s muscles. An actor’s gesture becomes a particular dramatic event because it belongs to a larger organization.<sup><a href="./notes-and-references.html#abr1-poetics">2</a></sup></p>
+<p>Nature does not literally follow a script, and an enclosing boundary is not a playwright sitting outside the world. The metaphor has a narrower point. <strong>What we observe is already classified as an occurrence of something.</strong> Our explanations begin from that classification, even when we later tell the story as though the protagonists created it.</p>
+<p>Consider the sentence, “A motor protein causes a muscle to contract.” It points toward genuine molecular participation in contraction. But the muscle’s measurable state, load, chemistry, and organization determine which motor events can contribute to that contraction. The sentence becomes misleading if the motor is asked to author the enclosing relationship that gives its action mechanical significance.</p>
+<p>We do something similar outside science. We assign a company’s success to a visionary, a war to a leader, a civilization’s transformation to a genius. These people make consequential decisions. But the events we attribute to them occur within languages, institutions, economies, technologies, and countless other sustaining relations they did not independently create.</p>
+<p>The human story and the scientific story have the same temptation: to identify a visible participant, promote that participant into the source of the whole, and forget what made the participant’s role possible.</p>
+</section>
+<section id="the-world-of-the-parts" class="level2">
+<h2 class="anchored" data-anchor-id="the-world-of-the-parts">The world of the parts</h2>
+<p>We live in an age that celebrates mechanisms. We ask which gene contributed to a disease, which neuron participated in a thought, which molecule moved a muscle, which particle registered in a detector. Such questions have generated medical treatments, reliable engines, and remarkably precise physical theories.</p>
+<p>I am not asking anyone to abandon them. A physician needs to know what a drug binds. An engineer needs to know how a turbine blade responds to a load. Particular things act, and particular acts have consequences.</p>
+<p>But a description of the parts is not automatically a definition of the whole.<sup><a href="./notes-and-references.html#abr1-anderson">3</a></sup> A gene’s role depends on a cell and organism. A molecular switch’s role depends on the ensemble in which it is counted. Even the identity of a measurable transition depends on which distinctions the experiment is designed to preserve.</p>
+<p>The question is not whether the parts are real. It is whether we have confused a readable mechanism with the organizing source of the relationship it helps realize.</p>
+<p>Think again of the circle. The radius is indispensable to one geometry of the circle. But when we ask what the circle encloses, what belongs inside it, and which changes preserve its identity, we have crossed into a different question. The first job is not measuring the line. It is saying what is being distinguished.</p>
+</section>
+<section id="a-lesson-from-muscle" class="level2">
+<h2 class="anchored" data-anchor-id="a-lesson-from-muscle">A lesson from muscle</h2>
+<p>This distinction became unavoidable for me in muscle biophysics. For decades I studied the chemistry and mechanics of myosin molecules, the molecular motors associated with muscle contraction. Myosin undergoes real chemical changes. We can measure its force and reaction rates. We can observe its structural states and ask how particular transitions participate in shortening and tension.</p>
+<p>But muscle is not simply one enormous myosin molecule. It is a coordinated organization in which large numbers of molecular events occur under shared chemical and mechanical constraints. The very same class of molecular switches can occupy different states as the conditions of the muscle change. We observe populations of states and mechanical responses, not a unique molecular history written into every force measurement.<sup><a href="./notes-and-references.html#abr1-baker">4</a></sup></p>
+<p>That is also what made the statistics so interesting. A binary molecular switch can exhibit an occupancy relation with the mathematical form familiar from Fermi–Dirac statistics. The point is not that muscle motors are fermions. The point is that the same occupancy form can appear when a system distinguishes mutually exclusive alternatives. The statistical relationship is not owned exclusively by the physical protagonist usually associated with it.</p>
+<p>I could keep refining a model of the motor and discover exquisite details about its chemistry. I still had to ask what determined the muscle-scale relation in which those details acquired function. That question did not disappear when our instruments improved. The improvement made it harder to ignore.</p>
+<p>I began with the expectation that understanding enough components would explain the whole. Slowly, the direction of the question turned around: perhaps the organization of the whole defines the possibilities that its components realize.</p>
+<p>The framework that grew from this question is called Recursively Realized Distinguishability, or R²D. Its formal arguments are in a separate mathematical canon. This book is not a substitute for those arguments. It is a collection of essays about the change in perspective they invite.</p>
+</section>
+<section id="a-different-kind-of-humility" class="level2">
+<h2 class="anchored" data-anchor-id="a-different-kind-of-humility">A different kind of humility</h2>
+<p>To put the area before the radius is not to say that large things are always more important than small things. Nor is it to propose one giant object that commands everything beneath it. Boundaries are nested. What counts as a whole at one level can become a part at another. A muscle encloses molecular activity while participating in a body. The body participates in a community and an ecology. At every step, what we can count and what those counts mean changes.</p>
+<p>There is no obvious place to stand outside all these relations and announce that we finally see the whole of everything. Even the most expansive picture we can construct is a picture made from somewhere.</p>
+<p>That is why this argument is as much about humility as physics. We are proud of the things we can measure. We should be. But measuring a relationship does not automatically make the measurement its cause, and describing a mechanism does not mean we have located the source of the possibilities it realizes.</p>
+<p>Human beings are especially susceptible to confusing the power of a description with authority over the world it describes. The more accurately our symbols predict events, the more tempting it becomes to imagine that our symbols have identified the world’s ultimate protagonists. They may instead have identified remarkably stable relationships among what an enclosing boundary allows us to observe.</p>
+<p>The scientific task is not diminished by this possibility. It becomes more demanding. We must ask not only how well our stories predict occurrences, but also what was already assumed when we decided which occurrences to count.</p>
+<p>A scientist can use a radius to predict an orbit, calibrate a horizon, or design a machine. The precision is real. What we must not do is forget the question that made the radius meaningful in the first place.</p>
+<p>What is the boundary? What is being distinguished? Which realizations does it admit? What are we measuring with that radius?</p>
+<p>We see occurrences. We give them symbols. We cast protagonists to explain them. Then we risk mistaking the cast for the author.</p>
+<p>Everything that follows begins there. The next chapter asks what happens when a local realization returns to an equivalent condition while its enclosing world changes. That return is closure.</p>
+<p><strong>R²D in brief.</strong> <em>Area</em> is the enclosing organization that defines which differences can count. A <em>radius</em> is a measure made possible by one of those differences. Once we know the relation, we can use the radius to reconstruct the area. R²D gives the opposite order explanatory priority. We must first identify the whole to say what the measure is a measure of. The error is to credit a distinction we read within the whole with having organized the whole.</p>
+<!-- Canon grounding: Part I §§2–5 and Appendix B; Part IV on projection; Addenda 103 and 105 on boundary-owned state identity and the observational inversion. The circle, orchestra, theater, gas and social examples are explanatory analogies; the distinction between readable and primitive truth is introduced here and developed in Chapter 14; they are not proofs of universal physical causation. Molecular collision models and instrument readings remain legitimate physical descriptions. -->
+
+
+<div id="refs" class="references csl-bib-body" data-entry-spacing="1" role="list" style="display: none">
+<div id="ref-aristotle-metaphysics" class="csl-entry" role="listitem">
+1. Aristotle. <em>Metaphysics</em>. <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/">https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/</a>
+</div>
+<div id="ref-ehrenfels1890" class="csl-entry" role="listitem">
+2. Christian von Ehrenfels. Über gestaltqualitäten. <em>Vierteljahrsschrift für wissenschaftliche Philosophie</em> 14 (1890) pp. 249–292. <a href="https://philpapers.org/archive/EHROQ.pdf">https://philpapers.org/archive/EHROQ.pdf</a>
+</div>
+<div id="ref-aristotle-physics-iv" class="csl-entry" role="listitem">
+3. Aristotle. <em>Physics, book <span>IV</span>, chapter 14</em>. <a href="https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf">https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf</a>
+</div>
+<div id="ref-augustine-city-xii" class="csl-entry" role="listitem">
+4. Augustine of Hippo. <em>The city of god, book <span>XII</span>, chapter 13</em>. <a href="https://katholikon.org/augustine/city-of-god/b12c13">https://katholikon.org/augustine/city-of-god/b12c13</a>
+</div>
+<div id="ref-heraclitus-b12" class="csl-entry" role="listitem">
+5. Heraclitus. River fragment (<span>DK</span> 22 <span>B12</span>). <a href="https://plato.stanford.edu/entries/heraclitus/#Flu">https://plato.stanford.edu/entries/heraclitus/#Flu</a>
+</div>
+<div id="ref-escher1938" class="csl-entry" role="listitem">
+6. M. C. Escher. Sky and water <span>I</span>. (1938). <a href="https://www.nga.gov/artworks/54215-sky-and-water-i">https://www.nga.gov/artworks/54215-sky-and-water-i</a>
+</div>
+<div id="ref-plofker2009" class="csl-entry" role="listitem">
+7. Kim Plofker. <em>Mathematics in <span>India</span></em>. (2009). <a href="https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf">https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf</a>
+</div>
+<div id="ref-kulkarni-prosody" class="csl-entry" role="listitem">
+8. Amba Kulkarni. Recursion and combinatorial mathematics in <span>Chandashaastra</span>. (2008). <a href="https://arxiv.org/abs/math/0703658">https://arxiv.org/abs/math/0703658</a>
+</div>
+<div id="ref-fisher1937" class="csl-entry" role="listitem">
+9. R. A. Fisher. <em>The design of experiments</em>. (1937). <a href="https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf">https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf</a>
+</div>
+<div id="ref-cleanthes-destiny" class="csl-entry" role="listitem">
+10. Cleanthes. Verses on <span>Zeus</span> and <span>Destiny</span>, preserved in <span>Epictetus</span>, enchiridion 53. <a href="https://www.stoicsource.com/epictetus/enchiridion/53/">https://www.stoicsource.com/epictetus/enchiridion/53/</a>
+</div>
+<div id="ref-lucretius-swerve" class="csl-entry" role="listitem">
+11. Lucretius. <em>On the nature of things, book <span>II</span>, lines 216–293</em>. <a href="https://classics.mit.edu/Carus/nature_things.2.ii.html">https://classics.mit.edu/Carus/nature_things.2.ii.html</a>
+</div>
+<div id="ref-bernard1865" class="csl-entry" role="listitem">
+12. Claude Bernard. <em>An introduction to the study of experimental medicine</em>. (1865). <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf">https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf</a>
+</div>
+<div id="ref-jagendorf1966" class="csl-entry" role="listitem">
+13. A. T. Jagendorf and E. Uribe. <span>ATP</span> formation caused by acid-base transition of spinach chloroplasts. <em>Proceedings of the National Academy of Sciences of the United States of America</em> 55 (1966) pp. 170–177. https://doi.org/<a href="https://doi.org/10.1073/pnas.55.1.170">10.1073/pnas.55.1.170</a>
+</div>
+<div id="ref-spinoza1674" class="csl-entry" role="listitem">
+14. Baruch Spinoza. Letter 58 to <span>G. H. Schuller</span>. (1674). <a href="https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf">https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf</a>
+</div>
+<div id="ref-yamaguchi1997" class="csl-entry" role="listitem">
+15. David K. Yamaguchi, Brian F. Atwater, Daniel E. Bunker, Boyd E. Benson, and Marion S. Reid. Tree-ring dating the 1700 <span>Cascadia</span> earthquake. <em>Nature</em> 389 (1997) pp. 922–923. https://doi.org/<a href="https://doi.org/10.1038/40048">10.1038/40048</a>
+</div>
+<div id="ref-atwater2005" class="csl-entry" role="listitem">
+16. Brian F. Atwater, Satoko Musumi-Rokkaku, Kenji Satake, Yoshinobu Tsuji, Kazue Ueda, and David K. Yamaguchi. <em>The orphan tsunami of 1700: Japanese clues to a parent earthquake in <span>North America</span></em>. (2005). https://doi.org/<a href="https://doi.org/10.3133/pp1707">10.3133/pp1707</a>
+</div>
+<div id="ref-augustine-confessions-xi" class="csl-entry" role="listitem">
+17. Augustine of Hippo. <em>Confessions, book <span>XI</span>, chapter 28, section 38</em>. <a href="https://www.newadvent.org/fathers/110111.htm">https://www.newadvent.org/fathers/110111.htm</a>
+</div>
+<div id="ref-craik1943" class="csl-entry" role="listitem">
+18. Kenneth J. W. Craik. <em>The nature of explanation</em>. (1943). <a href="https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf">https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf</a>
+</div>
+<div id="ref-nagel1974" class="csl-entry" role="listitem">
+19. Thomas Nagel. What is it like to be a bat? <em>The Philosophical Review</em> 83(4) (1974) pp. 435–450. https://doi.org/<a href="https://doi.org/10.2307/2183914">10.2307/2183914</a>
+</div>
+<div id="ref-lewis1961" class="csl-entry" role="listitem">
+20. C. S. Lewis. <em>A grief observed</em>. (1961). <a href="https://cslewiseditions.com/grief-observed-master/">https://cslewiseditions.com/grief-observed-master/</a>
+</div>
+<div id="ref-cleomedes-astronomy" class="csl-entry" role="listitem">
+21. Cleomedes. <em>Cleomedes’ lectures on astronomy: A translation of the heavens</em>. (2004). <a href="https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover">https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover</a>
+</div>
+<div id="ref-smith1776" class="csl-entry" role="listitem">
+22. Adam Smith. <em>An inquiry into the nature and causes of the wealth of nations</em>. (1776). <a href="https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm">https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm</a>
+</div>
+<div id="ref-ukeles-touch" class="csl-entry" role="listitem">
+23. Mierle Laderman Ukeles. Touch sanitation performance. (1979–1980). <a href="https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/">https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/</a>
+</div>
+<div id="ref-ehrenfests1907" class="csl-entry" role="listitem">
+24. Paul Ehrenfest and Tatiana Ehrenfest. Über zwei bekannte einwände gegen das <span>Boltzmannsche H-Theorem</span>. <em>Physikalische Zeitschrift</em> 8 (1907) pp. 311–314. <a href="https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf">https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf</a>
+</div>
+<div id="ref-hahn1950" class="csl-entry" role="listitem">
+25. E. L. Hahn. Spin echoes. <em>Physical Review</em> 80 (1950) pp. 580–594. https://doi.org/<a href="https://doi.org/10.1103/PhysRev.80.580">10.1103/PhysRev.80.580</a>
+</div>
+<div id="ref-rayleigh-ramsay1895" class="csl-entry" role="listitem">
+26. Lord Rayleigh and William Ramsay. Argon, a new constituent of the atmosphere. <em>Philosophical Transactions of the Royal Society of London, Series A</em> 186 (1895) pp. 187–241. https://doi.org/<a href="https://doi.org/10.1098/rsta.1895.0006">10.1098/rsta.1895.0006</a>
+</div>
+<div id="ref-tonomura1989" class="csl-entry" role="listitem">
+27. A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, and H. Ezawa. Demonstration of single-electron buildup of an interference pattern. <em>American Journal of Physics</em> 57 (1989) pp. 117–120. https://doi.org/<a href="https://doi.org/10.1119/1.16104">10.1119/1.16104</a>
+</div>
+<div id="ref-morse1839" class="csl-entry" role="listitem">
+28. Samuel F. B. Morse. Letter to sidney morse on daguerre’s photographic plates. (1839). <a href="https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/">https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/</a>
+</div>
+<div id="ref-lettvin1959" class="csl-entry" role="listitem">
+29. J. Y. Lettvin, H. R. Maturana, W. S. McCulloch, and W. H. Pitts. What the frog’s eye tells the frog’s brain. <em>Proceedings of the IRE</em> 47(11) (1959) pp. 1940–1951. https://doi.org/<a href="https://doi.org/10.1109/JRPROC.1959.287207">10.1109/JRPROC.1959.287207</a>
+</div>
+<div id="ref-huxley-niedergerke1954" class="csl-entry" role="listitem">
+30. A. F. Huxley and R. Niedergerke. Structural changes in muscle during contraction: Interference microscopy of living muscle fibres. <em>Nature</em> 173 (1954) pp. 971–973. https://doi.org/<a href="https://doi.org/10.1038/173971a0">10.1038/173971a0</a>
+</div>
+<div id="ref-huxley-hanson1954" class="csl-entry" role="listitem">
+31. H. Huxley and J. Hanson. Changes in the cross-striations of muscle during contraction and stretch and their structural interpretation. <em>Nature</em> 173 (1954) pp. 973–976. https://doi.org/<a href="https://doi.org/10.1038/173973a0">10.1038/173973a0</a>
+</div>
+<div id="ref-fenn1923" class="csl-entry" role="listitem">
+32. W. O. Fenn. A quantitative comparison between the energy liberated and the work performed by the isolated sartorius muscle of the frog. <em>The Journal of Physiology</em> 58 (1923) pp. 175–203. https://doi.org/<a href="https://doi.org/10.1113/jphysiol.1923.sp002115">10.1113/jphysiol.1923.sp002115</a>
+</div>
+<div id="ref-hill1938" class="csl-entry" role="listitem">
+33. A. V. Hill. The heat of shortening and the dynamic constants of muscle. <em>Proceedings of the Royal Society of London. Series B, Biological Sciences</em> 126 (1938) pp. 136–195. https://doi.org/<a href="https://doi.org/10.1098/rspb.1938.0050">10.1098/rspb.1938.0050</a>
+</div>
+<div id="ref-black1803-heat" class="csl-entry" role="listitem">
+34. Joseph Black. <em>Lectures on the elements of chemistry</em>. (1803). <a href="https://web.lemoyne.edu/giunta/blackheat.html">https://web.lemoyne.edu/giunta/blackheat.html</a>
+</div>
+<div id="ref-carnot1824" class="csl-entry" role="listitem">
+35. Sadi Carnot. <em>Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance</em>. (1824). <a href="https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf">https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf</a>
+</div>
+<div id="ref-buchner1897" class="csl-entry" role="listitem">
+36. Eduard Buchner. Alkoholische gährung ohne hefezellen. <em>Berichte der deutschen chemischen Gesellschaft</em> 30 (1897) pp. 117–124. https://doi.org/<a href="https://doi.org/10.1002/cber.18970300121">10.1002/cber.18970300121</a>
+</div>
+<div id="ref-beal-msu" class="csl-entry" role="listitem">
+37. W. J. Beal Botanical Garden, Michigan State University. Beal seed experiment. <a href="https://bealbotanicalgarden.msu.edu/science/seed-experiment">https://bealbotanicalgarden.msu.edu/science/seed-experiment</a>
+</div>
+<div id="ref-fleming2023" class="csl-entry" role="listitem">
+38. Margaret B. Fleming, Lauren Stanley, Robyn Zallen, Matthew T. Chansler, Lars A. Brudvig, David B. Lowry, Marjorie Weber, and Frank W. Telewski. The 141-year period for dr. Beal’s seed viability experiment: A hybrid surprise. <em>American Journal of Botany</em> 110(11) (2023) pp. e16250. https://doi.org/<a href="https://doi.org/10.1002/ajb2.16250">10.1002/ajb2.16250</a>
+</div>
+<div id="ref-boag-grant1981" class="csl-entry" role="listitem">
+39. P. T. Boag and P. R. Grant. Intense natural selection in a population of darwin’s finches (geospizinae) in the galápagos. <em>Science</em> 214 (1981) pp. 82–85. https://doi.org/<a href="https://doi.org/10.1126/science.214.4516.82">10.1126/science.214.4516.82</a>
+</div>
+<div id="ref-grant-grant2006" class="csl-entry" role="listitem">
+40. Peter R. Grant and B. Rosemary Grant. Evolution of character displacement in darwin’s finches. <em>Science</em> 313 (2006) pp. 224–226. https://doi.org/<a href="https://doi.org/10.1126/science.1128374">10.1126/science.1128374</a>
+</div>
+<div id="ref-darwin-hooker1862" class="csl-entry" role="listitem">
+41. Charles Darwin. Letter to j. D. Hooker, 30 january 1862. (1862). <a href="https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421">https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421</a>
+</div>
+<div id="ref-wasserthal1997" class="csl-entry" role="listitem">
+42. Lutz Thilo Wasserthal. The pollinators of the malagasy star orchids angraecum sesquipedale, a. Sororium and a. Compactum and the evolution of extremely long spurs by pollinator shift. <em>Botanica Acta</em> 110 (1997) pp. 343–359. https://doi.org/<a href="https://doi.org/10.1111/j.1438-8677.1997.tb00650.x">10.1111/j.1438-8677.1997.tb00650.x</a>
+</div>
+<div id="ref-likens1970" class="csl-entry" role="listitem">
+43. Gene E. Likens, F. Herbert Bormann, Noye M. Johnson, D. W. Fisher, and R. S. Pierce. Effects of forest cutting and herbicide treatment on nutrient budgets in the hubbard brook watershed-ecosystem. <em>Ecological Monographs</em> 40 (1970) pp. 23–47. https://doi.org/<a href="https://doi.org/10.2307/1942440">10.2307/1942440</a>
+</div>
+<div id="ref-turner2019" class="csl-entry" role="listitem">
+44. Monica G. Turner, Kristin H. Braziunas, Winslow D. Hansen, and Brian J. Harvey. Short-interval severe fire erodes the resilience of subalpine lodgepole pine forests. <em>Proceedings of the National Academy of Sciences</em> 116 (2019) pp. 11319–11328. https://doi.org/<a href="https://doi.org/10.1073/pnas.1902841116">10.1073/pnas.1902841116</a>
+</div>
+<div id="ref-maxwell1861" class="csl-entry" role="listitem">
+45. James Clerk Maxwell. LI. On physical lines of force. <em>The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science</em> 21 (1861) pp. 338–348. https://doi.org/<a href="https://doi.org/10.1080/14786446108643067">10.1080/14786446108643067</a>
+</div>
+<div id="ref-uri2021-neptune" class="csl-entry" role="listitem">
+46. John Uri. 175 years ago: Astronomers discover neptune, the eighth planet. (2021). <a href="https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/">https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/</a>
+</div>
+<div id="ref-sheehan-baum2002" class="csl-entry" role="listitem">
+47. William Sheehan and Richard Baum. Neptune’s discovery. <em>Astronomy</em> (2002). <a href="https://www.astronomy.com/science/neptunes-discovery/">https://www.astronomy.com/science/neptunes-discovery/</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./00-prologue-the-revelation.html" class="pagination-link" aria-label="Prologue: The Revelation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Prologue: The Revelation</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./02-what-returns-and-what-changes.html" class="pagination-link" aria-label="What Returns and What Changes">
+        <span class="nav-page-text"><span class="chapter-title">What Returns and What Changes</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

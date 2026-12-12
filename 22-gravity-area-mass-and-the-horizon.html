@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Gravity: Area, Mass, and the Horizon – Area Before Radius</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 1em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./23-light-and-mass-two-readings-of-one-world.html" rel="next">
+<link href="./21-quantum-mechanics-without-tiny-objects.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-what-is-experience.html">Part II — The World We Experience</a></li><li class="breadcrumb-item"><a href="./22-gravity-area-mass-and-the-horizon.html"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Area Before Radius</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Area Before Radius</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-foreword.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Foreword: An Unfinished Understanding</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-note-on-how-this-book-was-written.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Note on How This Book Was Written</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologue-the-revelation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prologue: The Revelation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — The World That Sustains Us</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-area-before-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Area Before Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-what-returns-and-what-changes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Returns and What Changes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-the-wheel-within-the-wheel.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Wheel Within the Wheel</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-the-whole-and-its-possibilities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Whole and Its Possibilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-possibilities-before-events.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Possibilities Before Events</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-what-happens-to-the-parts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Happens to the Parts?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-the-why-is-outside.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Why Is Outside</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — The World We Experience</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-what-is-experience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Experience?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-consciousness-without-sentience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Consciousness Without Sentience</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-the-stories-that-become-our-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Stories That Become Our World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-the-child-and-the-bunny.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Child and the Bunny</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-why-things-do-not-simply-run-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Things Do Not Simply Run Backward</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-when-our-stories-become-paradoxes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">When Our Stories Become Paradoxes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-what-we-can-and-cannot-see.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What We Can and Cannot See</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-the-molecular-machine-that-doesnt-run-the-muscle.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Molecular Machine That Doesn’t Run the Muscle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-what-is-heat.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Heat?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-why-life-exists.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Life Exists</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-who-selects-what-lives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Who Selects What Lives?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-the-forest-is-more-than-its-trees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Forest Is More Than Its Trees</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-the-protagonists-of-our-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Protagonists of Our Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-quantum-mechanics-without-tiny-objects.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-gravity-area-mass-and-the-horizon.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-light-and-mass-two-readings-of-one-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Light and Mass: Two Readings of One World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-the-universe-did-not-begin-with-an-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Universe Did Not Begin with an Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-are-we-done-realizing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Are We Done Realizing?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26-education-beyond-the-cave.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Education Beyond the Cave</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27-what-remains-worth-caring-for.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Remains Worth Caring For?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes-and-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Notes and References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-gravitational-world-above-our-heads" id="toc-the-gravitational-world-above-our-heads" class="nav-link active" data-scroll-target="#the-gravitational-world-above-our-heads">The gravitational world above our heads</a></li>
+  <li><a href="#the-identity-that-remains" id="toc-the-identity-that-remains" class="nav-link" data-scroll-target="#the-identity-that-remains">The identity that remains</a></li>
+  <li><a href="#what-does-it-mean-for-mass-to-have-rest-energy" id="toc-what-does-it-mean-for-mass-to-have-rest-energy" class="nav-link" data-scroll-target="#what-does-it-mean-for-mass-to-have-rest-energy">What does it mean for mass to have rest energy?</a></li>
+  <li><a href="#area-before-radius" id="toc-area-before-radius" class="nav-link" data-scroll-target="#area-before-radius">Area before radius</a></li>
+  <li><a href="#is-the-universe-a-hologram" id="toc-is-the-universe-a-hologram" class="nav-link" data-scroll-target="#is-the-universe-a-hologram">Is the universe a hologram?</a></li>
+  <li><a href="#the-dark-protagonist" id="toc-the-dark-protagonist" class="nav-link" data-scroll-target="#the-dark-protagonist">The dark protagonist</a></li>
+  <li><a href="#a-larger-world-than-the-mass" id="toc-a-larger-world-than-the-mass" class="nav-link" data-scroll-target="#a-larger-world-than-the-mass">A larger world than the mass</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-what-is-experience.html">Part II — The World We Experience</a></li><li class="breadcrumb-item"><a href="./22-gravity-area-mass-and-the-horizon.html"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Imagine that you encounter a single click.</p>
+<p>There is no preceding click you can distinguish, no next click within your observation, and no readable rhythm connecting the event to a larger recurrence. The click stands alone. You give it a location and a name. Perhaps you begin to think of it as an object.</p>
+<p>Now imagine that the click is not actually independent. It belongs to a much larger sequence, but the recurrence of that enclosing sequence lies beyond the boundary from which you observe. You can distinguish what remains; you cannot jointly read the organization of its return.</p>
+<p>At the quantum horizon we met the opposite difficulty. The recurring relation survived as frequency while its subordinate identities became unreadable. At the gravitational readability horizon, R²D identifies the complementary physical read: a retained distinction survives while its enclosing recurrence is no longer jointly readable.</p>
+<p>The metaphor of one click is not a claim that a mountain, a planet, or a black hole consists of one literal physical event. It describes <strong>one readable mass-bearing identity at a boundary whose larger recurrence cannot be reconstructed by the same read</strong>.</p>
+<p>We have grown so accustomed to treating mass as the independent source of gravitational behavior that it is difficult to imagine a different explanation. The mass is there. It can be weighed. It attracts other masses. Its consequences can be measured.</p>
+<p>Yet an observation of mass does not independently establish the enclosing organization through which mass acquires its physical meaning.</p>
+<section id="the-gravitational-world-above-our-heads" class="level2">
+<h2 class="anchored" data-anchor-id="the-gravitational-world-above-our-heads">The gravitational world above our heads</h2>
+<p>In 1648, at Blaise Pascal’s request, Florin Périer took a mercury barometer up the Puy de Dôme. Before setting out, he stood two glass tubes side by side in a garden in Clermont. The mercury reached the same height in both. He left one with Father Chastin, who kept watch while Périer took the other up the mountain. At the summit the mercury stood lower. Back in the garden that afternoon, the two columns again stood level. Chastin had seen no change in his tube all day.<sup><a href="./notes-and-references.html#abr22-barometer">92</a></sup></p>
+<p>What had changed as Périer climbed? There was less air above him. The little column of mercury in his hands responded to the weight of an atmosphere extending far beyond the instrument.</p>
+<p>Where, in the life of any one molecule, would we look for the difference between the garden and the summit? We might follow a molecule for a while and see it rise, fall, or collide with a neighbor. To explain the two readings we need to know how the air as a whole is distributed with height. Gravity draws the air toward Earth. Temperature matters too. Warm a column of air and allow it to expand, and its weight is spread over a greater height.</p>
+<p>This is why the <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iii.md#1018-the-atmosphere-is-the-gravitational-return-bridge">atmosphere</a> matters to R²D. On the same mountainside we can measure pressure and temperature at each elevation. We can ask how the distribution changes with the thermal conditions. Here, at least, we can still read the gravitational and thermal sides of the same arrangement.</p>
+<p>As the enclosing scale changes, however, the relation becomes harder to read in full. A planet is a readable persistent object; the complete recurrence of the enclosing gravitational organization need not be accessible in the same way as a thermal response in the laboratory.</p>
+<p>That loss of readability is where the gravitational protagonist begins to look self-sufficient.</p>
+</section>
+<section id="the-identity-that-remains" class="level2">
+<h2 class="anchored" data-anchor-id="the-identity-that-remains">The identity that remains</h2>
+<p>Mass is an extraordinary physical coordinate. It matters in the response of a body to acceleration, in the gravitational relationships among objects, and in the energetic classification of a complete system. It can be determined with impressive experimental precision.</p>
+<p>R²D does not deny those measurements. It asks what kind of distinction mass preserves.</p>
+<p>In Chapter 14 the question was which directed cycle we could still follow from an observing boundary. Here I want to ask a different question. Suppose a background relation recurs equally in two opposed orientations. What can a measurement preserve when it no longer distinguishes one orientation from the other? It may still register a coupling of the same magnitude either way. This is what <em>symmetric</em> means in the proposed background account.</p>
+<p>The recent mass addenda investigate that surviving class as a possible physical reading of invariant mass. The physical magnitude still requires calibration. A dimensionless count does not become a kilogram merely because we recognize that an orientation has disappeared from the read.</p>
+<p>This is important because there is no universal trick by which the logarithm of a multiplicity can be converted into the mass of every object. A binary protein switch and a binary magnetic system can possess the same abstract counting landscape without possessing the same physical mass or energetic scale. The background supplies physical rulers and clocks; the scale-free landscape does not.</p>
+<p>Mass belongs to the complete physical system whose boundary defines the coupling. It is not necessarily the arithmetic sum of the rest masses we assign to independently imagined components. A composite system can have an invariant mass that reflects its complete energy–momentum relationship, including the way its constituents are organized.</p>
+<p>One observable mass-bearing distinction can therefore be an accurate physical read without exposing all the recurrence and compatibility that sustain its energetic meaning.</p>
+</section>
+<section id="what-does-it-mean-for-mass-to-have-rest-energy" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-it-mean-for-mass-to-have-rest-energy">What does it mean for mass to have rest energy?</h2>
+<p>Imagine a body at rest in the dark. It gives off two flashes of light at the same instant, one to the left and one to the right. Each carries the same energy. The body has no recoil. It stays where it was. Yet in 1905 Einstein concluded that after the flashes leave, the body has less mass.<sup><a href="./notes-and-references.html#abr22-rest-energy">93</a></sup></p>
+<p>Now draw a boundary wide enough to include the body and both departing flashes. All the energy we started with is still inside. The body by itself has lost mass. The whole system, including the light, has the same mass it had before. When we ask how much mass was lost, which whole do we mean?</p>
+<p>Imagine measuring the energy from where the system as a whole is at rest. The energy you would measure there is its <em>rest energy</em>. Einstein’s flashes give that phrase some life. Within our larger boundary, light is moving in both directions. The system as a whole can be at rest while something is happening inside it.</p>
+<p>R²D takes the question one step further. Suppose we can still distinguish the whole and measure its mass, but the larger rhythm in which it takes part takes longer to return than we can observe. R²D proposes that mass preserves something about how the whole is coupled to its surroundings. If the rhythm runs equally in two opposing directions, that coupling has the same strength either way. The background supplies the physical scale on which we read that strength as rest energy. A count alone could never tell us how many joules to assign it.</p>
+</section>
+<section id="area-before-radius" class="level2">
+<h2 class="anchored" data-anchor-id="area-before-radius">Area before radius</h2>
+<p>We often learn geometry from the inside outward. Place a point at the center, measure a radius, and calculate the area of the surrounding surface.</p>
+<p>There is nothing wrong with that calculation. But its convenience can obscure the logical order R²D is investigating. An enclosing boundary defines what counts as a physical distinction. The radial coordinate by which we later represent that boundary is a measurement within a selected geometry.</p>
+<p>Return to the ten coins in Chapter 4. If I tell you that exactly three show tails, you can work out how many arrangements fit what I have told you. There are 120. Which three coins show tails? You could know the count exactly and still have to look at the table to answer that question.</p>
+<p>At a black hole, Bekenstein proposed that a physicist could assign an entropy to the whole from the area of its horizon. Hawking’s calculation of the temperature fixed how much entropy goes with a given area.<sup><a href="./notes-and-references.html#abr13-horizon-area">58</a></sup> That is the surprise here. A property of the enclosing surface tells us something precise about how many possibilities belong to the whole, even though we cannot inspect its interior as we could inspect the table.</p>
+<p>For R²D the order matters. First we specify what the boundary distinguishes. Only then can we ask how many arrangements are compatible with it. In some models physicists can reproduce the entropy by counting microscopic possibilities. To say which particular distinctions could be recovered from outside the horizon, we would also have to say how to recover them.</p>
+<p>The opposite temptation is to follow a familiar geometric equation inward until it becomes singular and declare that the mathematical endpoint is what the physical world contains.</p>
+<p>R²D reads the gravitational horizon as a limit of joint readability. Area remains measurable as a gravitational distinction. The relevant enclosing directed recurrence does not remain jointly available. We can model what survives; we cannot infer the physical occupation of every imagined constituent from the missing side of the read.</p>
+<p>The horizon is not necessarily the disappearance of reality. It may mark the boundary at which our preferred physical representation ceases to preserve the complete relationship.</p>
+<p><a href="#fig-gravitational-readability" class="quarto-xref">Figure&nbsp;<span>22.1</span></a> shows the complementary limit to the quantum horizon illustrated in Chapter 21. At the gravitational horizon, the retained distinction is readable even though its enclosing recurrence is not jointly readable. Horizon area and invariant mass are physical readings of the boundary. Rest energy is the energetic read of the complete mass-bearing relation under its enclosing background calibration. The retention of a distinction does not establish its independence from the organization that sustains it.</p>
+<div id="fig-gravitational-readability" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The upper left panel shows a series of distinguishable occurrences with a readable interval between them. The upper right panel shows a single retained distinction within an observation interval, with no jointly readable enclosing recurrence. The lower left panel highlights a spherical horizon's readable area; the lower right shows the mass that remains measurable and the rest energy assigned to it using the scale set by the background.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gravitational-readability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="Gravity-Area-Mass-and-the-Horizon-Retained-Distinction.png" class="img-fluid figure-img" style="width:100.0%" alt="The upper left panel shows a series of distinguishable occurrences with a readable interval between them. The upper right panel shows a single retained distinction within an observation interval, with no jointly readable enclosing recurrence. The lower left panel highlights a spherical horizon's readable area; the lower right shows the mass that remains measurable and the rest energy assigned to it using the scale set by the background.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gravitational-readability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;22.1: Gravity: area, mass, and the horizon. The upper panels contrast joint readability of successive distinctions and recurrence with the gravitational horizon, where a single retained distinction illustrates the surviving mass-bearing read and the enclosing recurrence is beyond the observation interval. The lower panels distinguish readable horizon area in the black-hole example from the invariant mass and rest-energy read of a complete mass-bearing relation. The single-count illustration is not a literal identification of a mass with one event. Zero readable motion does not mean zero enclosing activity.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="is-the-universe-a-hologram" class="level2">
+<h2 class="anchored" data-anchor-id="is-the-universe-a-hologram">Is the universe a hologram?</h2>
+<p>In 1995 Leonard Susskind published a paper titled <em>The World as a Hologram</em>. What if everything needed to describe a region could be written on its boundary?<sup><a href="./notes-and-references.html#abr22-hologram">94</a></sup> In certain mathematical models of gravity, physicists have found ways to translate between a description of what goes on inside a region and one written in fewer dimensions.<sup><a href="./notes-and-references.html#abr22-reconstruction">95</a></sup></p>
+<p>Suppose we could translate perfectly in both directions. What in the translation would tell us that one world had produced the other? We have two ways to describe a world. The question of what gives rise to the world those descriptions share is still open.</p>
+<p>Return to the figure in Chapter 9. The blue arrow runs from the internally retained record to the reading of subsequent experience. It does not run from the enclosing world to a projected physical universe. In human experience, retained identities can supply the protagonists through which we interpret what we see.</p>
+<p>The physicist learns to read the world through particles, fields, and spacetime. When mathematical relationships reveal that these descriptions admit a holographic reconstruction, the physicist can assign the projection to the universe itself. R²D identifies this inference as the holographic EP projection error: the observer has assigned to the enclosing world the operation through which the observer constructs its representation of that world.</p>
+<p>The horizon area is a readable gravitational distinction. Its entropy calibration expresses multiplicity, not an inventory of individually identifiable interior protagonists. A count of compatible realizations does not itself distinguish the members of that count. Recovering particular distinctions requires an additional reconstruction relation. R²D’s treatment of the black-hole information paradox establishes precisely this distinction between recursive replacement and the preservation of readable relationships.</p>
+<p>The success of holographic mathematics remains intact. What changes is its causal interpretation. Even an exact mathematical correspondence supplies no organizing causal priority to either of its descriptions. That priority belongs to the enclosing compatibility that makes the descriptions possible.</p>
+<p><strong>The hologram is our projected reading of the universe, not the universe itself.</strong></p>
+<p>The question is no longer how the universe projects the physical world we experience. It is how the enclosing universe defines the readable relationships from which consciousness constructs that world.</p>
+</section>
+<section id="the-dark-protagonist" class="level2">
+<h2 class="anchored" data-anchor-id="the-dark-protagonist">The dark protagonist</h2>
+<p>Picture two maps of the same collision between clusters of galaxies. On the first map, X-rays show where the hot gas ended up. The gas accounts for most of the ordinary matter in the clusters. It slowed as the clusters passed through each other. Their galaxies went farther.</p>
+<p>The second map begins with images of galaxies far behind the collision. Their light bent on its way to us, leaving small distortions in their apparent shapes. From those distortions astronomers reconstructed where the gravitating mass was concentrated. Now lay one map over the other. The peaks on the gravity map lie closer to the galaxies that went on ahead than to the gas that lagged behind. In 2006 Douglas Clowe and his colleagues presented this separation in the Bullet Cluster as strong evidence for unseen matter.<sup><a href="./notes-and-references.html#abr22-bullet-cluster">96</a></sup></p>
+<p>There is a good reason to take their conclusion seriously. A map drawn around the bulk of the ordinary matter would put the peaks in the wrong places. R²D asks what the second map lets us identify. The shapes of the background galaxies tell us how their light has been bent. With a model of gravity we can work back to the mass distribution that would produce that bending. What physically occupies those locations is a further question.</p>
+<p>In a simple example in <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iv.md">Part IV of the canon</a>, the same measured gravitational effect can be read two ways. Keep the assumed relation between area and gravity fixed, and the calculation assigns extra mass. Keep the mass fixed, and a change in how the background sets the scale of area can account for the difference. That example shows how our reading of <em>how much</em> mass is present can depend on the scale we use.</p>
+<p>The Bullet Cluster also asks <em>where</em>. To account for the collision, R²D would have to specify the background independently and recover the peaks where astronomers find them, offset from the hot gas. The two maps give us a way to judge that explanation when we have it.</p>
+</section>
+<section id="a-larger-world-than-the-mass" class="level2">
+<h2 class="anchored" data-anchor-id="a-larger-world-than-the-mass">A larger world than the mass</h2>
+<p>Stand on a hillside and watch the horizon. Roads curve through the valley, clouds cast shadows, and a faraway building seems still. Think of Périer on the Puy de Dôme, high above the garden in Clermont. The air between the garden and the summit was largely invisible to him. Yet he could hold a glass tube in his hands and read something about that whole stretch of sky.</p>
+<p>At the quantum horizon we could still read a frequency after we lost track of individual events. At the gravitational horizon we can still distinguish a whole and measure its mass after the larger rhythm has passed beyond our reach. The next essay brings light and mass together. From this hillside we can carry one question into it. <em>What can I learn about the larger world from the part of it that holds still long enough for me to measure?</em></p>
+<p><strong>R²D in brief.</strong> At the gravitational horizon, a whole remains distinguishable after the enclosing recurrence through which it persists has passed beyond the observation. R²D reads mass as the retained coupling of that whole to its physical background. Rest energy measures that same relation in energetic terms. Horizon area likewise remains readable where subordinate histories cannot be recovered. Area before radius begins with what the boundary retains. A mass or radius inferred from it is a measure of the relation from which the inference began.</p>
+<!-- Editorial grounding: R²D Parts III–IV on atmosphere, gravitational readability horizon, orientation-even mass coupling, area-first physical read and recurrence-calibrated gravity; Addenda 35–36, 39, 55, 105, 110–111, 113, 134, 139, 143, 150–151. Inferred dark matter is a fitted gravitational source under a selected calibration, not an occupation measurement. The exact source–calibration degeneracy in simple weak-field relations is distinct from an as-yet-unfinished covariant lensing/cluster mapping. Mass-energy and composite-system examples use independent physical calibration and do not identify mass with raw turn counts. -->
+
+
+<div id="refs" class="references csl-bib-body" data-entry-spacing="1" role="list" style="display: none">
+<div id="ref-aristotle-metaphysics" class="csl-entry" role="listitem">
+1. Aristotle. <em>Metaphysics</em>. <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/">https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/</a>
+</div>
+<div id="ref-ehrenfels1890" class="csl-entry" role="listitem">
+2. Christian von Ehrenfels. Über gestaltqualitäten. <em>Vierteljahrsschrift für wissenschaftliche Philosophie</em> 14 (1890) pp. 249–292. <a href="https://philpapers.org/archive/EHROQ.pdf">https://philpapers.org/archive/EHROQ.pdf</a>
+</div>
+<div id="ref-aristotle-physics-iv" class="csl-entry" role="listitem">
+3. Aristotle. <em>Physics, book <span>IV</span>, chapter 14</em>. <a href="https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf">https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf</a>
+</div>
+<div id="ref-augustine-city-xii" class="csl-entry" role="listitem">
+4. Augustine of Hippo. <em>The city of god, book <span>XII</span>, chapter 13</em>. <a href="https://katholikon.org/augustine/city-of-god/b12c13">https://katholikon.org/augustine/city-of-god/b12c13</a>
+</div>
+<div id="ref-heraclitus-b12" class="csl-entry" role="listitem">
+5. Heraclitus. River fragment (<span>DK</span> 22 <span>B12</span>). <a href="https://plato.stanford.edu/entries/heraclitus/#Flu">https://plato.stanford.edu/entries/heraclitus/#Flu</a>
+</div>
+<div id="ref-escher1938" class="csl-entry" role="listitem">
+6. M. C. Escher. Sky and water <span>I</span>. (1938). <a href="https://www.nga.gov/artworks/54215-sky-and-water-i">https://www.nga.gov/artworks/54215-sky-and-water-i</a>
+</div>
+<div id="ref-plofker2009" class="csl-entry" role="listitem">
+7. Kim Plofker. <em>Mathematics in <span>India</span></em>. (2009). <a href="https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf">https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf</a>
+</div>
+<div id="ref-kulkarni-prosody" class="csl-entry" role="listitem">
+8. Amba Kulkarni. Recursion and combinatorial mathematics in <span>Chandashaastra</span>. (2008). <a href="https://arxiv.org/abs/math/0703658">https://arxiv.org/abs/math/0703658</a>
+</div>
+<div id="ref-fisher1937" class="csl-entry" role="listitem">
+9. R. A. Fisher. <em>The design of experiments</em>. (1937). <a href="https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf">https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf</a>
+</div>
+<div id="ref-cleanthes-destiny" class="csl-entry" role="listitem">
+10. Cleanthes. Verses on <span>Zeus</span> and <span>Destiny</span>, preserved in <span>Epictetus</span>, enchiridion 53. <a href="https://www.stoicsource.com/epictetus/enchiridion/53/">https://www.stoicsource.com/epictetus/enchiridion/53/</a>
+</div>
+<div id="ref-lucretius-swerve" class="csl-entry" role="listitem">
+11. Lucretius. <em>On the nature of things, book <span>II</span>, lines 216–293</em>. <a href="https://classics.mit.edu/Carus/nature_things.2.ii.html">https://classics.mit.edu/Carus/nature_things.2.ii.html</a>
+</div>
+<div id="ref-bernard1865" class="csl-entry" role="listitem">
+12. Claude Bernard. <em>An introduction to the study of experimental medicine</em>. (1865). <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf">https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf</a>
+</div>
+<div id="ref-jagendorf1966" class="csl-entry" role="listitem">
+13. A. T. Jagendorf and E. Uribe. <span>ATP</span> formation caused by acid-base transition of spinach chloroplasts. <em>Proceedings of the National Academy of Sciences of the United States of America</em> 55 (1966) pp. 170–177. https://doi.org/<a href="https://doi.org/10.1073/pnas.55.1.170">10.1073/pnas.55.1.170</a>
+</div>
+<div id="ref-spinoza1674" class="csl-entry" role="listitem">
+14. Baruch Spinoza. Letter 58 to <span>G. H. Schuller</span>. (1674). <a href="https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf">https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf</a>
+</div>
+<div id="ref-yamaguchi1997" class="csl-entry" role="listitem">
+15. David K. Yamaguchi, Brian F. Atwater, Daniel E. Bunker, Boyd E. Benson, and Marion S. Reid. Tree-ring dating the 1700 <span>Cascadia</span> earthquake. <em>Nature</em> 389 (1997) pp. 922–923. https://doi.org/<a href="https://doi.org/10.1038/40048">10.1038/40048</a>
+</div>
+<div id="ref-atwater2005" class="csl-entry" role="listitem">
+16. Brian F. Atwater, Satoko Musumi-Rokkaku, Kenji Satake, Yoshinobu Tsuji, Kazue Ueda, and David K. Yamaguchi. <em>The orphan tsunami of 1700: Japanese clues to a parent earthquake in <span>North America</span></em>. (2005). https://doi.org/<a href="https://doi.org/10.3133/pp1707">10.3133/pp1707</a>
+</div>
+<div id="ref-augustine-confessions-xi" class="csl-entry" role="listitem">
+17. Augustine of Hippo. <em>Confessions, book <span>XI</span>, chapter 28, section 38</em>. <a href="https://www.newadvent.org/fathers/110111.htm">https://www.newadvent.org/fathers/110111.htm</a>
+</div>
+<div id="ref-craik1943" class="csl-entry" role="listitem">
+18. Kenneth J. W. Craik. <em>The nature of explanation</em>. (1943). <a href="https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf">https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf</a>
+</div>
+<div id="ref-nagel1974" class="csl-entry" role="listitem">
+19. Thomas Nagel. What is it like to be a bat? <em>The Philosophical Review</em> 83(4) (1974) pp. 435–450. https://doi.org/<a href="https://doi.org/10.2307/2183914">10.2307/2183914</a>
+</div>
+<div id="ref-lewis1961" class="csl-entry" role="listitem">
+20. C. S. Lewis. <em>A grief observed</em>. (1961). <a href="https://cslewiseditions.com/grief-observed-master/">https://cslewiseditions.com/grief-observed-master/</a>
+</div>
+<div id="ref-cleomedes-astronomy" class="csl-entry" role="listitem">
+21. Cleomedes. <em>Cleomedes’ lectures on astronomy: A translation of the heavens</em>. (2004). <a href="https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover">https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover</a>
+</div>
+<div id="ref-smith1776" class="csl-entry" role="listitem">
+22. Adam Smith. <em>An inquiry into the nature and causes of the wealth of nations</em>. (1776). <a href="https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm">https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm</a>
+</div>
+<div id="ref-ukeles-touch" class="csl-entry" role="listitem">
+23. Mierle Laderman Ukeles. Touch sanitation performance. (1979–1980). <a href="https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/">https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/</a>
+</div>
+<div id="ref-ehrenfests1907" class="csl-entry" role="listitem">
+24. Paul Ehrenfest and Tatiana Ehrenfest. Über zwei bekannte einwände gegen das <span>Boltzmannsche H-Theorem</span>. <em>Physikalische Zeitschrift</em> 8 (1907) pp. 311–314. <a href="https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf">https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf</a>
+</div>
+<div id="ref-hahn1950" class="csl-entry" role="listitem">
+25. E. L. Hahn. Spin echoes. <em>Physical Review</em> 80 (1950) pp. 580–594. https://doi.org/<a href="https://doi.org/10.1103/PhysRev.80.580">10.1103/PhysRev.80.580</a>
+</div>
+<div id="ref-rayleigh-ramsay1895" class="csl-entry" role="listitem">
+26. Lord Rayleigh and William Ramsay. Argon, a new constituent of the atmosphere. <em>Philosophical Transactions of the Royal Society of London, Series A</em> 186 (1895) pp. 187–241. https://doi.org/<a href="https://doi.org/10.1098/rsta.1895.0006">10.1098/rsta.1895.0006</a>
+</div>
+<div id="ref-tonomura1989" class="csl-entry" role="listitem">
+27. A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, and H. Ezawa. Demonstration of single-electron buildup of an interference pattern. <em>American Journal of Physics</em> 57 (1989) pp. 117–120. https://doi.org/<a href="https://doi.org/10.1119/1.16104">10.1119/1.16104</a>
+</div>
+<div id="ref-morse1839" class="csl-entry" role="listitem">
+28. Samuel F. B. Morse. Letter to sidney morse on daguerre’s photographic plates. (1839). <a href="https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/">https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/</a>
+</div>
+<div id="ref-lettvin1959" class="csl-entry" role="listitem">
+29. J. Y. Lettvin, H. R. Maturana, W. S. McCulloch, and W. H. Pitts. What the frog’s eye tells the frog’s brain. <em>Proceedings of the IRE</em> 47(11) (1959) pp. 1940–1951. https://doi.org/<a href="https://doi.org/10.1109/JRPROC.1959.287207">10.1109/JRPROC.1959.287207</a>
+</div>
+<div id="ref-huxley-niedergerke1954" class="csl-entry" role="listitem">
+30. A. F. Huxley and R. Niedergerke. Structural changes in muscle during contraction: Interference microscopy of living muscle fibres. <em>Nature</em> 173 (1954) pp. 971–973. https://doi.org/<a href="https://doi.org/10.1038/173971a0">10.1038/173971a0</a>
+</div>
+<div id="ref-huxley-hanson1954" class="csl-entry" role="listitem">
+31. H. Huxley and J. Hanson. Changes in the cross-striations of muscle during contraction and stretch and their structural interpretation. <em>Nature</em> 173 (1954) pp. 973–976. https://doi.org/<a href="https://doi.org/10.1038/173973a0">10.1038/173973a0</a>
+</div>
+<div id="ref-fenn1923" class="csl-entry" role="listitem">
+32. W. O. Fenn. A quantitative comparison between the energy liberated and the work performed by the isolated sartorius muscle of the frog. <em>The Journal of Physiology</em> 58 (1923) pp. 175–203. https://doi.org/<a href="https://doi.org/10.1113/jphysiol.1923.sp002115">10.1113/jphysiol.1923.sp002115</a>
+</div>
+<div id="ref-hill1938" class="csl-entry" role="listitem">
+33. A. V. Hill. The heat of shortening and the dynamic constants of muscle. <em>Proceedings of the Royal Society of London. Series B, Biological Sciences</em> 126 (1938) pp. 136–195. https://doi.org/<a href="https://doi.org/10.1098/rspb.1938.0050">10.1098/rspb.1938.0050</a>
+</div>
+<div id="ref-black1803-heat" class="csl-entry" role="listitem">
+34. Joseph Black. <em>Lectures on the elements of chemistry</em>. (1803). <a href="https://web.lemoyne.edu/giunta/blackheat.html">https://web.lemoyne.edu/giunta/blackheat.html</a>
+</div>
+<div id="ref-carnot1824" class="csl-entry" role="listitem">
+35. Sadi Carnot. <em>Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance</em>. (1824). <a href="https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf">https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf</a>
+</div>
+<div id="ref-buchner1897" class="csl-entry" role="listitem">
+36. Eduard Buchner. Alkoholische gährung ohne hefezellen. <em>Berichte der deutschen chemischen Gesellschaft</em> 30 (1897) pp. 117–124. https://doi.org/<a href="https://doi.org/10.1002/cber.18970300121">10.1002/cber.18970300121</a>
+</div>
+<div id="ref-beal-msu" class="csl-entry" role="listitem">
+37. W. J. Beal Botanical Garden, Michigan State University. Beal seed experiment. <a href="https://bealbotanicalgarden.msu.edu/science/seed-experiment">https://bealbotanicalgarden.msu.edu/science/seed-experiment</a>
+</div>
+<div id="ref-fleming2023" class="csl-entry" role="listitem">
+38. Margaret B. Fleming, Lauren Stanley, Robyn Zallen, Matthew T. Chansler, Lars A. Brudvig, David B. Lowry, Marjorie Weber, and Frank W. Telewski. The 141-year period for dr. Beal’s seed viability experiment: A hybrid surprise. <em>American Journal of Botany</em> 110(11) (2023) pp. e16250. https://doi.org/<a href="https://doi.org/10.1002/ajb2.16250">10.1002/ajb2.16250</a>
+</div>
+<div id="ref-boag-grant1981" class="csl-entry" role="listitem">
+39. P. T. Boag and P. R. Grant. Intense natural selection in a population of darwin’s finches (geospizinae) in the galápagos. <em>Science</em> 214 (1981) pp. 82–85. https://doi.org/<a href="https://doi.org/10.1126/science.214.4516.82">10.1126/science.214.4516.82</a>
+</div>
+<div id="ref-grant-grant2006" class="csl-entry" role="listitem">
+40. Peter R. Grant and B. Rosemary Grant. Evolution of character displacement in darwin’s finches. <em>Science</em> 313 (2006) pp. 224–226. https://doi.org/<a href="https://doi.org/10.1126/science.1128374">10.1126/science.1128374</a>
+</div>
+<div id="ref-darwin-hooker1862" class="csl-entry" role="listitem">
+41. Charles Darwin. Letter to j. D. Hooker, 30 january 1862. (1862). <a href="https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421">https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421</a>
+</div>
+<div id="ref-wasserthal1997" class="csl-entry" role="listitem">
+42. Lutz Thilo Wasserthal. The pollinators of the malagasy star orchids angraecum sesquipedale, a. Sororium and a. Compactum and the evolution of extremely long spurs by pollinator shift. <em>Botanica Acta</em> 110 (1997) pp. 343–359. https://doi.org/<a href="https://doi.org/10.1111/j.1438-8677.1997.tb00650.x">10.1111/j.1438-8677.1997.tb00650.x</a>
+</div>
+<div id="ref-likens1970" class="csl-entry" role="listitem">
+43. Gene E. Likens, F. Herbert Bormann, Noye M. Johnson, D. W. Fisher, and R. S. Pierce. Effects of forest cutting and herbicide treatment on nutrient budgets in the hubbard brook watershed-ecosystem. <em>Ecological Monographs</em> 40 (1970) pp. 23–47. https://doi.org/<a href="https://doi.org/10.2307/1942440">10.2307/1942440</a>
+</div>
+<div id="ref-turner2019" class="csl-entry" role="listitem">
+44. Monica G. Turner, Kristin H. Braziunas, Winslow D. Hansen, and Brian J. Harvey. Short-interval severe fire erodes the resilience of subalpine lodgepole pine forests. <em>Proceedings of the National Academy of Sciences</em> 116 (2019) pp. 11319–11328. https://doi.org/<a href="https://doi.org/10.1073/pnas.1902841116">10.1073/pnas.1902841116</a>
+</div>
+<div id="ref-maxwell1861" class="csl-entry" role="listitem">
+45. James Clerk Maxwell. LI. On physical lines of force. <em>The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science</em> 21 (1861) pp. 338–348. https://doi.org/<a href="https://doi.org/10.1080/14786446108643067">10.1080/14786446108643067</a>
+</div>
+<div id="ref-uri2021-neptune" class="csl-entry" role="listitem">
+46. John Uri. 175 years ago: Astronomers discover neptune, the eighth planet. (2021). <a href="https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/">https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/</a>
+</div>
+<div id="ref-sheehan-baum2002" class="csl-entry" role="listitem">
+47. William Sheehan and Richard Baum. Neptune’s discovery. <em>Astronomy</em> (2002). <a href="https://www.astronomy.com/science/neptunes-discovery/">https://www.astronomy.com/science/neptunes-discovery/</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./21-quantum-mechanics-without-tiny-objects.html" class="pagination-link" aria-label="Quantum Mechanics Without Tiny Objects">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./23-light-and-mass-two-readings-of-one-world.html" class="pagination-link" aria-label="Light and Mass: Two Readings of One World">
+        <span class="nav-page-text"><span class="chapter-title">Light and Mass: Two Readings of One World</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>The Protagonists of Our Equations – Area Before Radius</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 1em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./21-quantum-mechanics-without-tiny-objects.html" rel="next">
+<link href="./19-the-forest-is-more-than-its-trees.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-what-is-experience.html">Part II — The World We Experience</a></li><li class="breadcrumb-item"><a href="./20-the-protagonists-of-our-equations.html"><span class="chapter-title">The Protagonists of Our Equations</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Area Before Radius</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Area Before Radius</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-foreword.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Foreword: An Unfinished Understanding</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-note-on-how-this-book-was-written.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">A Note on How This Book Was Written</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00-prologue-the-revelation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prologue: The Revelation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — The World That Sustains Us</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-area-before-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Area Before Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-what-returns-and-what-changes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Returns and What Changes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-the-wheel-within-the-wheel.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Wheel Within the Wheel</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-the-whole-and-its-possibilities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Whole and Its Possibilities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-possibilities-before-events.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Possibilities Before Events</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-what-happens-to-the-parts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Happens to the Parts?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-the-why-is-outside.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Why Is Outside</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — The World We Experience</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-what-is-experience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Experience?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-consciousness-without-sentience.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Consciousness Without Sentience</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-the-stories-that-become-our-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Stories That Become Our World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-the-child-and-the-bunny.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Child and the Bunny</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12-why-things-do-not-simply-run-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Things Do Not Simply Run Backward</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13-when-our-stories-become-paradoxes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">When Our Stories Become Paradoxes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14-what-we-can-and-cannot-see.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What We Can and Cannot See</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15-the-molecular-machine-that-doesnt-run-the-muscle.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Molecular Machine That Doesn’t Run the Muscle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16-what-is-heat.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Is Heat?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17-why-life-exists.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Why Life Exists</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18-who-selects-what-lives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Who Selects What Lives?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19-the-forest-is-more-than-its-trees.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Forest Is More Than Its Trees</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20-the-protagonists-of-our-equations.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">The Protagonists of Our Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21-quantum-mechanics-without-tiny-objects.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22-gravity-area-mass-and-the-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Gravity: Area, Mass, and the Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23-light-and-mass-two-readings-of-one-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Light and Mass: Two Readings of One World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24-the-universe-did-not-begin-with-an-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Universe Did Not Begin with an Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25-are-we-done-realizing.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Are We Done Realizing?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26-education-beyond-the-cave.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Education Beyond the Cave</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27-what-remains-worth-caring-for.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">What Remains Worth Caring For?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./notes-and-references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Notes and References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#making-molecules-dance" id="toc-making-molecules-dance" class="nav-link active" data-scroll-target="#making-molecules-dance">Making molecules dance</a></li>
+  <li><a href="#the-precision-of-a-story" id="toc-the-precision-of-a-story" class="nav-link" data-scroll-target="#the-precision-of-a-story">The precision of a story</a></li>
+  <li><a href="#when-several-stories-fit" id="toc-when-several-stories-fit" class="nav-link" data-scroll-target="#when-several-stories-fit">When several stories fit</a></li>
+  <li><a href="#the-unlimited-models-of-artificial-intelligence" id="toc-the-unlimited-models-of-artificial-intelligence" class="nav-link" data-scroll-target="#the-unlimited-models-of-artificial-intelligence">The unlimited models of artificial intelligence</a></li>
+  <li><a href="#our-habit-of-inventing-protagonists" id="toc-our-habit-of-inventing-protagonists" class="nav-link" data-scroll-target="#our-habit-of-inventing-protagonists">Our habit of inventing protagonists</a></li>
+  <li><a href="#a-different-starting-point" id="toc-a-different-starting-point" class="nav-link" data-scroll-target="#a-different-starting-point">A different starting point</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-what-is-experience.html">Part II — The World We Experience</a></li><li class="breadcrumb-item"><a href="./20-the-protagonists-of-our-equations.html"><span class="chapter-title">The Protagonists of Our Equations</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">The Protagonists of Our Equations</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Mathematics is the most precise storytelling language human beings have invented.</p>
+<p>The equations are our stories. Particles, molecules, masses, and fields are their protagonists. The precision of our storytelling does not establish the causal priority of the protagonists.</p>
+<p>We choose a cast of characters. We give them names: particles, molecules, masses, fields, forces. We assign them properties and describe their relationships. We provide a stage on which they move, clocks with which to order their actions, and equations that tell us what they can do. Then we compare the performance with the world.</p>
+<p>When the equations reproduce our observations, we have accomplished something remarkable. We have learned how to predict a physical relationship, often with a precision that ordinary language could never approach. We can build a bridge, design a drug, land a spacecraft, or investigate the behavior of a muscle.</p>
+<p>But there is a difference between accurately describing a performance and establishing that its imagined protagonists exist as we have described them.</p>
+<p>I spent much of my scientific life learning how easily that difference disappears.</p>
+<section id="making-molecules-dance" class="level2">
+<h2 class="anchored" data-anchor-id="making-molecules-dance">Making molecules dance</h2>
+<p>Muscle is a demanding subject for a physicist or chemist. We can measure its force, its shortening speed, its heat production, and its biochemical reactions. We can examine the structures of its proteins, probe their motions, and change the conditions under which the muscle performs work. The measurements are abundant. Their relationships are not simple.</p>
+<p>In the molecular models I encountered throughout my career, myosin motors acquired assigned structural states and prescribed transitions. One state bound actin. Another detached. A chemical step changed the position of a mechanical element. Elastic links stretched and relaxed. Rate constants told the model how often one state became another.<sup><a href="./notes-and-references.html#abr20-crossbridge">84</a></sup></p>
+<p>The computer performed the choreography. If the predicted force failed to match the experiment, we adjusted the rates, added a state, reconsidered a mechanical movement, or changed a coupling. A model that performed well could explain a large body of data.</p>
+<p>And another model, containing a different choreography, could explain much of the same data.</p>
+<p>Some molecular states were independently observed. Some transitions had compelling experimental support. Others existed primarily because the model needed somewhere for its protagonists to go. Their status was not the same, although a finished diagram could make them look equally real.</p>
+<p>The next model did not necessarily cause the preceding one to disappear. Models survived alongside one another, each explaining something, each carrying its own assumptions about what molecules were doing when nobody could measure them directly.</p>
+<p>I began to notice a strange reversal. The more models we could construct, the more confident we sometimes became that the behavior of the whole muscle must be caused by the imagined motions of its parts. Every successful molecular story seemed to reinforce the authority of molecular storytelling itself, even when its protagonists disagreed with the protagonists of another successful story.</p>
+<p>I do not think this was a failure of the experiments. It was a failure to distinguish what the experiments established from what the model had supplied.</p>
+<p><strong>We had become extraordinarily good at making mathematical molecules behave like a muscle. We had not necessarily established that muscle behaved because those molecules performed the particular dance we had written for them.</strong></p>
+</section>
+<section id="the-precision-of-a-story" class="level2">
+<h2 class="anchored" data-anchor-id="the-precision-of-a-story">The precision of a story</h2>
+<p>A mathematical expression can do many things. An exponential appears in descriptions of populations, reaction rates, relaxation, and statistical weights. We sometimes read it as the probability that a molecule will perform a particular act. But a probability does not enter an equation from nowhere. We must already have specified which outcomes are distinguishable, what alternatives are admitted, and which conditions govern their occurrence.</p>
+<p>Calculus offers another extraordinary language. It gives us a continuously divisible mathematical stage on which trajectories, fields, and changing quantities can be represented. We can imagine objects occupying every intermediate point and their properties changing smoothly through time.</p>
+<p>The success of calculus does not demonstrate that the world is primitively composed of an infinity of points. It demonstrates that continuous mathematics can represent physical relationships with astonishing power within defined domains.</p>
+<p>The same mathematical languages travel across disciplines. Exponentials appear in chemistry and in population biology. Differential equations describe fluid flow, electrical circuits, and the dynamics of planets. The problem is not that mathematicians have invented wholly different arithmetic for every kind of matter. It is that <strong>the physical identities of the variables and the conditions under which the equations apply change from one domain to another</strong>.</p>
+<p>Einstein’s field equations describe gravitational geometry and its relation to stress and energy. They do not, without an additional physical construction, tell us how the biochemical states of a muscle produce its force. Equations that predict muscle contraction do not thereby become equations of quantum detection. Mathematical analogies may be deep and useful, but the protagonists cannot be exchanged merely because their equations have a familiar shape.</p>
+<p>We are proud of deriving equations. We should be equally interested in what must have been specified before those equations acquired physical meaning.</p>
+<p>In a scientific story, as in a personal one, we give the things we observe identities that we carry into the next encounter. Mathematics lets us specify exactly how those identities are related within a model. Whether its characters have the causal roles we assign them is a question for the experiment.</p>
+<p>In 1861, <a href="https://doi.org/10.1080/14786446108643067">James Clerk Maxwell</a> had a mechanical difficulty of his own making. He was exploring a picture of magnetism in which neighboring vortices turned in the same direction. Imagine laying two coins flat on a table, their edges touching, and turning both clockwise. Their rims move past each other in opposite directions where they meet. Put a little wheel between them and the arrangement works: the middle wheel turns the other way. Maxwell gave small particles the job of these “idle wheels.” He was quite explicit about why he had put them there. Here was a connection he could picture, work out, and use to investigate the electrical relations. Whether nature had put a wheel there was still an open question.</p>
+<p>A measurement records a relationship, a model represents that record in variables, and an equation describes how its protagonists interact. One equation may be an excellent guide to a molecular experiment; another to a gravitational observation. Both are stories made exact. Their precision cannot establish that every parameterized object in the equation was independently observed, much less that the object defines the enclosing relationship under study.</p>
+<p>The <strong>EP projection error</strong> occurs at that additional promotion. We move from <em>the equation reproduces the measured response</em> to <em>the equation’s unseen actor is what physically authored the response</em>. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md">Addendum 105</a> identifies the more fundamental inversion when a reconstructed subordinate actor is assigned organizing priority over the enclosing state whose classification made the actor’s contribution meaningful. The error can occur even when the modeled molecule is real; it is not limited to imaginary or undiscovered particles.</p>
+</section>
+<section id="when-several-stories-fit" class="level2">
+<h2 class="anchored" data-anchor-id="when-several-stories-fit">When several stories fit</h2>
+<p>Suppose two models describe the same measured relationship. One introduces a hidden state that changes rapidly; the other introduces a slowly varying constraint. Both are adjusted until their predictions agree with the available observations.</p>
+<p>What have we learned?</p>
+<p>We may have learned that both models preserve the same observational relationship. We have not yet learned which hidden explanation is correct. A more discriminating experiment might separate them. A new measurement might directly identify one hidden state. Or the two descriptions might turn out to be different coordinates for essentially the same physical relationship.</p>
+<p>In 1846, <a href="https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/">Urbain Le Verrier</a> sent an astronomer in Berlin a position in the sky. Uranus had been straying from its calculated course. If another planet lay beyond it, the pull of that planet might account for the discrepancy. On the night of September 23, <a href="https://www.astronomy.com/science/neptunes-discovery/">Johann Galle and Heinrich d’Arrest</a> compared the view through the telescope with a star chart. Within a degree of the position Le Verrier had supplied, they found an object missing from the chart. Think of the two observations that now belonged to the story. One was a discrepancy in the motion of Uranus. The other was light arriving at the telescope from the place where Le Verrier had asked them to look.</p>
+<p>The telescope answered the question “Is there a planet there?” In muscle I could ask a further question. I could already observe the motor. What entitled me to say that its stroke determined the force of the muscle? Changing the load and watching the population of motors respond gave me a way to ask the question from the other end. The conditions of the whole muscle determined what any one motor’s change could contribute.</p>
+<p>There need not be exactly one correct <em>equation</em>. A physical relationship can have multiple equivalent representations and useful approximations. But incompatible claims about which unseen objects actually exist cannot all acquire physical authority merely by fitting the same data.</p>
+<p>The difficulty becomes severe when a model is allowed to invent as many unobserved states, interactions, and parameters as it needs. With sufficient freedom, the number of possible stories can expand enormously. Each new parameter can provide another way to reproduce an anomaly without telling us whether the parameter names a distinct physical thing.</p>
+<p>The uncertainty is not eliminated by another decimal place in the fit. A precise answer to an underdetermined question remains underdetermined.<sup><a href="./notes-and-references.html#abr20-identifiability">85</a></sup></p>
+<p>This is why the distinction between observation and interpretation matters so much. We can measure a myosin-state population without seeing every proposed intermediate state.<sup><a href="./notes-and-references.html#abr6-paired-readings">23</a></sup> We can observe the bending of light without directly observing every source assigned to the gravitational reconstruction. We can measure detector records without recovering a continuously identified microscopic traveler between them.</p>
+<p>These situations involve different methods and different degrees of evidence. A myosin molecule is not a speculative string, and an inferred dark component is not an observed protein. The common problem is the inferential step: <strong>a variable that successfully describes an observation is granted the independent physical identity of the object we imagined behind it</strong>.</p>
+<p><a href="#fig-observational-inversion" class="quarto-xref">Figure&nbsp;<span>20.1</span></a> distinguishes the two errors: the inference of a hidden actor’s identity from a successful fit, and the assignment of organizing priority to a subordinate protagonist, even when that protagonist is directly observed.</p>
+<div id="fig-observational-inversion" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels. One measured muscle relationship is represented by two different schematic models, both fitting the observation. The second panel contrasts a blue downward arrow from the enclosing relationship to its compatible subordinate realizations with a crossed-out red upward arrow assigning organizing priority to the subordinate protagonist.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-observational-inversion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="The-Protagonists-of-Our-Equations-Observational-Inversion.png" class="img-fluid figure-img" style="width:100.0%" alt="Two panels. One measured muscle relationship is represented by two different schematic models, both fitting the observation. The second panel contrasts a blue downward arrow from the enclosing relationship to its compatible subordinate realizations with a crossed-out red upward arrow assigning organizing priority to the subordinate protagonist.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-observational-inversion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;20.1: The protagonists of our equations. In the first panel, two illustrative mathematical stories, one with a hidden intermediate and another with a varying constraint, reproduce the same measured relationship. The fit does not establish the identity of a hidden actor. In the second panel, the blue arrow shows the R²D explanatory order: the enclosing boundary defines compatible subordinate realizations. The dashed red arrow shows the observational inversion: a subordinate protagonist is projected as the author of the enclosing relationship. The arrows denote explanatory priority, not physical trajectories.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="the-unlimited-models-of-artificial-intelligence" class="level2">
+<h2 class="anchored" data-anchor-id="the-unlimited-models-of-artificial-intelligence">The unlimited models of artificial intelligence</h2>
+<p>Artificial intelligence has arrived at an extraordinary moment in the history of mathematical science. It can search for correlations, write computer code, propose mechanisms, explore parameters, and construct alternative explanations at a speed no individual researcher can match.</p>
+<p>We have often greeted this as the promise of a new era of discovery. It is a promise worth taking seriously.<sup><a href="./notes-and-references.html#abr20-equation-search">86</a></sup> But AI also exposes a weakness in the way we have conducted science.</p>
+<p>If the task is simply to generate models that reproduce measurements, then the machine can produce more models than we can read. If hidden protagonists may be freely parameterized, the supply of plausible performances is limited mainly by the restrictions we place on the exercise.</p>
+<p>The machine may invent a new molecular intermediate, introduce another effective source, or find a different mathematical coordinate. It may fit the same observations beautifully. Yet if those observations do not distinguish between models, neither the machine nor the scientist has acquired the missing evidence of physical identity.</p>
+<p>But the machine cannot extract a unique ontology from data that leave the relevant alternatives indistinguishable merely by generating another equation.</p>
+<p>AI reveals how much of our scientific enterprise has consisted of producing increasingly sophisticated descriptions of familiar performances. It also creates the opportunity to change what we demand from an explanation.</p>
+<p>Instead of asking, <em>Can you invent a model that fits?</em>, we can ask, <em>What must be true for this entire family of models to fit—and what observation would distinguish the objects they claim exist?</em></p>
+</section>
+<section id="our-habit-of-inventing-protagonists" class="level2">
+<h2 class="anchored" data-anchor-id="our-habit-of-inventing-protagonists">Our habit of inventing protagonists</h2>
+<p>Long before mathematics, people explained an unseen world through actors. Storms had wills. Diseases had spirits. The movements of the heavens belonged to gods, animals, or other imagined agents.</p>
+<p>Modern scientific theories differ profoundly from those tales. Their equations can be tested, their parameters measured, their predictions falsified. They have made genuine advances in understanding. But mathematical precision does not automatically extinguish the human appetite for an actor behind every event.</p>
+<p>We write a particle history between detections. We invoke a string whose structure is meant to explain the states we observe. We introduce a dark-matter source when a chosen gravitational reconstruction requires one, or a dark-energy term when a cosmological description calls for additional content. Sometimes such proposals gain independent evidence. Sometimes they remain interpretations or parameterized necessities within a model.</p>
+<p>What we must not do is let their mathematical usefulness settle the separate question of their occupation in the world.</p>
+<p>A fitted gravitational source is not, by virtue of being fitted, an observation of independently occupied dark matter.<sup><a href="./notes-and-references.html#abr20-lensing">87</a></sup> Neither does that observation alone prove the opposite proposition, that no such matter exists. The two claims require different evidence. An observed myosin transition is physically real within its measured domain; a hidden step inferred from a kinetic scheme has not automatically acquired the same status.</p>
+<p>The difficulty is even subtler when the protagonist itself is observable. We can measure an individual molecular switch, then reconstruct the force of an entire muscle from a population of switches. The reconstruction might be correct. But it does not follow that the switch defines the muscle-level distinctions or the chemical and mechanical conditions under which the muscle can act.</p>
+<p>This is the observational inversion developed in the R²D canon. The enclosing organization defines the domain in which subordinate states and transitions acquire their meaning. The subordinate realizations can reconstruct that organization without independently authoring it.</p>
+<p>The most convincing protagonist can therefore be the one we actually see.</p>
+</section>
+<section id="a-different-starting-point" class="level2">
+<h2 class="anchored" data-anchor-id="a-different-starting-point">A different starting point</h2>
+<p>R²D does not propose another miniature actor to replace the previous actors. It begins before objects are assigned their physical identities.</p>
+<p>An enclosing boundary defines what can be distinguished and which subordinate realizations are compatible. Multiplicity counts the ways those states can be realized. Possibility and constraint define relations among those counts. Occurrences realize compatible alternatives. Recurrence and retained organization can then acquire the physical meanings we recognize as frequency, force, work, propagation, mass, and geometry under specified backgrounds.</p>
+<p>That is a different causal order. It is not a promise that every existing physical theory has already been reconstructed or that no novel particle can ever be found. The physical mappings still have to be made, and the measurements still have to agree. But the architecture prevents us from treating an unmeasured protagonist as the primitive definition of the relationship it was invented to explain.</p>
+<p>It also imposes a discipline on R²D itself. A mathematical possibility is not an observed occurrence. A finite consistency model is not automatically a unique physical derivation. A proposed background calibration is not confirmed merely because a fitted parameter can be renamed.</p>
+<p>The same standard must apply to every scientific story, including the one told in this book.</p>
+<p>Perhaps the goal of science is not to find the final character who controls the others. Perhaps it is to understand why so many successful descriptions can arise from the same world and to distinguish what each description genuinely allows us to know.</p>
+<p>The next chapter begins with the simplest imaginable record: a click. One event is easy to picture. But what happens when recurrence becomes readable and the individual event no longer is?</p>
+<p><strong>R²D in brief.</strong> An equation relates measures that have already acquired meaning at a specified boundary. Its <em>protagonists</em> are the objects to which the model assigns those measures and the actions described by them. Radius before area uses their calculated behavior to reconstruct a measurement of the whole. Area before radius asks which enclosing relation several successful models may all be measuring. Agreement with that measurement gives the protagonists predictive value. Establishing their causal role requires a distinction among the accounts.</p>
+<!-- Editorial grounding: R²D Part I (boundary-defined count structure, possible versus realized states); Part II (native multiplicity, enclosing compatibility and thermodynamic occupancy); Addenda 85, 105, 110–112, 139, 152 (observational inversion, inferred source versus occupied identity, state/process counts). Muscle models are discussed from the author's established research perspective without asserting that every hidden kinetic state is false. AI model multiplicity is an epistemic claim about underdetermination, not proof that all models are equivalent. Mathematical representations, direct observations, inferred states, and candidate physical ontologies must remain distinct. EP editorial integration: neutral retained records distinguished from causal reification; the technical Part IV canon sometimes reserves the EP label for the stronger reassignment. -->
+
+
+<div id="refs" class="references csl-bib-body" data-entry-spacing="1" role="list" style="display: none">
+<div id="ref-aristotle-metaphysics" class="csl-entry" role="listitem">
+1. Aristotle. <em>Metaphysics</em>. <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/">https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0086.tlg025.perseus-eng2:7/</a>
+</div>
+<div id="ref-ehrenfels1890" class="csl-entry" role="listitem">
+2. Christian von Ehrenfels. Über gestaltqualitäten. <em>Vierteljahrsschrift für wissenschaftliche Philosophie</em> 14 (1890) pp. 249–292. <a href="https://philpapers.org/archive/EHROQ.pdf">https://philpapers.org/archive/EHROQ.pdf</a>
+</div>
+<div id="ref-aristotle-physics-iv" class="csl-entry" role="listitem">
+3. Aristotle. <em>Physics, book <span>IV</span>, chapter 14</em>. <a href="https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf">https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Aristotle_PhysicsBookIV_Ch11-14.pdf</a>
+</div>
+<div id="ref-augustine-city-xii" class="csl-entry" role="listitem">
+4. Augustine of Hippo. <em>The city of god, book <span>XII</span>, chapter 13</em>. <a href="https://katholikon.org/augustine/city-of-god/b12c13">https://katholikon.org/augustine/city-of-god/b12c13</a>
+</div>
+<div id="ref-heraclitus-b12" class="csl-entry" role="listitem">
+5. Heraclitus. River fragment (<span>DK</span> 22 <span>B12</span>). <a href="https://plato.stanford.edu/entries/heraclitus/#Flu">https://plato.stanford.edu/entries/heraclitus/#Flu</a>
+</div>
+<div id="ref-escher1938" class="csl-entry" role="listitem">
+6. M. C. Escher. Sky and water <span>I</span>. (1938). <a href="https://www.nga.gov/artworks/54215-sky-and-water-i">https://www.nga.gov/artworks/54215-sky-and-water-i</a>
+</div>
+<div id="ref-plofker2009" class="csl-entry" role="listitem">
+7. Kim Plofker. <em>Mathematics in <span>India</span></em>. (2009). <a href="https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf">https://sanskrit.uohyd.ac.in/faculty/amba/PUBLICATIONS/Lectures/IIT-Ropar/Material/Kim_Plofkar_Maths_in_India.pdf</a>
+</div>
+<div id="ref-kulkarni-prosody" class="csl-entry" role="listitem">
+8. Amba Kulkarni. Recursion and combinatorial mathematics in <span>Chandashaastra</span>. (2008). <a href="https://arxiv.org/abs/math/0703658">https://arxiv.org/abs/math/0703658</a>
+</div>
+<div id="ref-fisher1937" class="csl-entry" role="listitem">
+9. R. A. Fisher. <em>The design of experiments</em>. (1937). <a href="https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf">https://gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf</a>
+</div>
+<div id="ref-cleanthes-destiny" class="csl-entry" role="listitem">
+10. Cleanthes. Verses on <span>Zeus</span> and <span>Destiny</span>, preserved in <span>Epictetus</span>, enchiridion 53. <a href="https://www.stoicsource.com/epictetus/enchiridion/53/">https://www.stoicsource.com/epictetus/enchiridion/53/</a>
+</div>
+<div id="ref-lucretius-swerve" class="csl-entry" role="listitem">
+11. Lucretius. <em>On the nature of things, book <span>II</span>, lines 216–293</em>. <a href="https://classics.mit.edu/Carus/nature_things.2.ii.html">https://classics.mit.edu/Carus/nature_things.2.ii.html</a>
+</div>
+<div id="ref-bernard1865" class="csl-entry" role="listitem">
+12. Claude Bernard. <em>An introduction to the study of experimental medicine</em>. (1865). <a href="https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf">https://upload.wikimedia.org/wikipedia/commons/b/bb/An_Introduction_to_the_Study_of_Experimental_Medicine.pdf</a>
+</div>
+<div id="ref-jagendorf1966" class="csl-entry" role="listitem">
+13. A. T. Jagendorf and E. Uribe. <span>ATP</span> formation caused by acid-base transition of spinach chloroplasts. <em>Proceedings of the National Academy of Sciences of the United States of America</em> 55 (1966) pp. 170–177. https://doi.org/<a href="https://doi.org/10.1073/pnas.55.1.170">10.1073/pnas.55.1.170</a>
+</div>
+<div id="ref-spinoza1674" class="csl-entry" role="listitem">
+14. Baruch Spinoza. Letter 58 to <span>G. H. Schuller</span>. (1674). <a href="https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf">https://earlymoderntexts.com/assets/pdfs/spinoza1661.pdf</a>
+</div>
+<div id="ref-yamaguchi1997" class="csl-entry" role="listitem">
+15. David K. Yamaguchi, Brian F. Atwater, Daniel E. Bunker, Boyd E. Benson, and Marion S. Reid. Tree-ring dating the 1700 <span>Cascadia</span> earthquake. <em>Nature</em> 389 (1997) pp. 922–923. https://doi.org/<a href="https://doi.org/10.1038/40048">10.1038/40048</a>
+</div>
+<div id="ref-atwater2005" class="csl-entry" role="listitem">
+16. Brian F. Atwater, Satoko Musumi-Rokkaku, Kenji Satake, Yoshinobu Tsuji, Kazue Ueda, and David K. Yamaguchi. <em>The orphan tsunami of 1700: Japanese clues to a parent earthquake in <span>North America</span></em>. (2005). https://doi.org/<a href="https://doi.org/10.3133/pp1707">10.3133/pp1707</a>
+</div>
+<div id="ref-augustine-confessions-xi" class="csl-entry" role="listitem">
+17. Augustine of Hippo. <em>Confessions, book <span>XI</span>, chapter 28, section 38</em>. <a href="https://www.newadvent.org/fathers/110111.htm">https://www.newadvent.org/fathers/110111.htm</a>
+</div>
+<div id="ref-craik1943" class="csl-entry" role="listitem">
+18. Kenneth J. W. Craik. <em>The nature of explanation</em>. (1943). <a href="https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf">https://mechanism.ucsd.edu/bill/teaching/models/craik.pdf</a>
+</div>
+<div id="ref-nagel1974" class="csl-entry" role="listitem">
+19. Thomas Nagel. What is it like to be a bat? <em>The Philosophical Review</em> 83(4) (1974) pp. 435–450. https://doi.org/<a href="https://doi.org/10.2307/2183914">10.2307/2183914</a>
+</div>
+<div id="ref-lewis1961" class="csl-entry" role="listitem">
+20. C. S. Lewis. <em>A grief observed</em>. (1961). <a href="https://cslewiseditions.com/grief-observed-master/">https://cslewiseditions.com/grief-observed-master/</a>
+</div>
+<div id="ref-cleomedes-astronomy" class="csl-entry" role="listitem">
+21. Cleomedes. <em>Cleomedes’ lectures on astronomy: A translation of the heavens</em>. (2004). <a href="https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover">https://www.ucpress.edu/books/cleomedes-lectures-on-astronomy/hardcover</a>
+</div>
+<div id="ref-smith1776" class="csl-entry" role="listitem">
+22. Adam Smith. <em>An inquiry into the nature and causes of the wealth of nations</em>. (1776). <a href="https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm">https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book01/ch01.htm</a>
+</div>
+<div id="ref-ukeles-touch" class="csl-entry" role="listitem">
+23. Mierle Laderman Ukeles. Touch sanitation performance. (1979–1980). <a href="https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/">https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/</a>
+</div>
+<div id="ref-ehrenfests1907" class="csl-entry" role="listitem">
+24. Paul Ehrenfest and Tatiana Ehrenfest. Über zwei bekannte einwände gegen das <span>Boltzmannsche H-Theorem</span>. <em>Physikalische Zeitschrift</em> 8 (1907) pp. 311–314. <a href="https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf">https://www.lorentz.leidenuniv.nl/IL-publications/sources/Ehrenfest_07b.pdf</a>
+</div>
+<div id="ref-hahn1950" class="csl-entry" role="listitem">
+25. E. L. Hahn. Spin echoes. <em>Physical Review</em> 80 (1950) pp. 580–594. https://doi.org/<a href="https://doi.org/10.1103/PhysRev.80.580">10.1103/PhysRev.80.580</a>
+</div>
+<div id="ref-rayleigh-ramsay1895" class="csl-entry" role="listitem">
+26. Lord Rayleigh and William Ramsay. Argon, a new constituent of the atmosphere. <em>Philosophical Transactions of the Royal Society of London, Series A</em> 186 (1895) pp. 187–241. https://doi.org/<a href="https://doi.org/10.1098/rsta.1895.0006">10.1098/rsta.1895.0006</a>
+</div>
+<div id="ref-tonomura1989" class="csl-entry" role="listitem">
+27. A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, and H. Ezawa. Demonstration of single-electron buildup of an interference pattern. <em>American Journal of Physics</em> 57 (1989) pp. 117–120. https://doi.org/<a href="https://doi.org/10.1119/1.16104">10.1119/1.16104</a>
+</div>
+<div id="ref-morse1839" class="csl-entry" role="listitem">
+28. Samuel F. B. Morse. Letter to sidney morse on daguerre’s photographic plates. (1839). <a href="https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/">https://thereader.mitpress.mit.edu/samuel-morse-quest-for-daguerreotype-portrait/</a>
+</div>
+<div id="ref-lettvin1959" class="csl-entry" role="listitem">
+29. J. Y. Lettvin, H. R. Maturana, W. S. McCulloch, and W. H. Pitts. What the frog’s eye tells the frog’s brain. <em>Proceedings of the IRE</em> 47(11) (1959) pp. 1940–1951. https://doi.org/<a href="https://doi.org/10.1109/JRPROC.1959.287207">10.1109/JRPROC.1959.287207</a>
+</div>
+<div id="ref-huxley-niedergerke1954" class="csl-entry" role="listitem">
+30. A. F. Huxley and R. Niedergerke. Structural changes in muscle during contraction: Interference microscopy of living muscle fibres. <em>Nature</em> 173 (1954) pp. 971–973. https://doi.org/<a href="https://doi.org/10.1038/173971a0">10.1038/173971a0</a>
+</div>
+<div id="ref-huxley-hanson1954" class="csl-entry" role="listitem">
+31. H. Huxley and J. Hanson. Changes in the cross-striations of muscle during contraction and stretch and their structural interpretation. <em>Nature</em> 173 (1954) pp. 973–976. https://doi.org/<a href="https://doi.org/10.1038/173973a0">10.1038/173973a0</a>
+</div>
+<div id="ref-fenn1923" class="csl-entry" role="listitem">
+32. W. O. Fenn. A quantitative comparison between the energy liberated and the work performed by the isolated sartorius muscle of the frog. <em>The Journal of Physiology</em> 58 (1923) pp. 175–203. https://doi.org/<a href="https://doi.org/10.1113/jphysiol.1923.sp002115">10.1113/jphysiol.1923.sp002115</a>
+</div>
+<div id="ref-hill1938" class="csl-entry" role="listitem">
+33. A. V. Hill. The heat of shortening and the dynamic constants of muscle. <em>Proceedings of the Royal Society of London. Series B, Biological Sciences</em> 126 (1938) pp. 136–195. https://doi.org/<a href="https://doi.org/10.1098/rspb.1938.0050">10.1098/rspb.1938.0050</a>
+</div>
+<div id="ref-black1803-heat" class="csl-entry" role="listitem">
+34. Joseph Black. <em>Lectures on the elements of chemistry</em>. (1803). <a href="https://web.lemoyne.edu/giunta/blackheat.html">https://web.lemoyne.edu/giunta/blackheat.html</a>
+</div>
+<div id="ref-carnot1824" class="csl-entry" role="listitem">
+35. Sadi Carnot. <em>Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance</em>. (1824). <a href="https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf">https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Carnot%20Reflections%201897%20facsimile.pdf</a>
+</div>
+<div id="ref-buchner1897" class="csl-entry" role="listitem">
+36. Eduard Buchner. Alkoholische gährung ohne hefezellen. <em>Berichte der deutschen chemischen Gesellschaft</em> 30 (1897) pp. 117–124. https://doi.org/<a href="https://doi.org/10.1002/cber.18970300121">10.1002/cber.18970300121</a>
+</div>
+<div id="ref-beal-msu" class="csl-entry" role="listitem">
+37. W. J. Beal Botanical Garden, Michigan State University. Beal seed experiment. <a href="https://bealbotanicalgarden.msu.edu/science/seed-experiment">https://bealbotanicalgarden.msu.edu/science/seed-experiment</a>
+</div>
+<div id="ref-fleming2023" class="csl-entry" role="listitem">
+38. Margaret B. Fleming, Lauren Stanley, Robyn Zallen, Matthew T. Chansler, Lars A. Brudvig, David B. Lowry, Marjorie Weber, and Frank W. Telewski. The 141-year period for dr. Beal’s seed viability experiment: A hybrid surprise. <em>American Journal of Botany</em> 110(11) (2023) pp. e16250. https://doi.org/<a href="https://doi.org/10.1002/ajb2.16250">10.1002/ajb2.16250</a>
+</div>
+<div id="ref-boag-grant1981" class="csl-entry" role="listitem">
+39. P. T. Boag and P. R. Grant. Intense natural selection in a population of darwin’s finches (geospizinae) in the galápagos. <em>Science</em> 214 (1981) pp. 82–85. https://doi.org/<a href="https://doi.org/10.1126/science.214.4516.82">10.1126/science.214.4516.82</a>
+</div>
+<div id="ref-grant-grant2006" class="csl-entry" role="listitem">
+40. Peter R. Grant and B. Rosemary Grant. Evolution of character displacement in darwin’s finches. <em>Science</em> 313 (2006) pp. 224–226. https://doi.org/<a href="https://doi.org/10.1126/science.1128374">10.1126/science.1128374</a>
+</div>
+<div id="ref-darwin-hooker1862" class="csl-entry" role="listitem">
+41. Charles Darwin. Letter to j. D. Hooker, 30 january 1862. (1862). <a href="https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421">https://www.darwinproject.ac.uk/view/letters/DCP-LETT-3421</a>
+</div>
+<div id="ref-wasserthal1997" class="csl-entry" role="listitem">
+42. Lutz Thilo Wasserthal. The pollinators of the malagasy star orchids angraecum sesquipedale, a. Sororium and a. Compactum and the evolution of extremely long spurs by pollinator shift. <em>Botanica Acta</em> 110 (1997) pp. 343–359. https://doi.org/<a href="https://doi.org/10.1111/j.1438-8677.1997.tb00650.x">10.1111/j.1438-8677.1997.tb00650.x</a>
+</div>
+<div id="ref-likens1970" class="csl-entry" role="listitem">
+43. Gene E. Likens, F. Herbert Bormann, Noye M. Johnson, D. W. Fisher, and R. S. Pierce. Effects of forest cutting and herbicide treatment on nutrient budgets in the hubbard brook watershed-ecosystem. <em>Ecological Monographs</em> 40 (1970) pp. 23–47. https://doi.org/<a href="https://doi.org/10.2307/1942440">10.2307/1942440</a>
+</div>
+<div id="ref-turner2019" class="csl-entry" role="listitem">
+44. Monica G. Turner, Kristin H. Braziunas, Winslow D. Hansen, and Brian J. Harvey. Short-interval severe fire erodes the resilience of subalpine lodgepole pine forests. <em>Proceedings of the National Academy of Sciences</em> 116 (2019) pp. 11319–11328. https://doi.org/<a href="https://doi.org/10.1073/pnas.1902841116">10.1073/pnas.1902841116</a>
+</div>
+<div id="ref-maxwell1861" class="csl-entry" role="listitem">
+45. James Clerk Maxwell. LI. On physical lines of force. <em>The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science</em> 21 (1861) pp. 338–348. https://doi.org/<a href="https://doi.org/10.1080/14786446108643067">10.1080/14786446108643067</a>
+</div>
+<div id="ref-uri2021-neptune" class="csl-entry" role="listitem">
+46. John Uri. 175 years ago: Astronomers discover neptune, the eighth planet. (2021). <a href="https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/">https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/</a>
+</div>
+<div id="ref-sheehan-baum2002" class="csl-entry" role="listitem">
+47. William Sheehan and Richard Baum. Neptune’s discovery. <em>Astronomy</em> (2002). <a href="https://www.astronomy.com/science/neptunes-discovery/">https://www.astronomy.com/science/neptunes-discovery/</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./19-the-forest-is-more-than-its-trees.html" class="pagination-link" aria-label="The Forest Is More Than Its Trees">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">The Forest Is More Than Its Trees</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./21-quantum-mechanics-without-tiny-objects.html" class="pagination-link" aria-label="Quantum Mechanics Without Tiny Objects">
+        <span class="nav-page-text"><span class="chapter-title">Quantum Mechanics Without Tiny Objects</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
