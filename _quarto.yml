@@ -32,6 +32,8 @@ book:
         - 13-when-our-stories-become-paradoxes.md
         - 14-what-we-can-and-cannot-see.md
         - 15-the-molecular-machine-that-doesnt-run-the-muscle.md
+    - part: "Part III — The World Beyond Our Stories"
+      chapters:
         - 16-what-is-heat.md
         - 17-why-life-exists.md
         - 18-who-selects-what-lives.md
@@ -57,7 +59,8 @@ format:
   html:
     theme: cosmo
     toc: true
-    number-sections: false
+    number-sections: true
+    number-depth: 0
   pdf:
     pdf-engine: xelatex
     include-in-header: pdf-symbols.tex
@@ -66,7 +69,7 @@ format:
     number-depth: 0
     classoption: [chapterprefix-true]
     header-includes:
-      # The manuscript already names its two parts in their titles.
+      # The manuscript already names its three parts in their titles.
       - '\renewcommand*{\partnumdepth}{1}'
 
 lang: en
