@@ -1,0 +1,11 @@
+# Area Before Radius {.unnumbered}
+
+*Essays on the World That Sustains Us*
+
+This book is a connected series of essays about experience, consciousness, science, life, and the enclosing world that sustains our measurements and stories. It is written for readers who want to explore the implications of R²D without working through the technical proofs.
+
+The **Foreword** describes the muscle-biophysics observations that motivated the investigation. **A Note on How This Book Was Written** explains the use of Axiom-Based Reasoning and the human–AI collaboration. The **Prologue** introduces the book's central question; two parts then follow it. **Part I — The World That Sustains Us** establishes closure, recursive replacement, possibility, and the organizing priority of the enclosing world. **Part II — The World We Experience** begins with experience, consciousness, and stories, then carries the same explanatory order through human life, muscle biophysics, thermodynamics, biology, physics, and practical inquiry.
+
+The separate [R²D mathematical canon](https://r2dscience.github.io/r2d-canon-publication/) provides the definitions, derivations, constructive results, and technical addenda. A formal mathematical result, a proposed physical mapping, and a philosophical interpretation do not automatically have the same evidential status.
+
+*Revised manuscript — November 2026.*

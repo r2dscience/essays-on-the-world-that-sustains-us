@@ -1,0 +1,69 @@
+# The Forest Is More Than Its Trees
+
+Kneel beside the stump. Where the bark has fallen away, you can press a thumb into wood that once held up the crown of an oak. A fungus is growing there. Overhead, the young oak has put out another season’s leaves. Suppose you came back in twenty years. What would you look for to say that the forest had continued?
+
+Suppose you find the young oak again, taller now and standing alone in a pasture. You could measure how much the tree had grown in the years you were away. Or suppose the oak falls next winter. When you return, you have to duck beneath the branches of other trees to reach the spot where it stood. Which visit would bring you back to the forest?
+
+Much depends on what we came back to find. If it was that particular oak, no other tree could take its place. If it was the wood in which oaks grow old, fall, and give way to another generation, its place *could* be taken. What must this place sustain for trees to keep growing here, for fungi to keep finding wood, and for what passes between them to be available to another generation?^[80](notes-and-references.qmd#abr19-ecosystem)^
+
+## What the Stream Carried Away
+
+At Hubbard Brook in New Hampshire, a group of researchers found a way to ask what a forest could keep. Rain and snow fell on a wooded slope. Water that drained from it came together in a stream where the researchers could measure the flow and sample the water. The ridgeline gave them a watershed. The stream gave them a place to stand with a bottle.
+
+Late in 1965 they cut the trees and shrubs in one small watershed. They left the trunks and branches where they fell and suppressed regrowth. In the first year after the cutting, the nitrate concentration in the stream was about forty times as high as under undisturbed conditions. Much of the wood was still lying on the slope. To discover what the living forest had been holding there, the researchers had to look in the water flowing away. [The Hubbard Brook experiment](https://doi.org/10.2307/1942440)
+
+What holds nitrogen on a slope that water keeps washing? Growing roots and microbes take it up. Nitrogen can spend a summer in a leaf, fall to the ground, and enter another living thing as the leaf decays. In R²D, retaining a count requires an external constraint. Here the living forest supplies that constraint on the loss of nitrogen. The growth that renews the uptake depends in turn on sunlight reaching the slope. As with the bicarbonate our kidneys reclaim, what is held remains available for later use. **The nitrogen held on the slope is a retained count.**
+
+We met a retained count when we asked what it means to have an experience. Something happened once. I can recognize another occurrence of its kind because I kept a distinction from the first. What has a forest kept? Follow the nitrogen from last summer’s leaf into a root this spring. While it remains on the slope, a seedling growing there has a source of nitrogen it would have lost had the stream carried it away. That is *ecological memory*. A retained count changes the entropic well. We saw a well change on Daphne Major when a finch ate a seed and another bird lost a possible meal. Here, what the forest held through one season changes what can grow in the next.
+
+The stream also tells us something about an enclosing boundary. Downhill is a good direction to follow nitrogen leaving in water. A bird carrying a seed can fly straight over the ridge. If we want to know which trees the bird could help establish, we may need the wood on the other side. In each case the question gives us a reason to stop in a particular place and make a measurement there. [R²D canon, Addendum 90](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-090-ecosystems-and-enclosing-sustenance.md)
+
+## What Can Live Here Together?
+
+Take one small patch of the oak wood. There are several places an acorn might take root and many patches of dead wood a fungus might occupy. We could make a list for each species. What would happen if we simply combined the lists? We might count a patch of ground as open to full sun for one seedling and under an unbroken canopy for another, on the same summer afternoon. Each condition is possible in this wood. At that spot and hour they cannot hold together. Open a gap in the canopy and we have changed the possibilities for everything growing beneath it.^[83](notes-and-references.qmd#abr19-engineers)^
+
+The *entropic well* of the forest gives this question a precise meaning. Choose the boundary within which persistence interests us. Here it is a wood in which trees grow to replenish the canopy and the material they shed can nourish further growth. Its multiplicity counts the ways those activities can continue *together* under the conditions of this place. A branch can fall, a different seed can germinate in the gap, and a different fungus can break down the branch. Each can belong to a way the wood continues. Looking around today, we see one of those arrangements. Much of the stability of the forest lies in how much could change while that description still held.
+
+This is area before radius at the scale of a forest. Start with the continuing wood, and we can ask what would count as a replacement for a particular tree. For a bird nesting in a cavity, an opening high in an old trunk may matter. For a seedling on the ground, what matters about the same tree may be the shade it casts. A young tree can restore shade years before it can offer the bird a comparable hollow. We have to say which relation we are following even to answer so simple a question as whether a tree has been replaced.
+
+Now imagine that deer browse every young oak that puts its head above the ferns, year after year. You could lose a whole generation of oaks while every tree on your map was still green. The two changes in @fig-forest-persistence ask us to look both ways. What can the forest keep when a tree is lost? What can the forest lose while the trees are still there?
+
+![A forest can retain its organization as one tree replaces another. The original trees can also remain standing after relations needed for renewal have been lost.](The-Forest-Is-More-Than-Its-Trees-Recursive-Replacement.png){#fig-forest-persistence width="100%" fig-alt="Three panels show a forest with three trees, one tree replaced while ecological connections continue, and the original trees present with those connections broken."}
+
+On young volcanic ground in Hawaiʻi, we can follow nitrogen from the air into the soil. An introduced firetree grows with bacteria in its roots that can fix nitrogen from the air. Their association draws nitrogen into living tissue on ground where it is scarce. As the tree’s litter decomposes, some of what was held becomes available to its neighbors. Calling the tree an invader tells us something about its spread. Calling it a benefactor because it enriches the soil would be just as selective a reading. Which plants could renew themselves on the old soil? Which can do so on the changed ground?^[82](notes-and-references.qmd#abr19-firetree)^
+
+## The Pines We Planted
+
+Fifty-five years ago, when I was five, my family bought property in northern Wisconsin. Long before we came, lumber companies had clear-cut the native red and white pine forests. The woods I knew as a child were thick with scrub oak and jack pine. The oaks were small. The jack pines lived about forty years, then fell and rotted.
+
+My father wanted to bring back the red and white pine. We began cutting down oak and planting seedlings – thousands of them over the years. We built a cabin out of the jack pine and used the oak for firewood. But the oak trees kept coming back. Every summer we cut more trees, split firewood, and burned the slash. Much of the work of growing a pine forest looked like cutting down trees.
+
+By the time we bought the land, a forest had already come back. My father had a particular forest in mind. An oak growing up beside one of our seedlings meant there was work to do that summer. If you had come to see how well the scrub oak was growing back after a cutting, I could have pointed you to that very tree. Meanwhile, the woods we were working to change had given us shelter and firewood. To say what those woods had sustained, I would have to include my family.
+
+Today, fifty-five years after we began planting, the red and white pines on our property are majestic. Outside the boundary of our property are scrub oak and jack pine. Someone coming to the cabin for the first time might look up and imagine that the lumber companies had spared this patch of northern Wisconsin. I remember planting it.
+
+## What a Forest Remembers
+
+What did the forest keep of those summers? Each time we thinned the oak, the seedlings had more light in which to grow. By the following summer the oak was coming back, and the pines that had grown were that much taller. Thinning the oak summer after summer for fifty-five years supplied the external constraint. At the scale of the forest, **the growth of the native red and white pine stand is the retained count**.
+
+A single afternoon with my father is something I can carry for a lifetime. The work came round each summer. The change we can read in the stand today accumulated over decades. Step under those pines and you can stand in the shade of what the forest kept. A seedling on that ground now has to grow in the light that comes through the trees we planted.
+
+In Greater Yellowstone, a second fire gave researchers a way to read what a forest had retained between fires. In 2016, fire swept through young lodgepole pine stands that had grown up after fires in 1988 or 2000. Monica Turner and her colleagues found first-year lodgepole seedlings in every plot they surveyed in the twice-burned stands. Kneel beside one green shoot and you can name the species that has returned. Has the forest come back?
+
+To say what kind of forest was taking shape, you had to walk farther and count. Across the plots, the seedlings averaged about one-sixth the density of the trees that had stood there before the second fire. A list of species could put a check beside “lodgepole pine” in every plot. The spaces between the seedlings told another part of the story. Whether those stands would again sustain a dense canopy was a question that would outlast the survey.^[81](notes-and-references.qmd#abr19-resilience)^ [The Yellowstone study](https://doi.org/10.1073/pnas.1902841116)
+
+There was something else to count. The researchers looked up from the seedlings at the cones still hanging on the fire-killed trees. Where more cones remained, more seedlings tended to grow. The scales of a closed cone can hold seeds on a branch across growing seasons. At the scale of the stand, the interval between severe fires sets a limit on the years the trees have to build up that supply. How severely a patch burns also matters to what it keeps. A pine killed in the second fire could still have seedlings growing at its feet the following summer.
+
+A seedling takes root in one spring. The seed supply it came from took years to accumulate, and a fire could consume much of it in an afternoon. Those are different timescales on which to read the same hillside. Before the first seedling appeared, the seeds carried through the fire had already changed what could grow there. In Yellowstone, some of the forest’s memory was still hanging from the branches.^[32](notes-and-references.qmd#abr8-ecological-memory)^
+
+## The Trees in an Equation
+
+Suppose we had made a map of those Yellowstone stands the summer before the fire. We might give every tree a position, a height, and a diameter. We could then write a model in which trees grow and die and seedlings appear. Suppose its prediction for the number of seedlings the following year came out right. I would want to know how the seedlings got into the calculation.
+
+Perhaps we gave each patch of burned ground the same chance of producing a seedling. Perhaps we followed seeds from the trees that bore them to places where they could germinate. Both accounts might give us the same total after one fire. Let the next fire come a few years earlier, while the young trees have fewer cones. One model has a place for that missing crop of seeds. The other needs us to change the chance we assigned to the ground.
+
+I think of someone making such a map of our land in Wisconsin. A dot for every red and white pine would give you a fair idea of where our property ends. Where on that map would you look for my father? His part in the shape of those woods is plain enough once you know the story. A mapmaker could put every tree in the right place without ever having heard it.
+
+I came across much the same difficulty in my work on muscle. We could give the myosin in a mathematical muscle a set of movements and calculate the force the muscle would produce. Sometimes we could give the molecules quite different movements and get much the same force. We could take a measurement in the laboratory and see how well we had predicted the force. How much had that measurement told us about the movements we had given those molecules?
+
+**R²D in brief.** Ecological memory is a count retained at the boundary of an ecosystem under an external constraint. As in experience, a distinction from an earlier occurrence persists and makes a difference later. The held nitrogen changes what can grow on a wooded slope. In Wisconsin, our repeated thinning of the oak supplied the constraint. What the forest retained was fifty-five years of growth of the native pines. A retained count changes the entropic well – the ways the forest and its inhabitants can continue together.

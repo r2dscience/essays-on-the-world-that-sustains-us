@@ -1,0 +1,72 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Area Before Radius"
+  subtitle: "Essays on the World That Sustains Us"
+  author: "Josh E. Baker"
+  chapters:
+    - index.qmd
+    - 00-foreword.md
+    - 00-note-on-how-this-book-was-written.md
+    - 00-prologue-the-revelation.md
+
+    - part: "Part I — The World That Sustains Us"
+      chapters:
+        - 01-area-before-radius.md
+        - 02-what-returns-and-what-changes.md
+        - 03-the-wheel-within-the-wheel.md
+        - 04-the-whole-and-its-possibilities.md
+        - 05-possibilities-before-events.md
+        - 06-what-happens-to-the-parts.md
+        - 07-the-why-is-outside.md
+
+    - part: "Part II — The World We Experience"
+      chapters:
+        - 08-what-is-experience.md
+        - 09-consciousness-without-sentience.md
+        - 10-the-stories-that-become-our-world.md
+        - 11-the-child-and-the-bunny.md
+        - 12-why-things-do-not-simply-run-backward.md
+        - 13-when-our-stories-become-paradoxes.md
+        - 14-what-we-can-and-cannot-see.md
+        - 15-the-molecular-machine-that-doesnt-run-the-muscle.md
+        - 16-what-is-heat.md
+        - 17-why-life-exists.md
+        - 18-who-selects-what-lives.md
+        - 19-the-forest-is-more-than-its-trees.md
+        - 20-the-protagonists-of-our-equations.md
+        - 21-quantum-mechanics-without-tiny-objects.md
+        - 22-gravity-area-mass-and-the-horizon.md
+        - 23-light-and-mass-two-readings-of-one-world.md
+        - 24-the-universe-did-not-begin-with-an-equation.md
+        - 25-are-we-done-realizing.md
+        - 26-education-beyond-the-cave.md
+        - 27-what-remains-worth-caring-for.md
+
+    - notes-and-references.qmd
+
+bibliography: references.bib
+csl: numbered-notes.csl
+link-citations: true
+nocite: |
+  @aristotle-metaphysics, @ehrenfels1890, @aristotle-physics-iv, @augustine-city-xii, @heraclitus-b12, @escher1938, @plofker2009, @kulkarni-prosody, @fisher1937, @cleanthes-destiny, @lucretius-swerve, @bernard1865, @jagendorf1966, @spinoza1674, @yamaguchi1997, @atwater2005, @augustine-confessions-xi, @craik1943, @nagel1974, @lewis1961, @cleomedes-astronomy, @smith1776, @ukeles-touch, @ehrenfests1907, @hahn1950, @rayleigh-ramsay1895, @tonomura1989, @morse1839, @lettvin1959, @huxley-niedergerke1954, @huxley-hanson1954, @fenn1923, @hill1938, @black1803-heat, @carnot1824, @buchner1897, @beal-msu, @fleming2023, @boag-grant1981, @grant-grant2006, @darwin-hooker1862, @wasserthal1997, @likens1970, @turner2019, @maxwell1861, @uri2021-neptune, @sheehan-baum2002
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: false
+  pdf:
+    pdf-engine: xelatex
+    include-in-header: pdf-symbols.tex
+    documentclass: scrreprt
+    number-sections: true
+    number-depth: 0
+    classoption: [chapterprefix-true]
+    header-includes:
+      # The manuscript already names its two parts in their titles.
+      - '\renewcommand*{\partnumdepth}{1}'
+
+lang: en

@@ -1,0 +1,528 @@
+# Notes and References {.unnumbered}
+
+## Chapter 1 — Area Before Radius {#chapter-one-notes .unnumbered}
+
+::: {#abr1-euclid}
+**1.** Euclid, *Elements*, Book I, [Definition 15](https://mathcs.clarku.edu/~djoyce/elements/bookI/defI15.html) and [Postulate 3](https://mathcs.clarku.edu/~djoyce/elements/bookI/post3.html). The definition describes the bounded plane figure and the equal distances from its center to its boundary. The postulate permits a geometer to draw a circle given a center and a distance.[@euclid-elements]
+:::
+
+::: {#abr1-poetics}
+**2.** Aristotle, *Poetics*, chapters 6 and 8. A single life contains enough incidents for many stories. What gives a tragedy its unity, Aristotle argues, is how its incidents belong to one action.[@aristotle-poetics]
+:::
+
+::: {#abr1-anderson}
+**3.** P. W. Anderson, “More Is Different.” Anderson asks how far knowledge of the laws obeyed by the parts takes us toward reconstructing the behavior of the whole. R²D asks what defines the whole whose behavior we are trying to reconstruct.[@anderson1972]
+:::
+
+::: {#abr1-baker}
+**4.** Baker and colleagues, “Mechanochemical Coupling in Spin-Labeled, Active, Isometric Muscle.” We measured the distribution of myosin biochemical states by electron paramagnetic resonance while measuring force in the same active, isometric muscle fibers. Across the phosphate conditions studied, force varied while the measured state fractions remained the same.[@baker1999]
+:::
+
+## Chapter 2 — What Returns and What Changes {#chapter-two-notes .unnumbered}
+
+::: {#abr2-turnovers}
+**5.** Brian P. English and colleagues followed successive catalytic turnovers of individual enzyme molecules. At high substrate concentrations they observed bursts of activity separated by quieter intervals. Each turnover counted as one, even as the waiting times varied.[@english2006]
+:::
+
+::: {#abr2-stroke-work}
+**6.** Marcelo B. Bastos and colleagues illustrate how to read a ventricular pressure–volume loop. A single pressure and volume reading locates a point on the diagram. The area inside the loop measures the external work the ventricle performs in one beat.[@bastos2020]
+:::
+
+::: {#abr2-circulation}
+**7.** In chapter IX of *De Motu Cordis* (1628), William Harvey estimated how much blood the heart expels in a beat and asked how much would pass through it over half an hour. The quantity was too great to be continually supplied anew from food. By following the arithmetic of repeated beats, Harvey made an argument for the circulation of the blood.[@harvey1628]
+:::
+
+## Chapter 3 — The Wheel Within the Wheel {#chapter-three-notes .unnumbered}
+
+::: {#abr3-ezekiel}
+**8.** In Ezekiel’s vision (1:15–22), each wheel appears to have another wheel inside it. When the living creatures rise, the wheels rise with them. Only then does Ezekiel lift our eyes to the firmament stretched above their heads, bright as crystal.[@ezekiel-wheels]
+:::
+
+::: {#abr3-water}
+**9.** In simulations by Damien Laage and James T. Hynes, a water molecule reorients as it exchanges one hydrogen-bond partner for another. Their work gives “changing neighbors” a precise molecular meaning. The glass poses a further question. Which changes among those neighbors would register as a change in the state of the liquid?[@laage-hynes2006]
+:::
+
+::: {#abr3-ant-fugue}
+**10.** In “Ant Fugue,” a dialogue in Douglas Hofstadter’s *Gödel, Escher, Bach*, the Anteater draws a trail in the ground and waits for an ant colony called Aunt Hillary to answer. He reads her reply when the ants have formed a new trail. How many ants crossed the ground? How many replies did Aunt Hillary give? The same encounter allows both questions, and each calls for its own count.[@hofstadter1979]
+:::
+
+::: {#abr3-yinyang}
+**11.** In *Yinyang*, Robin R. Wang describes how the two sides of a relationship depend on one another and how tension between them makes change possible. The still figure gives us the shared curve. Wang invites us to consider what happens between the two sides over time.[@wang2012]
+:::
+
+## Chapter 4 — The Whole and Its Possibilities {#chapter-four-notes .unnumbered}
+
+::: {#abr4-pascal}
+**12.** In the section on combinations in his *Treatise on the Arithmetical Triangle*, Blaise Pascal begins by specifying what counts as a choice. Selecting A and B picks out the same pair as selecting B and A. On our table, we can name the three tail-bearing coins in six different orders. Each list points to the same arrangement.[@pascal1665]
+:::
+
+::: {#abr4-galileo}
+**13.** In his essay on dice, Galileo asks why totals of nine and ten behave differently when each can be written as six unordered triples. Three threes can appear only one way. A one, a two, and a six can trade places six ways. Distinguishing which die shows which face gives 25 arrangements for nine and 27 for ten. The initial count of six answers a question about the triples. The counts of 25 and 27 answer a question about the dice.[@galileo-dice]
+:::
+
+::: {#abr4-leibniz}
+**14.** In the *Monadology*, §§53–55, Gottfried Wilhelm Leibniz distinguishes the possible universes conceived by God from the one made actual. The coins pose a more modest question. To say that this table admits 252 arrangements is to give a count. How many tables are occupied is a separate observation.[@leibniz1714]
+:::
+
+## Chapter 5 — Possibilities Before Events {#chapter-five-notes .unnumbered}
+
+::: {#abr5-boltzmann}
+**15.** In §I of his 1877 paper, Ludwig Boltzmann lists the ways seven molecules can share seven units of energy. Kim Sharp and Franz Matschinsky’s English translation includes the enumeration. For the difference between this argument and Boltzmann’s 1872 account of how a gas approaches equilibrium through collisions, see Jos Uffink’s “Boltzmann’s Work in Statistical Physics.”[@sharp-matschinsky2015; @uffink2024]
+:::
+
+::: {#abr5-atomists}
+**16.** Aristotle recounts the atomism of Leucippus and Democritus in *On Generation and Corruption*, I.8. Indivisible bodies move in the void, coming together and separating to produce the changes we see. The question R²D brings to this picture is what defines which arrangements count as realizations of a particular whole.[@aristotle-generation]
+:::
+
+::: {#abr5-sea-battle}
+**17.** Aristotle, *On Interpretation*, chapter 9. Either a sea battle will take place tomorrow or it will not. Does it follow that the battle is already necessary, or that its absence is? Aristotle’s question separates what we can say about the pair of alternatives from what we can say about either outcome in advance.[@aristotle-interpretation]
+:::
+
+::: {#abr5-gibbs}
+**18.** In the preface to *Elementary Principles in Statistical Mechanics* (1902), J. Willard Gibbs distinguishes following one system through its succession of configurations from asking how an ensemble of systems is distributed over possible configurations and velocities. His chapters IV and X give canonical and microcanonical examples.[@gibbs1902]
+:::
+
+::: {#abr5-cylinder}
+**19.** Cicero, *On Fate*, §§41–43. Chrysippus illustrates his account of fate and human assent with a cylinder. A hand supplies the push that sets the cylinder moving. Its shape accounts for its capacity to roll. Even when we know what supplied the push, we can still ask what made that particular response possible.[@cicero-fate]
+:::
+
+## Chapter 6 — What Happens to the Parts? {#chapter-six-notes .unnumbered}
+
+::: {#abr6-flux}
+**20.** Henrik Kacser and James Burns ask how much the flow through an entire metabolic pathway changes when the activity of one enzyme changes. The answer measures that enzyme’s control over a particular flow under the conditions of the experiment.[@kacser-burns1973]
+:::
+
+::: {#abr6-single-myosin}
+**21.** J. T. Finer, R. M. Simmons, and J. A. Spudich used an optical trap to measure force and displacement as a single myosin molecule interacted with an actin filament. Their experiment showed what one motor could do under the mechanical conditions of the assay.[@finer1994]
+:::
+
+::: {#abr6-light-chain}
+**22.** In our 1998 study, spin labels allowed us to distinguish two orientations of the myosin light-chain domain in scallop muscle fibers. We could follow a change in their relative populations when the muscle contracted.[@baker1998]
+:::
+
+::: {#abr6-paired-readings}
+**23.** Figure 1 and Table 1 of our 1999 paper give the paired measurements. In the scallop fibers, the reported mean change in the strongly bound fraction was 0.003, or 0.3 percentage points, while mean force fell by 14 percent. The fraction here is reported as a change between conditions. The equal halves in this chapter’s schematic illustrate the canon’s two-state account of stall.[@baker1999]
+:::
+
+::: {#abr6-one-and-many}
+**24.** In our 2002 study we measured the lifetimes of interactions between one myosin molecule and actin in a laser trap. We then asked how those kinetics related to the movement of actin driven by an ensemble of motors.[@baker2002]
+:::
+
+## Chapter 7 — The Why Is Outside {#chapter-seven-notes .unnumbered}
+
+::: {#abr7-calcium}
+**25.** Gordon, Homsher, and Regnier describe how calcium acts through troponin and tropomyosin on the thin filament in vertebrate striated muscle. Szent-Györgyi describes a different site of regulation in scallop muscle, where myosin itself binds calcium. Which protein responds to calcium depends on the muscle under study.[@gordon2000; @szentgyorgyi1999]
+:::
+
+::: {#abr7-chemical-potential}
+**26.** J. Willard Gibbs sets out the conditions for chemical equilibrium in *On the Equilibrium of Heterogeneous Substances*. Veech and colleagues bring the question into living tissues in “Cytosolic Phosphorylation Potential.” Their measurements in rat muscle use the creatine kinase reaction to investigate the chemical relation among ATP, ADP, and inorganic phosphate.[@gibbs1878; @veech1979]
+:::
+
+::: {#abr7-mitchell}
+**27.** In 1961 Peter Mitchell proposed that electron transfer and phosphorylation can be coupled through a difference in proton electrochemical potential across a membrane. In mitochondria, respiration helps maintain that difference. The spinach chloroplast experiment later in this chapter asks what happens when the experimenters impose the difference themselves.[@mitchell1961]
+:::
+
+::: {#abr7-vent}
+**28.** At deep-sea hydrothermal vents, Cavanaugh and colleagues found bacteria in the tubeworm *Riftia pachyptila*. Felbeck found enzymes associated with sulfur metabolism and carbon fixation in the animal’s trophosome, the tissue that houses the bacteria. Together the findings suggested how a worm living in darkness could be sustained by carbon fixed locally.[@cavanaugh1981; @felbeck1981]
+:::
+
+::: {#abr7-solar}
+**29.** The Borexino Collaboration reported detecting solar neutrinos from the reaction in which two protons fuse to form deuterium. Sunlight reaches the leaf. Neutrinos reaching a detector on Earth give us an independent way to investigate the reaction deep inside the star.[@borexino2014]
+:::
+
+## Chapter 8 — What Is Experience? {#chapter-eight-notes .unnumbered}
+
+::: {#abr8-tree-rings}
+**30.** Harold C. Fritts describes how researchers match patterns of wide and narrow rings across trees to date their growth. Age, competition, and other local conditions also leave their marks. A shared pattern across dated records helps researchers identify the climatic signal.[@fritts1976]
+:::
+
+::: {#abr8-mirror-drawing}
+**31.** Brenda Milner asked H.M. to trace a star while watching his hand in a mirror. Across three days his tracing grew more accurate, although he could not recall practicing the task. Larry Squire recounts the experiment in “The Legacy of Patient H.M. for Neuroscience.”[@squire2009]
+:::
+
+::: {#abr8-ecological-memory}
+**32.** Jill Johnstone and colleagues describe the seeds, nutrients, and surviving organisms that a disturbance leaves behind as material legacies. After a fire, the seeds still present help determine which trees can grow there next.[@johnstone2016]
+:::
+
+::: {#abr8-footprint}
+**33.** In Daniel Defoe’s *Robinson Crusoe*, Crusoe wonders whether he might have made the footprint himself. He returns to the shore and measures his foot against it. The print is larger. This settles one question about the walker while leaving Crusoe’s fears about the stranger very much alive.[@defoe1719]
+:::
+
+::: {#abr8-writing}
+**34.** In Plato’s *Phaedrus* (274c–275b), Theuth offers writing to King Thamus as a gift to memory. Thamus replies that writing serves as a reminder. An inherited scientific record adds a further possibility. A reader can learn from a measurement made before the reader was born.[@plato-phaedrus]
+:::
+
+## Chapter 9 — Consciousness Without Sentience {#chapter-nine-notes .unnumbered}
+
+::: {#abr9-state-estimation}
+**35.** In R. E. Kalman’s treatment of filtering, the system carries an estimate forward and updates it with a new measurement. At the crossing, an earlier observation can contribute to the estimate of a pedestrian’s motion even when the current image looks the same.[@kalman1960]
+:::
+
+::: {#abr9-object-permanence}
+**36.** Renée Baillargeon, Elizabeth Spelke, and Stanley Wasserman showed five-month-old infants a screen rotating toward a box it had just hidden. The infants looked longer when the screen appeared to pass through the box. The researchers took that difference in looking time as evidence that the infants expected the hidden box to block the screen.[@baillargeon1985]
+:::
+
+::: {#abr9-umwelt}
+**37.** In his 1934 account of an animal’s *Umwelt*, Jakob von Uexküll describes a tick waiting on a branch. The odor of butyric acid from a passing mammal cues the tick to let go. A feature of the surroundings matters to the tick through the action it makes possible.[@uexkull-foray]
+:::
+
+::: {#abr9-requisite-variety}
+**38.** In chapter 11 of *An Introduction to Cybernetics*, W. Ross Ashby asks how the range of responses available to a regulator limits what it can keep under control. At the crossing, R²D asks whether any one action can meet the goal across all the situations the vehicle currently reads as the same.[@ashby1956]
+:::
+
+::: {#abr9-sentience}
+**39.** Ned Block distinguishes the felt character of an experience from the availability of information for reasoning and guiding action. R²D asks what use a particular record has in a decision. Hold the present input fixed and vary an earlier observation. Does the forecast change? Does the vehicle act differently?[@block1995]
+:::
+
+## Chapter 10 — The Stories That Become Our World {#chapter-ten-notes .unnumbered}
+
+::: {#abr10-promise}
+**40.** J. L. Austin opens *How to Do Things with Words* by asking what we do in speaking. Making a promise is itself an action. The person who hears it can now make plans that depend on what the speaker has undertaken to do.[@austin1962]
+:::
+
+::: {#abr10-inherited-knowledge}
+**41.** In *Cognition in the Wild*, Edwin Hutchins describes how a navigation team fixes a ship’s position. One sailor takes a bearing on a landmark. Others record it and plot it on a chart. The people on watch can work together because they have inherited instruments, charts, and procedures developed by people who never set foot on that bridge.[@hutchins1995]
+:::
+
+::: {#abr10-galileo}
+**42.** In *The Assayer* (1623), Galileo pictures the universe as an open book whose characters include triangles and circles. Here the equations belong to the account the scientist writes. We can ask which relations that account preserves when another instrument, or another observer, reads the world.[@galileo-assayer]
+:::
+
+::: {#abr10-criticism}
+**43.** In *Science as Social Knowledge*, Helen Longino asks what makes criticism consequential in science. Researchers need a place to raise an objection, shared standards by which to examine it, and a community willing to revise a judgment when the objection holds.[@longino1990]
+:::
+
+::: {#abr10-model-building}
+**44.** Richard Levins compares models of the same biological problem that share an assumption but make different simplifications. A result that survives those changes gives the investigator a reason to examine what the models have in common. In the comparison here, that means asking which feature of the count survives the change of physical system.[@levins1966]
+:::
+
+## Chapter 11 — The Child and the Bunny {#chapter-eleven-notes .unnumbered}
+
+::: {#abr11-groundwater}
+**45.** In her 2009 Nobel lecture, Elinor Ostrom describes public and private water producers in coastal California drawing from a common groundwater basin. As pumping lowered the water level, saltwater intrusion threatened their shared supply. The water below ground connected decisions made in separate jurisdictions above it.[@ostrom2009]
+:::
+
+::: {#abr11-care}
+**46.** In *Moral Boundaries*, Joan Tronto draws on work with Berenice Fisher to distinguish noticing a need, assuming responsibility, doing the work, and attending to the response of whoever receives the care. The child stays long enough to see whether the bunny is eating.[@tronto1993]
+:::
+
+::: {#abr11-infrastructure}
+**47.** Susan Leigh Star and Karen Ruhleder describe how a breakdown can make infrastructure visible to someone who ordinarily takes it for granted. The engineer repairing a pump and the child turning on a dry tap discover different things about the same failure.[@star-ruhleder1996]
+:::
+
+::: {#abr11-local-knowledge}
+**48.** In “The Use of Knowledge in Society,” F. A. Hayek gives the example of knowing that a particular machine has capacity to spare. An inventory can tell you how many machines a company owns. Someone on the floor may know which one can take a job this afternoon.[@hayek1945]
+:::
+
+::: {#abr11-self-made}
+**49.** Frederick Douglass opens his lecture *Self-Made Men* by questioning its own title. He honors a person’s exertions while asking what anyone could have accomplished independently of their contemporaries or the generations before them.[@douglass-self-made]
+:::
+
+## Chapter 12 — Why Things Do Not Simply Run Backward {#chapter-twelve-notes .unnumbered}
+
+::: {#abr12-mesons}
+**50.** The BABAR Collaboration compared transitions in neutral B mesons with their time-reversed counterparts and measured different rates. This is an experimental instance of time-reversal violation in the underlying dynamics. The question about the falling glass concerns the thermodynamic direction observable even when the microscopic equations admit a reversed motion.[@babar2012]
+:::
+
+::: {#abr12-incoming}
+**51.** Jos Uffink explains where the distinction between incoming and outgoing partners enters Boltzmann’s collision calculation. The molecular-chaos assumption treats the velocities of incoming partners as uncorrelated. Reverse the velocities after a collision and the former outgoing partners become the incoming ones, carrying correlations acquired in the encounter.[@uffink2024]
+:::
+
+::: {#abr12-joule}
+**52.** In 1845 James Prescott Joule described connecting a vessel of compressed air to an evacuated vessel. Both were immersed in the same water bath. When the air expanded, he detected no change in the temperature of that bath. The thermometer gave him a reading for the two vessels together.[@joule1845]
+:::
+
+::: {#abr12-recurrence}
+**53.** For a measure-preserving system with an accessible phase space of finite measure, Poincaré’s recurrence theorem implies that almost every initial state returns arbitrarily close to itself. The theorem does not require the system to retrace the intervening states in reverse order. Reading the numbered slip backward imposes that extra condition on the coins.[@frigg-werndl2023]
+:::
+
+::: {#abr12-entropy-balance}
+**54.** John H. Lienhard IV and John H. Lienhard V describe heat conduction across a wall held at different temperatures on its two sides. Once the temperature profile is steady, heat continues to flow and entropy is produced within the wall. Its entropy can stay constant because entropy also leaves through the boundary.[@lienhard2024]
+:::
+
+## Chapter 13 — When Our Stories Become Paradoxes {#chapter-thirteen-notes .unnumbered}
+
+::: {#abr13-birthdays}
+**55.** W. V. Quine opens “The Ways of Paradox” with Frederic from *The Pirates of Penzance*. He has lived twenty-one years and celebrated only five birthdays. He was born on February 29. Counting elapsed years and counting returns of his birth date give different answers to what sounds like one question.[@quine-paradox]
+:::
+
+::: {#abr13-mixing}
+**56.** Olivier Darrigol distinguishes the thermodynamic question from the statistical one. For two distinct ideal gases in fixed amounts, the calculated entropy of mixing stays finite however similar the gases are. For identical samples under the same conditions it vanishes. The statistical question asks which permutations of the molecules count as distinct states. Adding labels for the side each molecule came from can change the bookkeeping while leaving every thermodynamic reading the same.[@darrigol2018]
+:::
+
+::: {#abr13-relative-state}
+**57.** In his 1957 relative-state formulation, Hugh Everett III includes the observer and apparatus in the quantum description. The state assigned to the measured system is relative to a particular observer record. R²D asks what would establish that each represented alternative is separately occupied.[@everett1957]
+:::
+
+::: {#abr13-horizon-area}
+**58.** Jacob Bekenstein proposed that a black hole has an entropy proportional to its horizon area. Stephen Hawking’s calculation of particle creation supplied a temperature for the radiation and fixed the proportionality coefficient in the entropy–area relation.[@bekenstein1973; @hawking1975]
+:::
+
+::: {#abr13-radiation}
+**59.** Hawking argued that black-hole evaporation could turn a pure quantum state into a mixed state, entailing a fundamental loss of predictability. Don Page examined how information about the initial state might reside in correlations spread across the radiation. What can be read from the whole record can differ from what any one part reveals.[@hawking1976; @page1993]
+:::
+
+## Chapter 14 — What We Can and Cannot See {#chapter-fourteen-notes .unnumbered}
+
+::: {#abr14-chair}
+**60.** In volume III of his *Treatise on Physiological Optics*, Hermann von Helmholtz asks how stimulation of the visual system comes to be experienced as an object with a position and shape. The chair illustrates what he calls unconscious inference. I see where to sit without experiencing the work by which I see it.[@helmholtz1925]
+:::
+
+::: {#abr14-firmament}
+**61.** The original caption tells of a medieval missionary reaching the place where earth and sky meet. The enclosing sky of Chapter 3 appears again here. This time the traveler puts his head through it. The engraving gives him a vantage point this chapter asks whether any observer could occupy.[@flammarion1888]
+:::
+
+::: {#abr14-ship}
+**62.** In “Protocol Sentences,” Otto Neurath pictures sailors repairing their ship at sea. To replace one plank, they must stand on others that they may later have to replace in turn. An observer can correct a reading while still depending on other readings to make the correction.[@neurath1932]
+:::
+
+::: {#abr14-microscope}
+**63.** Ernst Abbe’s work on microscope image formation gives the focus knob a specific limit. For a fine grating to appear as separate lines, the objective must collect the diffracted light that carries their spacing. Magnifying the image afterward cannot recover spacing the optics failed to transmit. Learning what a resolved structure does in living muscle requires a further measurement.[@abbe1873]
+:::
+
+## Chapter 15 — The Molecular Machine That Doesn’t Run the Muscle {#chapter-fifteen-notes .unnumbered}
+
+::: {#abr15-cross-bridges}
+**64.** A. F. Huxley and R. M. Simmons imposed a sudden change in the length of an active muscle fiber and recorded how its tension recovered. From the timing of that recovery they proposed a movement of cross-bridges already attached to the thin filament.[@huxley-simmons1971]
+:::
+
+::: {#abr15-thermodynamics}
+**65.** In “The Problem with Inventing Molecular Mechanisms to Fit Thermodynamic Equations of Muscle,” I ask what would let an experiment distinguish a molecular explanation of muscle force from a thermodynamic one when both reproduce the same force measurement.[@baker2023-muscle]
+:::
+
+::: {#abr15-occupancy}
+**66.** Kittel and Kroemer give the quantum occupancy formula in chapter 6 of *Thermal Physics*. The comparison here concerns the mathematical form of the occupied fraction. In muscle, the two alternatives are resolved myosin states, and their relative occupancy is read under specified chemical and mechanical conditions.[@kittel-kroemer1980]
+:::
+
+::: {#abr15-catalytic-cycle}
+**67.** R. W. Lymn and E. W. Taylor used rapid kinetic measurements to work out the sequence by which ATP binding, detachment from actin, and ATP hydrolysis enter the actomyosin cycle. The enzyme can return to an equivalent catalytic state after a molecule of ATP has been consumed.[@lymn-taylor1971]
+:::
+
+## Chapter 16 — What Is Heat? {#chapter-sixteen-notes .unnumbered}
+
+::: {#abr16-heat}
+**68.** The IUPAC *Gold Book* defines heat by the transfer of energy between bodies at different temperatures. For the cup on the table, the definition tells us what crossed the boundary. To describe the condition of the coffee at either end of the exchange, we need a state variable such as internal energy.[@iupac-heat]
+:::
+
+::: {#abr16-warmth}
+**69.** Hans U. Fuchs, Michele D’Anna, and Federico Corni also begin with the experience of warmth. In “Entropy and the Experience of Heat,” they ask how that experience shapes our picture of a thermal quantity that can accumulate in a body. Their argument leads them to entropy.[@fuchs2022-heat]
+:::
+
+::: {#abr16-clausius}
+**70.** In his 1850 paper on the motive power of heat, Rudolf Clausius kept Carnot’s insight that the temperatures of the two reservoirs matter. He changed the energy account. Over a complete engine cycle, the heat received from the hot reservoir exceeds the heat delivered to the cold one by the amount of work the engine supplies.[@clausius1851]
+:::
+
+::: {#abr16-ratchet}
+**71.** In “Ratchet and Pawl,” Richard Feynman imagines gas molecules knocking against little vanes on a shaft. A catch on a toothed wheel is supposed to hold each forward gain, but the catch itself jiggles and can slip. With both sides at one temperature, the device cannot steadily lift a weight. [Part II, §11.21 of the R²D canon](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-ii.md#1121-the-feynman-ratchet-shares-the-same-stall-condition) returns to the ratchet in its discussion of stall.[@feynman-ratchet]
+:::
+
+## Chapter 17 — Why Life Exists {#chapter-seventeen-notes .unnumbered}
+
+::: {#abr17-homeostasis}
+**72.** Walter B. Cannon asked how coordinated physiological responses keep conditions inside an organism within bounds through disturbances. A steady reading can itself be evidence that several organs are at work.[@cannon1929]
+:::
+
+::: {#abr17-schrodinger}
+**73.** In chapter 6 of *What Is Life?*, Erwin Schrödinger describes an organism as feeding on “negative entropy.” In his note to the chapter he explains why he would have used free energy for an audience of physicists. His question concerns what the organism draws from its surroundings. The well in this essay describes how many realizations belong to each class at a specified boundary.[@schrodinger1944]
+:::
+
+::: {#abr17-autopoiesis}
+**74.** Francisco Varela, Humberto Maturana, and Ricardo Uribe used *autopoiesis* to describe an organization in which a network produces components that renew the network and constitute its boundary. The question here is what the enclosing world must continue to supply for that renewal to remain possible.[@varela1974]
+:::
+
+::: {#abr17-symbiosis}
+**75.** Colleen Cavanaugh and colleagues found bacterial cells inside the hydrothermal-vent tube worm *Riftia pachyptila*. Their evidence suggested that sulfur-oxidizing partners helped nourish the animal. Where should we draw the boundary when asking how this worm feeds?[@cavanaugh1981]
+:::
+
+## Chapter 18 — Who Selects What Lives? {#chapter-eighteen-notes .unnumbered}
+
+::: {#abr18-darwin}
+**76.** In chapter III of *On the Origin of Species*, Darwin includes dependence in what he calls the struggle for existence. Mistletoe needs a host tree and birds to disperse its seeds. In chapter V he explains what he means when he attributes a particular variation to chance: its cause is unknown to him.[@darwin1859]
+:::
+
+::: {#abr18-landscape}
+**77.** Figure 4 in Sewall Wright’s 1932 paper shows a population occupying part of a larger field of gene combinations. Height in Wright’s landscape represents selective value. Depth in the ten-coin well records how many arrangements belong to a class.[@wright1932]
+:::
+
+::: {#abr18-transitions}
+**78.** Eörs Szathmáry and John Maynard Smith identify transitions in which entities once capable of independent replication come to reproduce only as parts of a larger unit. After such a transition, what is it that leaves descendants?[@szathmary1995]
+:::
+
+::: {#abr18-distribution}
+**79.** In *Full House*, Stephen Jay Gould asks readers to consider the distribution of forms across the history of life. Its most complex members can become more elaborate while bacteria continue to flourish. Following only the extreme end of that distribution gives a different impression of where life has been going.[@gould1996]
+:::
+
+## Chapter 19 — The Forest Is More Than Its Trees {#chapter-nineteen-notes .unnumbered}
+
+::: {#abr19-ecosystem}
+**80.** When A. G. Tansley introduced the term *ecosystem*, he included both organisms and the physical conditions with which they interact. He also questioned the practice of calling a plant community a complex organism.[@tansley1935]
+:::
+
+::: {#abr19-resilience}
+**81.** C. S. Holling distinguished the speed with which a system returns toward equilibrium from the amount of disturbance its relationships can absorb and still persist. A count of seedlings one year after a fire can begin to answer the first question. The second requires specifying which forest relationships endure.[@holling1973]
+:::
+
+::: {#abr19-firetree}
+**82.** Peter Vitousek and Lawrence Walker studied the introduced firetree on young volcanic soils in Hawaiʻi. The tree and its nitrogen-fixing partners increased the supply of a scarce nutrient. Other organisms then encountered different growing conditions.[@vitousek-walker1989]
+:::
+
+::: {#abr19-engineers}
+**83.** Clive Jones, John Lawton, and Moshe Shachak called organisms such as beavers *ecosystem engineers*. By rearranging wood and changing the flow of water, a beaver changes which resources and habitats are available to other species.[@jones1994]
+:::
+
+## Chapter 20 — The Protagonists of Our Equations {#chapter-twenty-notes .unnumbered}
+
+::: {#abr20-crossbridge}
+**84.** In his 1957 model, A. F. Huxley assigned rates of attachment and detachment that depended on the displacement of a cross-bridge. With those assumptions, he could relate the behavior of the bridges to the force and speed of a shortening muscle.[@huxley1957]
+:::
+
+::: {#abr20-identifiability}
+**85.** Richard Bellman and Karl Johan Åström ask what can be recovered about a system’s interior from measurements of its inputs and outputs. If two parameter choices give exactly the same response throughout the specified experiment, measuring that response to another decimal place cannot decide between them.[@bellman-astrom1970]
+:::
+
+::: {#abr20-equation-search}
+**86.** Michael Schmidt and Hod Lipson used a computer to search motion records, including those of a double pendulum, for mathematical relationships. The experimenters supplied the measurements. The program searched for expressions that captured regularities in how the measured quantities changed together.[@schmidt-lipson2009]
+:::
+
+::: {#abr20-lensing}
+**87.** Emilio Falco, Marc Gorenstein, and Irwin Shapiro showed how a change in the projected mass distribution, together with a rescaling of the inferred source position, can preserve the positions and relative magnifications of gravitationally lensed images. Even precisely located images can leave freedom in the reconstruction.[@falco1985]
+:::
+
+## Chapter 21 — Quantum Mechanics Without Tiny Objects {#chapter-twenty-one-notes .unnumbered}
+
+::: {#abr21-tracks}
+**88.** In a cloud chamber, droplets can mark a nearly straight track. Nevill Mott asked how an outgoing spherical alpha wave could give rise to such a record. In his model the joint excitation of two atoms is appreciable when they lie nearly along the same ray from the source. A line of records tells us more than one endpoint. The calculation explains why the records line up.[@mott1929]
+:::
+
+::: {#abr21-occupancy}
+**89.** S. N. Bose counted how many phase-space cells are empty, how many have occupancy one, how many have occupancy two, and so on. The entry “two” contributes to the count without requiring names for the individual quanta.[@bose1924]
+:::
+
+::: {#abr21-energy-flux}
+**90.** John Henry Poynting related the flow of electromagnetic energy to the electric and magnetic fields. In a sinusoidal traveling plane wave the fields both reverse after half a cycle. Their cross product still points forward. Each field can average to zero over the cycle while energy continues to cross a surface.[@poynting1884]
+:::
+
+::: {#abr21-spectral-lines}
+**91.** Werner Heisenberg’s 1925 paper reorganized the calculation around transitions between atomic states. The frequencies and intensities of spectral lines were accessible to observation. They provided a starting point for a mechanics that could dispense with a pictured electron orbit.[@heisenberg1925]
+:::
+
+## Chapter 22 — Gravity: Area, Mass, and the Horizon {#chapter-twenty-two-notes .unnumbered}
+
+::: {#abr22-barometer}
+**92.** In his letter to Pascal of September 22, 1648, Florin Périer describes a further check on the way down. Partway down the mountain he measured a column higher than at the summit and lower than in the garden. The instrument left with Father Chastin let him compare each reading with a place where the altitude had stayed the same.[@perier1648]
+:::
+
+::: {#abr22-rest-energy}
+**93.** Einstein compared the same emission of light as seen by two observers in uniform motion relative to one another. In the body’s own frame the two flashes balance and it stays at rest. Comparing the energy accounts led him to conclude that a body loses mass when it gives off energy.[@einstein1905-inertia]
+:::
+
+::: {#abr22-hologram}
+**94.** Gerard ’t Hooft asked how many independent distinctions it takes to describe a region when gravity matters. Leonard Susskind developed the image of a hologram to explore how information about the region could be represented on a surface. Raphael Bousso’s review traces the reasoning from black-hole entropy to bounds on information.[@thooft1993; @susskind1995; @bousso2002]
+:::
+
+::: {#abr22-reconstruction}
+**95.** Juan Maldacena proposed a correspondence in which a theory with gravity and a theory on its boundary describe the same physics in a particular kind of spacetime. In that setting, Shinsei Ryu and Tadashi Takayanagi related a measure of quantum entanglement for a boundary region to the area of a surface extending into the interior. Raphael Bousso and Geoff Penington later asked what can be reconstructed when the region one starts from itself has gravity.[@maldacena1998; @ryu-takayanagi2006; @bousso-penington2023]
+:::
+
+::: {#abr22-bullet-cluster}
+**96.** Clowe and colleagues compared the lensing reconstruction of the Bullet Cluster with the galaxies and the X-ray-emitting gas. The separation let them test where the gravitating mass lay relative to the ordinary matter. [Note 87](#abr20-lensing) describes the freedom that can remain in a mass reconstruction even when the positions of the images are known accurately.[@clowe2006]
+:::
+
+## Chapter 23 — Light and Mass: Two Readings of One World {#chapter-twenty-three-notes .unnumbered}
+
+::: {#abr23-moving-hydrogen}
+**97.** Ives and Stilwell were looking for a much smaller effect than the red and blue shifts separately. On the wavelength scale of the plate, the midpoint between the two shifted lines lay slightly toward the red of the line from hydrogen at rest. That displacement gave them a way to test how motion changes the rate of an atomic clock.[@ives-stilwell1938]
+:::
+
+::: {#abr23-binding-energy}
+**98.** Rainville and colleagues compared masses by measuring how fast charged atoms circled in an electromagnetic trap. For the light measurement, crystals with a known spacing between their layers served as rulers. The angle through which the crystals deflected the gamma rays gave their wavelengths. The energy account also included the small recoil of the nucleus as it emitted the radiation.[@rainville2005]
+:::
+
+::: {#abr23-enclosing-count}
+**99.** In the seven-position example, a local coupling can also distinguish the two switch states while giving the same magnitude when its orientation is reversed. [Addendum 150](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.md) sets out the conditions for that third reading. [Addendum 151](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-151-retained-constraint-as-enclosing-compatibility.md) includes an environment with specified ways to fit the smaller system. The enlarged count then has 125 possible arrangements. A restriction already included in that count would be counted twice if we imposed it again. Each physical application still needs its own calibration.
+:::
+
+## Chapter 24 — The Universe Did Not Begin with an Equation {#chapter-twenty-four-notes .unnumbered}
+
+::: {#abr24-horn}
+**100.** Penzias and Wilson reported the excess at one microwave frequency. Dicke, Peebles, Roll, and Wilkinson discussed its possible cosmological origin in the companion paper. The possibility had a history of its own. In 1948 Ralph Alpher and Robert Herman had estimated that an expanding universe with a hot early phase would retain a radiation background only a few degrees above absolute zero.[@penzias-wilson1965; @dicke1965; @alpher-herman1948]
+:::
+
+::: {#abr24-spectrum}
+**101.** Mather and colleagues reported COBE’s first spectrum in 1990. A thermal source at a single temperature has a characteristic brightness at each wavelength. A single measurement can match one point on that curve. COBE could ask whether the same temperature accounted for the shape across the measured range.[@mather1990]
+:::
+
+::: {#abr24-stellar-clock}
+**102.** Jimenez and Loeb proposed comparing the ages of old stellar populations at neighboring redshifts. The quantity they needed was the elapsed time between the two stages. Choosing populations with comparable formation histories matters because a burst of newly formed stars can also change the spectrum of a galaxy.[@jimenez-loeb2002]
+:::
+
+::: {#abr24-singularity}
+**103.** In 1931 Georges Lemaître imagined tracing the universe back to a few quanta, perhaps even a single one. Decades later Hawking and Penrose proved a conditional result about the extent of paths in spacetime. The theorem establishes what physicists call *geodesic incompleteness*. It leaves open what, if anything, a more complete physical account would assign to that limit.[@lemaitre1931; @hawking-penrose1970]
+:::
+
+::: {#abr24-supernovae}
+**104.** Adam Riess and the High-Z Supernova Search Team reported their evidence in 1998. Saul Perlmutter and the Supernova Cosmology Project published results from 42 distant supernovae in 1999. Both groups compared nearby and distant explosions and examined how uncertainties in their brightness affected the expansion histories favored by the data.[@riess1998; @perlmutter1999]
+:::
+
+## Chapter 25 — Are We Done Realizing? {#chapter-twenty-five-notes .unnumbered}
+
+::: {#abr25-machine-originality}
+**105.** In her 1843 notes on the Analytical Engine, Ada Lovelace imagined it composing music if the relations among sounds could be expressed in a form the machine could use. She also asked what such an engine could originate. Alan Turing returned to that question in 1950 and remarked on how often machines surprised him. For a scientist, surprise opens a further question. What could we measure to learn whether the unexpected result tells us something about nature?[@lovelace1843; @turing1950]
+:::
+
+::: {#abr25-research-assessment}
+**106.** The San Francisco Declaration on Research Assessment asks evaluators to read a contribution on its own merits. A journal’s impact factor summarizes citations across a collection of papers. The scientist under consideration did a particular piece of work. To learn what that work established, the evaluator has to change the scale of the inquiry.[@dora2013]
+:::
+
+::: {#abr25-strong-inference}
+**107.** John Platt asked investigators to set out competing hypotheses and choose an experiment for which they predict different outcomes. In the muscle example, the question is which reading could separate two accounts of the motor. If both predict the same force curve, measuring that curve more precisely still leaves both in play.[@platt1964]
+:::
+
+::: {#abr25-robot-scientist}
+**108.** King’s team supplied a model of yeast metabolism and an automated laboratory. Adam used the model to propose gene functions and choose comparisons between yeast strains under different conditions. A growth curve then gave the investigators an experimental check on a prediction. [Addendum 88](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.md) asks what a system can learn by surveying a record and what has to take place in the enclosing world for a new experience to be recorded.[@king2009]
+:::
+
+::: {#abr25-blue-sky}
+**109.** Tyndall studied the light scattered sideways by a fine cloud in his tube and the light transmitted along it. In 1899 Lord Rayleigh took up the question the clear sky poses. The molecules of the air themselves scatter light, so suspended particles are unnecessary for a clear sky to appear blue.[@tyndall1869; @rayleigh1899]
+:::
+
+## Chapter 26 — Education Beyond the Cave {#chapter-twenty-six-notes .unnumbered}
+
+::: {#abr26-physics-problems}
+**110.** Michelene Chi, Paul Feltovich, and Robert Glaser asked participants to sort physics problems. Beginners often grouped problems by something visible in the setup, such as a block on an inclined plane. Experts more often grouped them by the physical principle they would use to solve them. The second examination in this essay asks a further question. What observation would tell the student whether that principle applies here?[@chi-feltovich-glaser1981]
+:::
+
+::: {#abr26-dewey-cotton}
+**111.** In the first chapter of *The School and Society*, Dewey describes children handling raw cotton and wool. After working with the fibers, they faced another practical question. How could they straighten the tangles in wool so it could be spun? They worked out a carding tool of their own, using boards fitted with pins.[@dewey-school-society]
+:::
+
+::: {#abr26-historical-evidence}
+**112.** Samuel Wineburg asked historians and high-school students to examine written and pictorial accounts of the Battle of Lexington. A student comparing the accounts can ask who made each record, when it was made, and what its maker could have known. Those questions change what a detail in a picture or a sentence in a testimony can establish.[@wineburg1991]
+:::
+
+::: {#abr26-plato-return}
+**113.** In book VII of Plato’s *Republic*, Socrates compares educating a person to turning the whole body so that the eyes can face the light (518b–d). Later he argues that the city can require those it has educated to return to the cave and share responsibility for governing it (519c–520d). The professor’s question in this essay extends that image to what a teacher might learn on returning.[@plato-republic-vii]
+:::
+
+## Chapter 27 — What Remains Worth Caring For? {#chapter-twenty-seven-notes .unnumbered}
+
+::: {#abr27-grain}
+**114.** In the transition away from wartime requisitions, Lenin argued for a tax in kind and a limited reopening of local exchange. Farmers could know in advance what the state would claim and make their planting decisions accordingly. His argument for changing the policy draws out the difference between obtaining grain for immediate needs and sustaining the production on which later deliveries depend.[@lenin1921-tax]
+:::
+
+::: {#abr27-bargaining}
+**115.** G. Lowell Field traced how Fascist Italy organized labor relations through officially recognized syndicates. The system gave these bodies a monopoly over collective representation, made their agreements binding across the category they represented, and outlawed strikes and lockouts. An agreement could govern a worker’s livelihood even when that worker had no independent choice of bargaining agent.[@field1938]
+:::
+
+::: {#abr27-forgiveness}
+**116.** In §33 of *The Human Condition*, Hannah Arendt asks how people can retain their capacity to act together when a deed, once performed, is irreversible. Forgiveness leaves room for another beginning. The distinction between the parent’s memory of the missed water and what the child may yet do develops that question in the language of this book.[@arendt1958-condition]
+:::
+
+::: {#abr27-error}
+**117.** James Reason asks what conditions make similar errors recur when different people occupy the same role. His account of error management directs attention to the design of the work and to the safeguards that might catch a mistake before it does harm.[@reason2000]
+:::
+
+## Bibliography {.unnumbered}
+
+::: {#refs}
+:::
